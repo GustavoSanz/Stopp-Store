@@ -1,4 +1,4 @@
-const CACHE_NAME = 'stopp-store-v20';
+const CACHE_NAME = 'stopp-store-v21';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -7,6 +7,7 @@ const STATIC_ASSETS = [
   './assets/css/style.css',
   './assets/js/app.js',
   './assets/js/download.js',
+  './assets/js/catalog-sync.js',
   './assets/img/icon.svg',
   './assets/img/icon-192.png',
   './assets/img/icon-512.png',
@@ -44,8 +45,8 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
 
-  // Nao armazenar em cache downloads pesados de APK nem verificador dinamico de versao
-  if (url.pathname.endsWith('.apk') || url.pathname.endsWith('store-version.json')) {
+  // Nao armazenar em cache downloads pesados de APK nem verificador dinamico de versao/catalogo
+  if (url.pathname.endsWith('.apk') || url.pathname.endsWith('store-version.json') || url.pathname.endsWith('catalog.json') || url.pathname.includes('api_catalog.php')) {
     return;
   }
 

@@ -1,0 +1,216 @@
+(function () {
+    const ENDPOINTS = [
+        'https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/StoppStore-Admin/api_catalog.php?t=' + Date.now(),
+        'catalog.json?t=' + Date.now(),
+        'store-version.json?t=' + Date.now()
+    ];
+
+    function esc(str) {
+        return String(str || '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;');
+    }
+
+    function mapCategoriasAttr(item) {
+        const cats = [];
+        const plat = String(item.platform || 'android').toLowerCase();
+        const cat = String(item.category || '').toLowerCase();
+        cats.push(plat === 'pc' ? 'pc' : 'android');
+        if (cat.includes('jogo') || cat.includes('game')) cats.push('gaming');
+        if (cat.includes('energ')) cats.push('energia');
+        if (cat.includes('ferram') || cat.includes('tool')) cats.push('ferramentas');
+        if (cat.includes('multi')) cats.push('multimidia');
+        return cats.join(' ');
+    }
+
+    async function carregarCatalogoDinamico() {
+        let dados = null;
+        for (const url of ENDPOINTS) {
+            try {
+                const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+                const tm = ctrl ? setTimeout(() => ctrl.abort(), 3200) : null;
+                const resp = await fetch(url, { cache: 'no-store', signal: ctrl ? ctrl.signal : undefined });
+                if (tm) clearTimeout(tm);
+                if (resp.ok) {
+                    const j = await resp.json();
+                    if (j && (Array.isArray(j.catalog) || j.apps)) {
+                        dados = j;
+                        break;
+                    }
+                }
+            } catch (e) {}
+        }
+        if (!dados || !Array.isArray(dados.catalog)) return;
+
+        window.STOPP_DYNAMIC_CATALOG = dados.catalog;
+        atualizarCardsExistentes(dados.catalog);
+        renderizarNovosItensCatalogo(dados.catalog);
+    }
+
+    function atualizarCardsExistentes(catalog) {
+        catalog.forEach(item => {
+            const cardId = item.id === 'sons-of-echoes' ? 'app-card-sons-of-echoes' : ('app-card-' + item.package_name);
+            const card = document.getElementById(cardId);
+            if (!card) return;
+
+            card.setAttribute('data-target-version-code', String(item.version_code || 1));
+            card.setAttribute('data-target-version-name', String(item.version_name || '1.0'));
+            if (item.download_url) {
+                card.setAttribute('data-apk-url', item.download_url);
+            }
+            if (item.size_mb) {
+                card.setAttribute('data-apk-size', String(item.size_mb));
+            }
+            const verEl = card.querySelector('.badge-version');
+            if (verEl && item.version_name) {
+                verEl.textContent = 'v' + item.version_name;
+            }
+            const btnDl = card.querySelector('.btn-download');
+            if (btnDl && item.download_url) {
+                btnDl.onclick = function (e) {
+                    e.preventDefault();
+                    if (typeof window.triggerAppDownload === 'function') {
+                        window.triggerAppDownload(item.name, item.download_url, Number(item.size_mb || 10));
+                    } else {
+                        window.open(item.download_url, '_blank');
+                    }
+                };
+            }
+        });
+    }
+
+    function abrirModalPatchDinamico(slug) {
+        const catalog = window.STOPP_DYNAMIC_CATALOG || [];
+        const item = catalog.find(x => x.id === slug || x.package_name === slug);
+        if (!item) return;
+
+        let overlay = document.getElementById('stopp-dynamic-detail-modal');
+        if (!overlay) {
+            overlay = document.createElement('div');
+            overlay.id = 'stopp-dynamic-detail-modal';
+            overlay.className = 'modal-backdrop';
+            overlay.style.zIndex = '9999';
+            document.body.appendChild(overlay);
+        }
+
+        const patchesHtml = (item.patches || []).map(p => `
+            <div style="padding:10px 12px; border-radius:10px; background:rgba(255,255,255,0.05); margin-bottom:8px;">
+                <strong style="color:#a7f3d0;">${esc(String(p.release_type || 'release').toUpperCase())} v${esc(p.version_name)} (Build ${esc(p.version_code)})</strong>
+                <div style="font-size:0.84rem; color:#cbd5e1; margin-top:4px;">${(p.changelog || []).map(esc).join('<br>')}</div>
+            </div>
+        `).join('') || '<p style="color:#94a3b8;">Sem notas de patch adicionais.</p>';
+
+        overlay.innerHTML = `
+            <div class="modal-card" style="max-width:560px; max-height:85vh; overflow:auto;">
+                <div class="modal-header-app">
+                    <div>
+                        <h3 style="margin:0;">${esc(item.name)}</h3>
+                        <small style="color:#94a3b8;">${esc(item.developer)} &middot; v${esc(item.version_name)} &middot; ${esc(item.platform).toUpperCase()}</small>
+                    </div>
+                    <button class="modal-close-btn" onclick="document.getElementById('stopp-dynamic-detail-modal').style.display='none'">&times;</button>
+                </div>
+                <p style="color:#e2e8f0; font-size:0.92rem; line-height:1.5;">${esc(item.full_desc || item.short_desc)}</p>
+                <div style="margin:14px 0;">
+                    <h4 style="margin:0 0 8px 0; color:#38bdf8;">Atualizações &amp; Patches</h4>
+                    ${patchesHtml}
+                </div>
+                <div style="display:flex; gap:10px; margin-top:16px;">
+                    ${item.download_url ? `<a href="${esc(item.download_url)}" class="btn-download" style="flex:1; text-align:center; text-decoration:none; justify-content:center;" download>Transferir v${esc(item.version_name)} (${esc(item.size_mb)} MB)</a>` : ''}
+                    <button type="button" class="btn-secondary" onclick="document.getElementById('stopp-dynamic-detail-modal').style.display='none'">Fechar</button>
+                </div>
+            </div>
+        `;
+        overlay.style.display = 'flex';
+    }
+
+    function renderizarNovosItensCatalogo(catalog) {
+        const grid = document.querySelector('main.apps-grid.play-apps-grid');
+        if (!grid) return;
+
+        grid.querySelectorAll('.stopp-dynamic-card').forEach(el => el.remove());
+
+        const fixos = new Set(['com.stopp.store', 'com.vera_watt', 'com.stopp.sonsofechoes']);
+        catalog.forEach(item => {
+            if (fixos.has(item.package_name)) return;
+
+            const accent = esc(item.accent_color || '#10b981');
+            const isPc = String(item.platform || '').toLowerCase() === 'pc';
+            const iconHtml = item.icon_url
+                ? `<img src="${esc(item.icon_url)}" alt="${esc(item.name)}" style="width:100%; height:100%; object-fit:cover; border-radius:16px;">`
+                : `<span style="font-size:1.6rem; font-weight:800; color:#fff;">${esc((item.name || 'A').charAt(0).toUpperCase())}</span>`;
+
+            const card = document.createElement('article');
+            card.className = 'app-card play-app-card stopp-dynamic-card';
+            card.id = 'app-card-' + item.package_name;
+            card.setAttribute('data-package', item.package_name);
+            card.setAttribute('data-target-version-code', String(item.version_code || 1));
+            card.setAttribute('data-target-version-name', String(item.version_name || '1.0'));
+            card.setAttribute('data-app-name', item.name);
+            card.setAttribute('data-apk-url', item.download_url || '');
+            card.setAttribute('data-apk-size', String(item.size_mb || 10));
+            card.setAttribute('data-category', mapCategoriasAttr(item));
+            card.style.setProperty('--card-accent', accent);
+            card.style.setProperty('--btn-color-start', accent);
+            card.style.setProperty('--btn-color-end', '#0ea5e9');
+
+            card.innerHTML = `
+                <div>
+                    <div class="play-card-top-row">
+                        <div class="app-icon play-squircle-icon" style="background: linear-gradient(135deg, ${accent}, #0f172a); display:flex; align-items:center; justify-content:center; padding:0; overflow:hidden;">
+                            ${iconHtml}
+                        </div>
+                        <div class="play-card-title-col">
+                            <div class="play-card-title-line">
+                                <h3 class="app-title">${esc(item.name)}</h3>
+                                <span class="badge-version badge-green">v${esc(item.version_name)}</span>
+                            </div>
+                            <div class="play-card-dev">${esc(item.developer)} &bull; ${esc(item.category)}</div>
+                            <div class="play-card-rating-row">
+                                <span class="play-rating-pill">${esc(item.rating || '5.0')} &#9733;</span>
+                                <span class="play-meta-dot">&bull;</span>
+                                <span class="play-pegi-tag">${esc(item.pegi || 'PEGI 3')}</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="app-desc">${esc(item.short_desc || item.full_desc)}</p>
+                    <div class="app-specs play-specs-bar">
+                        <div class="spec-item"><span>Versão</span><strong>v${esc(item.version_name)}</strong></div>
+                        <div class="spec-item"><span>Plataforma</span><strong>${isPc ? 'PC Windows' : esc(item.platform).toUpperCase()}</strong></div>
+                        <div class="spec-item"><span>Tamanho</span><strong>~${esc(item.size_mb || 1)} MB</strong></div>
+                    </div>
+                </div>
+                <div class="card-actions play-card-actions">
+                    <button type="button" class="btn-download" data-dl-slug="${esc(item.id)}">
+                        ${isPc ? 'Transferir Build' : 'Instalar APK'}
+                    </button>
+                    <button type="button" class="btn-secondary" data-detail-slug="${esc(item.id)}">
+                        Patches &amp; Notas
+                    </button>
+                </div>
+            `;
+
+            card.querySelector('[data-detail-slug]')?.addEventListener('click', () => abrirModalPatchDinamico(item.id));
+            card.querySelector('[data-dl-slug]')?.addEventListener('click', () => {
+                if (!item.download_url) {
+                    abrirModalPatchDinamico(item.id);
+                    return;
+                }
+                if (typeof window.triggerAppDownload === 'function') {
+                    window.triggerAppDownload(item.name, item.download_url, Number(item.size_mb || 10));
+                } else {
+                    window.open(item.download_url, '_blank');
+                }
+            });
+
+            grid.appendChild(card);
+        });
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', carregarCatalogoDinamico);
+    } else {
+        carregarCatalogoDinamico();
+    }
+})();

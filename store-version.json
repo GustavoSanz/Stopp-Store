@@ -1,36 +1,187 @@
 {
-    "store_version_code":  9,
-    "store_version_name":  "0.9-Beta",
-    "store_apk_url":  "https://gustavosanz.github.io/Stopp-Store/assets/apks/StoppStore-v0.9-Beta.apk",
-    "store_update_message":  "Nova versao v0.9-Beta (Build 9): A Stopp Store e agora uma aplicacao 100% Nativa Android em Jetpack Compose (Material 3) independente do site, com 0 transbordos de ecra, sessao persistente nativa e instalador direto estilo Google Play Store.",
-    "store_changelog":  [
-                            "App 100% Nativa Android em Jetpack Compose (Material 3): deixou de transmitir o site num WebView e corre agora de forma 100% independente no telemovel.",
-                            "Design autentico Google Play Store (Material You Dark) com barra de pesquisa superior, abas sublinhadas (Para ti, Em destaque, Energia \u0026 IoT, Jogos, Ferramentas) e barra inferior nativa.",
-                            "Zero transbordos de layout (0 Transbordos confirmados pela IA Stopp Sentinel) e ecra bloqueado na vertical.",
-                            "Sessao de conta guardada nativamente nas SharedPreferences do Android e leitura em tempo real das aplicacoes instaladas via PackageManager."
-                        ],
-    "system_notice":  {
-                          "active":  false,
-                          "level":  "info",
-                          "title":  "Stopp Store v0.9-Beta Nativa",
-                          "message":  "Aplicacao 100% nativa em Jetpack Compose e controlo real de lampadas WiZ v2 na VeraWatt v0.7.4-Beta ativos.",
-                          "timestamp":  "03/11/2026 16:45",
-                          "dismissible":  true
-                      },
-    "apps":  {
-                 "com.vera_watt":  {
-                                       "name":  "Vera Watt",
-                                       "version_code":  14,
-                                       "version_name":  "0.7.7-Beta",
-                                       "apk_url":  "assets/apks/VeraWatt-v0.7.7-Beta.apk",
-                                       "package_name":  "com.vera_watt",
-                                       "size_mb":  47,
-                                       "changelog":  [
-                                                         "Nova aba dedicada Smart IoT com controlo RGB de luzes, comando completo de Smart TV com Ambilight e climatizacao AC.",
-                                                         "Ecra de primeira vez com animacao de radar orbital e sincronizacao Matter 1.4 para a aba Smart Things.",
-                                                         "Redesign Google Play Store (Material You Dark) na Stopp Store e barra inferior otimizada na VeraWatt.",
-                                                         "Compilacao automatica v0.7.7-Beta (Build 14)."
-                                                     ]
-                                   }
-             }
+    "store_version_code": 9,
+    "store_version_name": "0.9-Beta",
+    "store_apk_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/StoppStore-v0.9-Beta.apk",
+    "store_update_message": "Atualização Stopp Store v0.9-Beta disponível com catálogo dinâmico e suporte a patches.",
+    "store_changelog": [
+        "App 100% Nativa Android em Jetpack Compose (Material 3).",
+        "Sessão guardada nativamente e deteção em tempo real via PackageManager."
+    ],
+    "system_notice": {
+        "active": false,
+        "level": "info",
+        "title": "Stopp Store Developer Sync",
+        "message": "Catálogo sincronizado com sucesso.",
+        "timestamp": "04/12/2026 22:32",
+        "dismissible": true
+    },
+    "apps": {
+        "com.vera_watt": {
+            "name": "Vera Watt",
+            "platform": "android",
+            "category": "Energia & IoT",
+            "version_code": 14,
+            "version_name": "0.7.7-Beta",
+            "apk_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/VeraWatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
+            "download_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/VeraWatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
+            "package_name": "com.vera_watt",
+            "size_mb": 66,
+            "icon_url": "https://gustavosanz.github.io/Stopp-Store/assets/img/verawatt_ativo2_4x.png",
+            "changelog": [
+                "Live da app sincronizado em tempo real com api_telemetria.php via smart_token.",
+                "Controlo Smart Things multi-marca e ciclo semanal de faturação."
+            ]
+        },
+        "com.stopp.sonsofechoes": {
+            "name": "Sons of Echoes",
+            "platform": "pc",
+            "category": "Jogos",
+            "version_code": 1,
+            "version_name": "0.2-Alpha",
+            "apk_url": "",
+            "download_url": "",
+            "package_name": "com.stopp.sonsofechoes",
+            "size_mb": 120,
+            "icon_url": "https://gustavosanz.github.io/Stopp-Store/assets/img/orin_character.png",
+            "changelog": [
+                "Build Alpha 0.2 disponível para transferência em PC Windows.",
+                "Sistema de iluminação dinâmica e reflexos na água."
+            ]
+        }
+    },
+    "catalog": [
+        {
+            "id": "stoppstore",
+            "id_app": 1,
+            "package_name": "com.stopp.store",
+            "name": "Stopp Store",
+            "developer": "Stopp Studio (Gustavo Sanz)",
+            "platform": "android",
+            "category": "Ferramentas",
+            "short_desc": "Loja Oficial 100% Nativa Android • Material You",
+            "full_desc": "Aplicação 100% nativa Android construída em Jetpack Compose com deteção de pacotes instalados, atualizações num toque e instalador direto.",
+            "accent_color": "#0ea5e9",
+            "icon_url": "assets/img/icon.svg",
+            "rating": "5.0",
+            "pegi": "PEGI 3",
+            "version_code": 9,
+            "version_name": "0.9-Beta",
+            "size_mb": 21,
+            "apk_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/StoppStore-v0.9-Beta.apk",
+            "download_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/StoppStore-v0.9-Beta.apk",
+            "web_portal_url": "https://gustavosanz.github.io/Stopp-Store/stoppstore.html",
+            "changelog": [
+                "App 100% Nativa Android em Jetpack Compose (Material 3).",
+                "Sessão guardada nativamente e deteção em tempo real via PackageManager."
+            ],
+            "patches": [
+                {
+                    "id_release": 1,
+                    "release_type": "release",
+                    "version_code": 9,
+                    "version_name": "0.9-Beta",
+                    "file_name": "StoppStore-v0.9-Beta.apk",
+                    "file_size_bytes": 22020096,
+                    "sha256": "                                                                ",
+                    "download_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/StoppStore-v0.9-Beta.apk",
+                    "changelog": [
+                        "App 100% Nativa Android em Jetpack Compose (Material 3).",
+                        "Sessão guardada nativamente e deteção em tempo real via PackageManager."
+                    ],
+                    "published_to_github": true,
+                    "created_at": "2026-12-04 21:32:27.014076"
+                }
+            ],
+            "updated_at": "2026-12-04 21:32:27.009775"
+        },
+        {
+            "id": "verawatt",
+            "id_app": 2,
+            "package_name": "com.vera_watt",
+            "name": "Vera Watt",
+            "developer": "VeraWatt Energy & Smart IoT",
+            "platform": "android",
+            "category": "Energia & IoT",
+            "short_desc": "Energia Inteligente • Controlo WiZ v2 LAN UDP & Smart Home",
+            "full_desc": "Ecossistema renovável inteligente com controlo direto de lâmpadas WiZ v2, Smart TV, telemetria solar sincronizada ao vivo e faturação semanal.",
+            "accent_color": "#10b981",
+            "icon_url": "https://gustavosanz.github.io/Stopp-Store/assets/img/verawatt_ativo2_4x.png",
+            "rating": "5.0",
+            "pegi": "PEGI 3",
+            "version_code": 14,
+            "version_name": "0.7.7-Beta",
+            "size_mb": 66,
+            "apk_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/VeraWatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
+            "download_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/VeraWatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
+            "web_portal_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/VeraWatt/",
+            "changelog": [
+                "Live da app sincronizado em tempo real com api_telemetria.php via smart_token.",
+                "Controlo Smart Things multi-marca e ciclo semanal de faturação."
+            ],
+            "patches": [
+                {
+                    "id_release": 2,
+                    "release_type": "release",
+                    "version_code": 14,
+                    "version_name": "0.7.7-Beta",
+                    "file_name": "VeraWatt-v0.7.7-Beta.apk",
+                    "file_size_bytes": 69206016,
+                    "sha256": "                                                                ",
+                    "download_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/VeraWatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
+                    "changelog": [
+                        "Live da app sincronizado em tempo real com api_telemetria.php via smart_token.",
+                        "Controlo Smart Things multi-marca e ciclo semanal de faturação."
+                    ],
+                    "published_to_github": true,
+                    "created_at": "2026-12-04 21:32:27.023653"
+                }
+            ],
+            "updated_at": "2026-12-04 21:32:27.023122"
+        },
+        {
+            "id": "sons-of-echoes",
+            "id_app": 3,
+            "package_name": "com.stopp.sonsofechoes",
+            "name": "Sons of Echoes",
+            "developer": "Stopp Gaming Studio",
+            "platform": "pc",
+            "category": "Jogos",
+            "short_desc": "Ação & Aventura 2D • Exclusivo PC Windows",
+            "full_desc": "Explora ruínas místicas, portais arcanos e combates dinâmicos na pele de Orin. Desenvolvido em GameMaker com iluminação atmosférica.",
+            "accent_color": "#f59e0b",
+            "icon_url": "https://gustavosanz.github.io/Stopp-Store/assets/img/orin_character.png",
+            "rating": "4.9",
+            "pegi": "PEGI 12",
+            "version_code": 1,
+            "version_name": "0.2-Alpha",
+            "size_mb": 120,
+            "apk_url": "",
+            "download_url": "",
+            "web_portal_url": "https://gustavosanz.github.io/Stopp-Store/sons-of-echoes.html",
+            "changelog": [
+                "Build Alpha 0.2 disponível para transferência em PC Windows.",
+                "Sistema de iluminação dinâmica e reflexos na água."
+            ],
+            "patches": [
+                {
+                    "id_release": 3,
+                    "release_type": "release",
+                    "version_code": 1,
+                    "version_name": "0.2-Alpha",
+                    "file_name": "",
+                    "file_size_bytes": 125829120,
+                    "sha256": "                                                                ",
+                    "download_url": "",
+                    "changelog": [
+                        "Build Alpha 0.2 disponível para transferência em PC Windows.",
+                        "Sistema de iluminação dinâmica e reflexos na água."
+                    ],
+                    "published_to_github": true,
+                    "created_at": "2026-12-04 21:32:27.024297"
+                }
+            ],
+            "updated_at": "2026-12-04 21:32:27.024008"
+        }
+    ],
+    "generated_at": "2026-12-04T22:32:27+01:00"
 }
