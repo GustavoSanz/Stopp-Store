@@ -4334,9 +4334,22 @@ header.play-store-header {
 /* 5. Play Store App Cards Grid */
 .play-apps-grid {
     display: grid !important;
-    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)) !important;
-    gap: 14px !important;
-    margin-bottom: 24px !important;
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)) !important;
+    gap: 18px !important;
+    margin-bottom: 28px !important;
+}
+
+@media (min-width: 1220px) {
+    .play-apps-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    }
+}
+
+.play-section-heading-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
 }
 
 .play-app-card {
@@ -4687,4 +4700,28 @@ header.play-store-header {
 #download-modal .progress-fill {
     background: linear-gradient(90deg, #10b981, #06b6d4) !important;
     border-radius: 999px !important;
+}
+
+/* 8. PC / Desktop Layout Refinement (Wider container, zero banner overlap, clean card grid) */
+@media (min-width: 960px) {
+    .container {
+        max-width: 1380px !important;
+        padding: 1.8rem 2rem !important;
+    }
+
+    .promo-banner {
+        margin: 18px 0 26px 0 !important;
+        max-width: 100% !important;
+    }
+
+    .play-apps-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 18px !important;
+    }
+}
+
+@media (min-width: 1280px) {
+    .play-apps-grid {
+        grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)) !important;
+    }
 }
