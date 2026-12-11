@@ -13,7 +13,7 @@
         "level": "info",
         "title": "Stopp Store Developer Sync",
         "message": "Catálogo sincronizado com sucesso.",
-        "timestamp": "11/12/2026 17:31",
+        "timestamp": "11/12/2026 22:55",
         "dismissible": true
     },
     "apps": {
@@ -53,18 +53,17 @@
             "name": "Livrify",
             "platform": "android",
             "category": "Livros & Leitura",
-            "version_code": 3,
-            "version_name": "1.2 - Beta",
-            "apk_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-173109-Livrify.apk",
-            "download_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-173109-Livrify.apk",
+            "version_code": 4,
+            "version_name": "1.2.1 - Beta",
+            "apk_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-225459-Livrify.apk",
+            "download_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-225459-Livrify.apk",
             "package_name": "pt.livrify.virtualbooks.app",
             "size_mb": 8,
             "icon_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/StoppStore-Admin/uploads/icons/livrify-1797000900.png",
             "changelog": [
-                "Novo design do Figma no Onboarding (3 slides), ecrã de entrada, Login e Registo.",
-                "Início de sessão com conta Google (OAuth 2.0) ligado ao PostgreSQL.",
-                "Recomendações de IA (Ollama / Gemini) corrigidas para funcionar pelo Tailscale Funnel.",
-                "Estúdio de Voz Gemini 3.8 TTS e sistema de Auto-Update melhorado."
+                "- Implementado início de sessão nativo com conta Google no Android",
+                "- Corrigido o fluxo de autenticação Google com o servidor",
+                "- Melhorias gerais de estabilidade e compatibilidade"
             ]
         }
     },
@@ -257,19 +256,36 @@
             "icon_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/StoppStore-Admin/uploads/icons/livrify-1797000900.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 3,
-            "version_name": "1.2 - Beta",
+            "version_code": 4,
+            "version_name": "1.2.1 - Beta",
             "size_mb": 8,
-            "apk_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-173109-Livrify.apk",
-            "download_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-173109-Livrify.apk",
+            "apk_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-225459-Livrify.apk",
+            "download_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-225459-Livrify.apk",
             "web_portal_url": "",
             "changelog": [
-                "Novo design do Figma no Onboarding (3 slides), ecrã de entrada, Login e Registo.",
-                "Início de sessão com conta Google (OAuth 2.0) ligado ao PostgreSQL.",
-                "Recomendações de IA (Ollama / Gemini) corrigidas para funcionar pelo Tailscale Funnel.",
-                "Estúdio de Voz Gemini 3.8 TTS e sistema de Auto-Update melhorado."
+                "- Implementado início de sessão nativo com conta Google no Android",
+                "- Corrigido o fluxo de autenticação Google com o servidor",
+                "- Melhorias gerais de estabilidade e compatibilidade"
             ],
             "patches": [
+                {
+                    "id_release": 7,
+                    "release_type": "patch",
+                    "review_status": "approved",
+                    "version_code": 4,
+                    "version_name": "1.2.1 - Beta",
+                    "file_name": "20261211-225459-Livrify.apk",
+                    "file_size_bytes": 8265650,
+                    "sha256": "27eb540da7c3f9abc8c064cd6bd93e6ca2155b483f2a0c4721241324b6000e52",
+                    "download_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-225459-Livrify.apk",
+                    "changelog": [
+                        "- Implementado início de sessão nativo com conta Google no Android",
+                        "- Corrigido o fluxo de autenticação Google com o servidor",
+                        "- Melhorias gerais de estabilidade e compatibilidade"
+                    ],
+                    "published_to_github": true,
+                    "created_at": "2026-12-11 21:55:00.202455"
+                },
                 {
                     "id_release": 6,
                     "release_type": "release",
@@ -308,8 +324,8 @@
                     "created_at": "2026-12-11 14:55:15.017503"
                 }
             ],
-            "updated_at": "2026-12-11 16:31:10.152565"
+            "updated_at": "2026-12-11 21:55:00.252793"
         }
     ],
-    "generated_at": "2026-12-11T17:31:10+01:00"
+    "generated_at": "2026-12-11T22:55:00+01:00"
 }
