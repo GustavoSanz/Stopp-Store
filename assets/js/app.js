@@ -3094,40 +3094,52 @@ const StoppAuth = {
             return;
         }
 
-        // Se estivermos no navegador web:
+        // Se estivermos no navegador web, trocar o código pelo nosso backend PHP (sem CORS nem corsproxy.io 401)
         try {
             const bodyParams = new URLSearchParams();
             bodyParams.append('client_id', clientId);
-            bodyParams.append('client_secret', clientSecret);
+            if (clientSecret) {
+                bodyParams.append('client_secret', clientSecret);
+            }
             bodyParams.append('code', code);
             bodyParams.append('redirect_uri', redirectUri);
 
-            let res;
-            try {
-                res = await fetch('https://github.com/login/oauth/access_token', {
-                    method: 'POST',
-                    headers: {
-                        'Accept': 'application/json',
-                        'Content-Type': 'application/x-www-form-urlencoded'
-                    },
-                    body: bodyParams.toString()
-                });
-            } catch (corsErr) {
-                res = await fetch('https://corsproxy.io/?url=' + encodeURIComponent('https://github.com/login/oauth/access_token'), {
-                    method: 'POST',
-                    headers: {
-                        'Accept': 'application/json',
-                        'Content-Type': 'application/x-www-form-urlencoded'
-                    },
-                    body: bodyParams.toString()
-                });
+            const isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+            const endpoints = isLocal
+                ? [
+                    'http://localhost/2%C2%BA_Ano/StoppStore-Admin/oauth_github.php',
+                    'https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/StoppStore-Admin/oauth_github.php'
+                ]
+                : [
+                    'https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/StoppStore-Admin/oauth_github.php'
+                ];
+
+            let res = null;
+            let lastNetErr = null;
+            for (const url of endpoints) {
+                try {
+                    res = await fetch(url, {
+                        method: 'POST',
+                        headers: {
+                            'Accept': 'application/json',
+                            'Content-Type': 'application/x-www-form-urlencoded'
+                        },
+                        body: bodyParams.toString()
+                    });
+                    if (res) break;
+                } catch (netErr) {
+                    lastNetErr = netErr;
+                }
             }
 
+            if (!res) {
+                throw new Error('Servidor Tailscale/XAMPP indisponível. Liga o XAMPP + Tailscale Funnel ou usa PAT.');
+            }
+
+            const data = await res.json().catch(() => ({}));
             if (!res.ok) {
-                throw new Error('Código HTTP do GitHub: ' + res.status);
+                throw new Error(data.error_description || ('Código HTTP do servidor OAuth: ' + res.status));
             }
-
-            const data = await res.json();
             if (data.error) {
                 throw new Error(data.error_description || data.error);
             }
