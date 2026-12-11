@@ -1,10 +1,15 @@
 {
-    "generated_at": "2026-12-04T23:17:51+01:00",
-    "count": 3,
+    "generated_at": "2026-12-11T15:55:15+01:00",
+    "count": 4,
     "catalog": [
         {
             "id": "stoppstore",
             "id_app": 1,
+            "id_developer": 0,
+            "review_status": "approved",
+            "review_notes": "",
+            "ai_review_report": "",
+            "ai_risk_level": "low",
             "package_name": "com.stopp.store",
             "name": "Stopp Store",
             "developer": "Stopp Studio (Gustavo Sanz)",
@@ -31,6 +36,7 @@
                 {
                     "id_release": 4,
                     "release_type": "release",
+                    "review_status": "approved",
                     "version_code": 10,
                     "version_name": "1.0",
                     "file_name": "StoppStore-v1.0.apk",
@@ -48,6 +54,7 @@
                 {
                     "id_release": 1,
                     "release_type": "release",
+                    "review_status": "approved",
                     "version_code": 9,
                     "version_name": "0.9-Beta",
                     "file_name": "StoppStore-v0.9-Beta.apk",
@@ -67,6 +74,11 @@
         {
             "id": "verawatt",
             "id_app": 2,
+            "id_developer": 0,
+            "review_status": "approved",
+            "review_notes": "",
+            "ai_review_report": "",
+            "ai_risk_level": "low",
             "package_name": "com.vera_watt",
             "name": "Vera Watt",
             "developer": "VeraWatt Energy & Smart IoT",
@@ -92,6 +104,7 @@
                 {
                     "id_release": 2,
                     "release_type": "release",
+                    "review_status": "approved",
                     "version_code": 14,
                     "version_name": "0.7.7-Beta",
                     "file_name": "VeraWatt-v0.7.7-Beta.apk",
@@ -111,6 +124,11 @@
         {
             "id": "sons-of-echoes",
             "id_app": 3,
+            "id_developer": 0,
+            "review_status": "approved",
+            "review_notes": "",
+            "ai_review_report": "",
+            "ai_risk_level": "low",
             "package_name": "com.stopp.sonsofechoes",
             "name": "Sons of Echoes",
             "developer": "Stopp Gaming Studio",
@@ -136,6 +154,7 @@
                 {
                     "id_release": 3,
                     "release_type": "release",
+                    "review_status": "approved",
                     "version_code": 1,
                     "version_name": "0.2-Alpha",
                     "file_name": "",
@@ -151,6 +170,58 @@
                 }
             ],
             "updated_at": "2026-12-04 21:32:27.024008"
+        },
+        {
+            "id": "livrify",
+            "id_app": 4,
+            "id_developer": 0,
+            "review_status": "approved",
+            "review_notes": "",
+            "ai_review_report": "[Modelo: llama3.2:3b]\nRISCO: MÉDIO\nRECOMENDACAO: APROVAR\nMOTIVO: O ficheiro APK está bem estruturado e não apresenta erros óbvios, mas é necessário verificar a consistência dos dados armazenados em PostgreSQL e garantir que as atualizações automáticas via Stopp Store não apresentem vulnerabilidades de segurança.\n\nFicheiro: 20261211-155500-Livrify.apk | Extensão: .apk | Tamanho: 6.16 MB",
+            "ai_risk_level": "medium",
+            "package_name": "pt.livrify.virtualbooks.app",
+            "name": "Livrify",
+            "developer": "Stopp Studio",
+            "platform": "android",
+            "category": "Livros & Leitura",
+            "short_desc": "Livraria virtual e leitor de livros completos com TextBook, IA e audiolivro expressivo.",
+            "full_desc": "Livrify é uma livraria virtual mobile com leitura integral de livros de domínio público, caderno TextBook para destaques e notas, recomendações inteligentes com IA, narração em audiolivro com vozes expressivas e Modo Teatro, sincronização em PostgreSQL e atualizações automáticas via Stopp Store.",
+            "accent_color": "#10b981",
+            "icon_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/StoppStore-Admin/uploads/icons/livrify-1797000900.png",
+            "rating": "5.0",
+            "pegi": "PEGI 3",
+            "version_code": 2,
+            "version_name": "1.1-beta",
+            "size_mb": 7,
+            "apk_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-155500-Livrify.apk",
+            "download_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-155500-Livrify.apk",
+            "web_portal_url": "",
+            "changelog": [
+                "Novo ícone Livrify e Splash Screen animada com livro 3D.",
+                "Audiolivro renovado com vozes expressivas e Modo Teatro (Gemini 3.8 TTS).",
+                "Sincronização com PostgreSQL e Auto-Update integrado com a Stopp Store."
+            ],
+            "patches": [
+                {
+                    "id_release": 5,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 2,
+                    "version_name": "1.1-beta",
+                    "file_name": "20261211-155500-Livrify.apk",
+                    "file_size_bytes": 6455754,
+                    "sha256": "88b9bfa26649d8459c568db1b99a18d32740cfa855fb2a9a3b454d7bf9e9b9ef",
+                    "download_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-155500-Livrify.apk",
+                    "changelog": [
+                        "Novo ícone Livrify e Splash Screen animada com livro 3D.",
+                        "Audiolivro renovado com vozes expressivas e Modo Teatro (Gemini 3.8 TTS).",
+                        "Sincronização com PostgreSQL e Auto-Update integrado com a Stopp Store."
+                    ],
+                    "published_to_github": true,
+                    "created_at": "2026-12-11 14:55:15.017503"
+                }
+            ],
+            "updated_at": "2026-12-11 14:55:15.002727"
         }
     ]
 }
