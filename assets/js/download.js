@@ -24,14 +24,19 @@ function triggerAppDownload(appName, apkUrl, fileSizeMb = 64) {
         return;
     }
 
-    // 3. Guia de Seguranca Google Play Protect: Exibido apenas antes da primeira instalacao de APK
+    // 3. Guia de Seguranca Google Play Protect + Samsung Bloqueador Automatico: Exibido antes da primeira instalacao de APK
+    const isApkTarget = !!apkUrl && (/\.apk(\?|$)/i.test(apkUrl) || apkUrl.includes('download.php')) && !/\.exe(\?|$)/i.test(apkUrl) && !/\.zip(\?|$)/i.test(apkUrl);
     const hasSeenPlayProtect = localStorage.getItem('stopp_play_protect_acknowledged') === 'true';
-    if (!hasSeenPlayProtect && isAndroid && apkUrl && apkUrl.endsWith('.apk')) {
+    if (!hasSeenPlayProtect && isAndroid && isApkTarget) {
         window.__pendingAppInstall = { appName, apkUrl, fileSizeMb };
         if (typeof openPlayProtectModal === 'function') {
             openPlayProtectModal();
             return;
         }
+    }
+
+    if (typeof applySamsungProtectionNotice === 'function') {
+        applySamsungProtectionNotice();
     }
 
     const modal = document.getElementById('download-modal');
@@ -130,7 +135,7 @@ function triggerAppDownload(appName, apkUrl, fileSizeMb = 64) {
                 showErrorModal({
                     title: 'Falha na Instalação de ' + appName,
                     message: 'O instalador do Android recusou a instalação do pacote.',
-                    details: errorMsg || 'Provável conflito com uma versão anterior instalada com assinatura diferente, ou permissões de fontes desconhecidas pendentes.',
+                    details: errorMsg || 'Verifica se o Bloqueador Automático da Samsung (Definições > Segurança e privacidade) está desativado, ou se existe conflito com uma versão anterior instalada.',
                     appName: appName,
                     pkg: appPkg,
                     retryFn: () => triggerAppDownload(appName, apkUrl, fileSizeMb)

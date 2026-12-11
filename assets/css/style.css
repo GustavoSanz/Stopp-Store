@@ -3253,6 +3253,73 @@ body {
     line-height: 1.45;
 }
 
+.samsung-blocker-box {
+    background: rgba(245, 158, 11, 0.08);
+    border: 1px solid rgba(245, 158, 11, 0.32);
+    border-radius: 14px;
+    padding: 13px 14px;
+    margin-bottom: 16px;
+}
+
+.samsung-blocker-box.detected {
+    background: rgba(245, 158, 11, 0.16);
+    border-color: rgba(251, 191, 36, 0.72);
+    box-shadow: 0 0 22px rgba(245, 158, 11, 0.18);
+}
+
+.samsung-blocker-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+}
+
+.samsung-badge {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: rgba(245, 158, 11, 0.24);
+    color: #fde68a;
+    border: 1px solid rgba(251, 191, 36, 0.45);
+}
+
+.samsung-blocker-head strong {
+    font-size: 0.9rem;
+    color: #fef3c7;
+}
+
+.samsung-blocker-note {
+    font-size: 0.8rem;
+    color: #e2e8f0;
+    margin: 0 0 8px 0;
+    line-height: 1.45;
+}
+
+.samsung-blocker-box details summary {
+    cursor: pointer;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #fcd34d;
+    padding: 4px 0;
+}
+
+.samsung-steps-list {
+    margin: 8px 0 2px 0;
+    padding-left: 18px;
+    font-size: 0.8rem;
+    color: #f1f5f9;
+    line-height: 1.5;
+}
+
+.samsung-steps-list li + li {
+    margin-top: 4px;
+}
+
 /* -------------------------------------------------------------
    Changelog Screen / Modal Redesign
    ------------------------------------------------------------- */

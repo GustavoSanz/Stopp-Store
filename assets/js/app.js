@@ -2360,8 +2360,54 @@ function scrollToShelf() {
     }
 }
 
+async function detectSamsungDevice() {
+    try {
+        const ua = (typeof navigator !== 'undefined' && navigator.userAgent) ? navigator.userAgent : '';
+        if (/Samsung|SamsungBrowser|SM-[A-Z0-9]+|GT-[A-Z0-9]+|SCH-|SGH-|SHV-/i.test(ua)) {
+            return { isSamsung: true, model: (ua.match(/\b(SM-[A-Z0-9]+|GT-[A-Z0-9]+)\b/i) || [])[1] || 'Samsung Galaxy' };
+        }
+        const uaData = typeof navigator !== 'undefined' ? navigator.userAgentData : null;
+        if (uaData) {
+            if (Array.isArray(uaData.brands) && uaData.brands.some(b => /Samsung/i.test(b.brand || ''))) {
+                return { isSamsung: true, model: 'Samsung Galaxy' };
+            }
+            if (typeof uaData.getHighEntropyValues === 'function') {
+                const hints = await uaData.getHighEntropyValues(['model', 'platform']).catch(() => ({}));
+                const model = String(hints?.model || '');
+                if (/^(SM-|GT-|SCH-|SGH-|SHV-)|Samsung|Galaxy/i.test(model)) {
+                    return { isSamsung: true, model: model };
+                }
+            }
+        }
+    } catch (e) {}
+    return { isSamsung: false, model: '' };
+}
+
+function applySamsungProtectionNotice() {
+    detectSamsungDevice().then(info => {
+        const box = document.getElementById('samsung-blocker-box');
+        const badge = document.getElementById('samsung-detected-badge');
+        const note = document.getElementById('samsung-blocker-note');
+        const details = document.getElementById('samsung-blocker-details');
+        const dlTip = document.getElementById('dl-samsung-tip');
+
+        if (info.isSamsung) {
+            if (box) box.classList.add('detected');
+            if (badge) badge.textContent = 'Samsung Detetado' + (info.model && info.model !== 'Samsung Galaxy' ? ' (' + info.model + ')' : '');
+            if (note) note.textContent = 'O teu telemóvel é Samsung: se a instalação aparecer bloqueada logo ao abrir o APK, desativa primeiro o Bloqueador Automático antes de tentar instalar.';
+            if (details) details.open = true;
+            if (dlTip) dlTip.style.display = 'block';
+        } else {
+            if (box) box.classList.remove('detected');
+            if (badge) badge.textContent = 'Usas Samsung Galaxy?';
+            if (dlTip) dlTip.style.display = 'none';
+        }
+    });
+}
+
 function openPlayProtectModal() {
     StoppAudio.play('tap');
+    applySamsungProtectionNotice();
     const modal = document.getElementById('modal-play-protect');
     if (modal) {
         // Mostrar o modal imediatamente para feedback visual
@@ -3708,6 +3754,8 @@ window.dismissSplashScreen = dismissSplashScreen;
 window.replaySplashScreen = replaySplashScreen;
 window.dockNavigate = dockNavigate;
 window.scrollToShelf = scrollToShelf;
+window.detectSamsungDevice = detectSamsungDevice;
+window.applySamsungProtectionNotice = applySamsungProtectionNotice;
 window.openPlayProtectModal = openPlayProtectModal;
 window.closePlayProtectModal = closePlayProtectModal;
 window.confirmPlayProtectAndInstall = confirmPlayProtectAndInstall;

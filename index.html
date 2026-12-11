@@ -503,6 +503,9 @@
                 <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem; line-height: 1.6;">
                     O ficheiro foi transferido com sucesso. Abre o ficheiro transferido no teu telemóvel ou computador para concluir a instalação.
                 </p>
+                <p id="dl-samsung-tip" style="display: none; color: #fde68a; background: rgba(245, 158, 11, 0.12); border: 1px solid rgba(245, 158, 11, 0.35); border-radius: 10px; padding: 10px 12px; font-size: 0.82rem; margin-bottom: 1rem; line-height: 1.45;">
+                    <strong>Samsung Galaxy:</strong> Se o sistema bloquear o ficheiro, desativa primeiro o <strong>Bloqueador automático</strong> em <em>Definições &rarr; Segurança e privacidade</em>.
+                </p>
                 <button class="btn-download" style="width: 100%;" onclick="closeDownloadModal()">
                     Concluir
                 </button>
@@ -952,19 +955,38 @@
 
             <div class="protect-summary-box">
                 <div class="protect-status-banner">
-                    <div class="protect-status-icon">✓</div>
+                    <div class="protect-status-icon">&#10003;</div>
                     <div>
-                        <strong>A Play Store vai avisar para verificar?</strong>
-                        <p>Sim, apenas na 1ª instalação de cada APK novo.</p>
+                        <strong>O telemóvel vai avisar antes de instalar?</strong>
+                        <p>Sim, apenas na 1.ª instalação (Google Play Protect ou Bloqueador Samsung).</p>
                     </div>
                 </div>
                 <p class="protect-explainer">
-                    Como a Stopp Store é uma plataforma independente e aberta concebida para programadores, distribui APKs diretos sem intermediação da Google Play Store. O Android ativa o seu mecanismo preventivo de segurança padrão para pacotes externos.
+                    Como a Stopp Store é uma plataforma independente e aberta para programadores, distribui APKs diretos fora da Play Store. Em telemóveis recentes (sobretudo Samsung Galaxy), há uma proteção extra que precisa de ser desativada uma vez.
                 </p>
             </div>
 
+            <div class="samsung-blocker-box" id="samsung-blocker-box">
+                <div class="samsung-blocker-head">
+                    <span class="samsung-badge" id="samsung-detected-badge">Atenção Samsung Galaxy</span>
+                    <strong id="samsung-blocker-title">Bloqueador Automático (One UI 6+)</strong>
+                </div>
+                <p class="samsung-blocker-note" id="samsung-blocker-note">
+                    Nos Samsung recentes, esta opção vem ligada de origem e impede a instalação de qualquer APK (mesmo tentando permitir pelo browser).
+                </p>
+                <details id="samsung-blocker-details">
+                    <summary>Como desativar no Samsung em 10 segundos</summary>
+                    <ol class="samsung-steps-list">
+                        <li>Abre as <strong>Definições</strong> do telemóvel (roda dentada).</li>
+                        <li>Entra em <strong>Segurança e privacidade</strong> &rarr; toca em <strong>Bloqueador automático</strong>.</li>
+                        <li><strong>Desativa</strong> o interruptor <strong>Bloqueador automático</strong> (podes voltar a ligar depois de instalar a app).</li>
+                        <li>Volta ao ficheiro transferido e toca em <strong>Instalar</strong>.</li>
+                    </ol>
+                </details>
+            </div>
+
             <div class="protect-steps">
-                <h4>O que fazer se surgir o aviso no telemóvel:</h4>
+                <h4>E se surgir o aviso do Google Play Protect / Origem Desconhecida:</h4>
                 <div class="protect-step-item">
                     <div class="step-num">1</div>
                     <div class="step-desc">
