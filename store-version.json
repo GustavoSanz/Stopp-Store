@@ -13,7 +13,7 @@
         "level": "info",
         "title": "Stopp Store Developer Sync",
         "message": "Catálogo sincronizado com sucesso.",
-        "timestamp": "11/12/2026 15:55",
+        "timestamp": "11/12/2026 17:31",
         "dismissible": true
     },
     "apps": {
@@ -53,17 +53,18 @@
             "name": "Livrify",
             "platform": "android",
             "category": "Livros & Leitura",
-            "version_code": 2,
-            "version_name": "1.1-beta",
-            "apk_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-155500-Livrify.apk",
-            "download_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-155500-Livrify.apk",
+            "version_code": 3,
+            "version_name": "1.2 - Beta",
+            "apk_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-173109-Livrify.apk",
+            "download_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-173109-Livrify.apk",
             "package_name": "pt.livrify.virtualbooks.app",
-            "size_mb": 7,
+            "size_mb": 8,
             "icon_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/StoppStore-Admin/uploads/icons/livrify-1797000900.png",
             "changelog": [
-                "Novo ícone Livrify e Splash Screen animada com livro 3D.",
-                "Audiolivro renovado com vozes expressivas e Modo Teatro (Gemini 3.8 TTS).",
-                "Sincronização com PostgreSQL e Auto-Update integrado com a Stopp Store."
+                "Novo design do Figma no Onboarding (3 slides), ecrã de entrada, Login e Registo.",
+                "Início de sessão com conta Google (OAuth 2.0) ligado ao PostgreSQL.",
+                "Recomendações de IA (Ollama / Gemini) corrigidas para funcionar pelo Tailscale Funnel.",
+                "Estúdio de Voz Gemini 3.8 TTS e sistema de Auto-Update melhorado."
             ]
         }
     },
@@ -256,18 +257,38 @@
             "icon_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/StoppStore-Admin/uploads/icons/livrify-1797000900.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 2,
-            "version_name": "1.1-beta",
-            "size_mb": 7,
-            "apk_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-155500-Livrify.apk",
-            "download_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-155500-Livrify.apk",
+            "version_code": 3,
+            "version_name": "1.2 - Beta",
+            "size_mb": 8,
+            "apk_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-173109-Livrify.apk",
+            "download_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-173109-Livrify.apk",
             "web_portal_url": "",
             "changelog": [
-                "Novo ícone Livrify e Splash Screen animada com livro 3D.",
-                "Audiolivro renovado com vozes expressivas e Modo Teatro (Gemini 3.8 TTS).",
-                "Sincronização com PostgreSQL e Auto-Update integrado com a Stopp Store."
+                "Novo design do Figma no Onboarding (3 slides), ecrã de entrada, Login e Registo.",
+                "Início de sessão com conta Google (OAuth 2.0) ligado ao PostgreSQL.",
+                "Recomendações de IA (Ollama / Gemini) corrigidas para funcionar pelo Tailscale Funnel.",
+                "Estúdio de Voz Gemini 3.8 TTS e sistema de Auto-Update melhorado."
             ],
             "patches": [
+                {
+                    "id_release": 6,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 3,
+                    "version_name": "1.2 - Beta",
+                    "file_name": "20261211-173109-Livrify.apk",
+                    "file_size_bytes": 7427995,
+                    "sha256": "dde4a9ef51a0e367b552ed95628de9fd7d9a688ca37b334349d42d7feb466e60",
+                    "download_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-173109-Livrify.apk",
+                    "changelog": [
+                        "Novo design do Figma no Onboarding (3 slides), ecrã de entrada, Login e Registo.",
+                        "Início de sessão com conta Google (OAuth 2.0) ligado ao PostgreSQL.",
+                        "Recomendações de IA (Ollama / Gemini) corrigidas para funcionar pelo Tailscale Funnel.",
+                        "Estúdio de Voz Gemini 3.8 TTS e sistema de Auto-Update melhorado."
+                    ],
+                    "published_to_github": true,
+                    "created_at": "2026-12-11 16:31:10.113678"
+                },
                 {
                     "id_release": 5,
                     "release_type": "release",
@@ -287,8 +308,8 @@
                     "created_at": "2026-12-11 14:55:15.017503"
                 }
             ],
-            "updated_at": "2026-12-11 14:55:15.002727"
+            "updated_at": "2026-12-11 16:31:10.152565"
         }
     ],
-    "generated_at": "2026-12-11T15:55:15+01:00"
+    "generated_at": "2026-12-11T17:31:10+01:00"
 }
