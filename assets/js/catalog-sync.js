@@ -20,8 +20,11 @@
         cats.push(plat === 'pc' ? 'pc' : 'android');
         if (cat.includes('jogo') || cat.includes('game')) cats.push('gaming');
         if (cat.includes('energ')) cats.push('energia');
-        if (cat.includes('ferram') || cat.includes('tool')) cats.push('ferramentas');
-        if (cat.includes('multi')) cats.push('multimidia');
+        if (cat.includes('ferram') || cat.includes('tool') || cat.includes('produtiv') || cat.includes('finan') || cat.includes('personal')) cats.push('ferramentas');
+        if (cat.includes('multi') || cat.includes('livr') || cat.includes('educa')) cats.push('multimidia');
+        if (cat.includes('livr')) cats.push('livros');
+        if (cat.includes('educa')) cats.push('educacao');
+        if (cat.includes('ia') || cat.includes('intelig')) cats.push('ia');
         return cats.join(' ');
     }
 
