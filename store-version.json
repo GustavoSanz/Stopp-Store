@@ -13,7 +13,7 @@
         "level": "info",
         "title": "Stopp Store Developer Sync",
         "message": "Catálogo sincronizado com sucesso.",
-        "timestamp": "13/12/2026 20:41",
+        "timestamp": "13/12/2026 21:09",
         "dismissible": true
     },
     "apps": {
@@ -53,18 +53,18 @@
             "name": "Livrify",
             "platform": "android",
             "category": "Livros & Leitura",
-            "version_code": 6,
-            "version_name": "1.3.0 - Beta",
-            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261213-204153-Livrify.apk",
-            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261213-204153-Livrify.apk",
+            "version_code": 7,
+            "version_name": "1.3.1 - Beta",
+            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261213-210903-Livrify.apk",
+            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261213-210903-Livrify.apk",
             "package_name": "pt.livrify.virtualbooks.app",
             "size_mb": 8,
             "icon_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/StoppStore-Admin/uploads/icons/livrify-1797000900.png",
             "changelog": [
-                "- Nova interface do Figma na Home, Library, Tab Bar e Leitor com animações suaves",
-                "- Audiolivro e TTS corrigidos no Android com painel Listening, 5 vozes, velocidades e Sleep Timer",
-                "- Assistente de IA ao selecionar frases no livro (Explicar, Resumir, Traduzir PT e Perguntar)",
-                "- Importador de livros completos (.epub e .txt) e pesquisa focada em livros modernos (2000+)"
+                "- Vozes neurais Piper TTS (Heart, Bella, Michael, Emma, George e PT-PT) integradas sem precisar de API Key",
+                "- Secção For You na Library estendida na vertical com mais livros recentes completos",
+                "- Ecrãs Authors, Autor, Detalhe do Livro e Capa do Leitor alinhados ao novo Figma",
+                "- Sleep Timer funcional na folha Listening e remoção de opções de chave opcional"
             ]
         }
     },
@@ -257,19 +257,38 @@
             "icon_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/StoppStore-Admin/uploads/icons/livrify-1797000900.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 6,
-            "version_name": "1.3.0 - Beta",
+            "version_code": 7,
+            "version_name": "1.3.1 - Beta",
             "size_mb": 8,
-            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261213-204153-Livrify.apk",
-            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261213-204153-Livrify.apk",
+            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261213-210903-Livrify.apk",
+            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261213-210903-Livrify.apk",
             "web_portal_url": "",
             "changelog": [
-                "- Nova interface do Figma na Home, Library, Tab Bar e Leitor com animações suaves",
-                "- Audiolivro e TTS corrigidos no Android com painel Listening, 5 vozes, velocidades e Sleep Timer",
-                "- Assistente de IA ao selecionar frases no livro (Explicar, Resumir, Traduzir PT e Perguntar)",
-                "- Importador de livros completos (.epub e .txt) e pesquisa focada em livros modernos (2000+)"
+                "- Vozes neurais Piper TTS (Heart, Bella, Michael, Emma, George e PT-PT) integradas sem precisar de API Key",
+                "- Secção For You na Library estendida na vertical com mais livros recentes completos",
+                "- Ecrãs Authors, Autor, Detalhe do Livro e Capa do Leitor alinhados ao novo Figma",
+                "- Sleep Timer funcional na folha Listening e remoção de opções de chave opcional"
             ],
             "patches": [
+                {
+                    "id_release": 10,
+                    "release_type": "patch",
+                    "review_status": "approved",
+                    "version_code": 7,
+                    "version_name": "1.3.1 - Beta",
+                    "file_name": "20261213-210903-Livrify.apk",
+                    "file_size_bytes": 8329303,
+                    "sha256": "2e3a0fc0db7b2905a7ce6ad488808a4054e0c7827e290efcc3e95ce6c5e86b60",
+                    "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261213-210903-Livrify.apk",
+                    "changelog": [
+                        "- Vozes neurais Piper TTS (Heart, Bella, Michael, Emma, George e PT-PT) integradas sem precisar de API Key",
+                        "- Secção For You na Library estendida na vertical com mais livros recentes completos",
+                        "- Ecrãs Authors, Autor, Detalhe do Livro e Capa do Leitor alinhados ao novo Figma",
+                        "- Sleep Timer funcional na folha Listening e remoção de opções de chave opcional"
+                    ],
+                    "published_to_github": true,
+                    "created_at": "2026-12-13 20:09:03.914999"
+                },
                 {
                     "id_release": 9,
                     "release_type": "release",
@@ -362,8 +381,8 @@
                     "created_at": "2026-12-11 14:55:15.017503"
                 }
             ],
-            "updated_at": "2026-12-13 19:41:54.429435"
+            "updated_at": "2026-12-13 20:09:03.957129"
         }
     ],
-    "generated_at": "2026-12-13T20:41:54+01:00"
+    "generated_at": "2026-12-13T21:09:03+01:00"
 }
