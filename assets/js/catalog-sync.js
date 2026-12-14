@@ -28,9 +28,94 @@
         return cats.join(' ');
     }
 
-    async function carregarCatalogoDinamico() {
+    let ultimoEstadoCatalogo = '';
+    let ultimoLoadMs = 0;
+
+    function resolverIconeApp(item) {
+        if (item.icon_url) return item.icon_url;
+        if (item.package_name === 'com.vera_watt') return 'assets/img/verawatt_ativo2_4x.png';
+        if (item.package_name === 'com.stopp.sonsofechoes') return 'assets/img/orin_character.png';
+        if (item.package_name === 'com.stopp.store') return 'assets/img/icon-512.png';
+        return '';
+    }
+
+    function atualizarDestaqueEditorial(featured, catalog) {
+        const section = document.querySelector('.play-featured-spotlight');
+        if (!section) return;
+
+        let feat = featured;
+        if (!feat && Array.isArray(catalog) && catalog.length) {
+            const candidatos = catalog.filter(a => a.package_name !== 'com.stopp.store');
+            const pool = candidatos.length ? candidatos : catalog;
+            pool.sort((a, b) => String(b.updated_at || '').localeCompare(String(a.updated_at || '')));
+            const top = pool[0];
+            if (top) {
+                feat = {
+                    slug: top.id,
+                    package_name: top.package_name,
+                    name: top.name,
+                    category: top.category,
+                    rating: top.rating || '5.0',
+                    version_name: top.version_name,
+                    icon_url: resolverIconeApp(top),
+                    badge: 'ATUALIZACAO EM DESTAQUE',
+                    headline: `${top.name} v${top.version_name}`,
+                    subtitle: (top.changelog && top.changelog[0]) || top.short_desc || ''
+                };
+            }
+        }
+        if (!feat) return;
+
+        const badgeEl = section.querySelector('.play-editorial-badge');
+        const titleEl = section.querySelector('.play-featured-title');
+        const descEl = section.querySelector('.play-featured-desc');
+        const stripLeft = section.querySelector('.play-strip-left');
+        const iconImg = section.querySelector('.play-strip-icon');
+        const metaStrong = section.querySelector('.play-strip-meta strong');
+        const metaSpan = section.querySelector('.play-strip-meta span');
+        const ctaBtn = section.querySelector('.play-strip-actions .play-pill-btn');
+
+        if (badgeEl) badgeEl.textContent = feat.badge || 'DESTAQUE IA';
+        if (titleEl) titleEl.textContent = feat.headline || `${feat.name} v${feat.version_name || ''}`;
+        if (descEl) descEl.textContent = feat.subtitle || '';
+        if (metaStrong) metaStrong.textContent = feat.name || 'Vera Watt';
+        if (metaSpan) metaSpan.textContent = `${feat.category || 'App'} • ${feat.rating || '5.0'} ★`;
+
+        const matched = (catalog || []).find(c => c.package_name === feat.package_name || c.id === feat.slug);
+        const iconSrc = feat.icon_url || (matched ? resolverIconeApp(matched) : '');
+        if (iconImg && iconSrc) {
+            iconImg.src = iconSrc;
+            iconImg.alt = feat.name || 'Destaque';
+            if (feat.package_name !== 'com.vera_watt') {
+                iconImg.classList.remove('verawatt-theme-icon');
+            }
+        }
+
+        const abrirDetalhe = (e) => {
+            if (e) e.preventDefault();
+            if (feat.package_name === 'com.vera_watt') {
+                window.location.href = 'verawatt.html';
+            } else if (feat.package_name === 'com.stopp.sonsofechoes') {
+                window.location.href = 'sons-of-echoes.html';
+            } else if (matched) {
+                abrirModalPatchDinamico(matched.id);
+            }
+        };
+
+        if (stripLeft) stripLeft.onclick = abrirDetalhe;
+        if (ctaBtn) {
+            ctaBtn.textContent = matched && matched.download_url ? 'Ver App & Instalar' : 'Ver App';
+            ctaBtn.onclick = abrirDetalhe;
+        }
+    }
+
+    async function carregarCatalogoDinamico(silencioso = false) {
+        ultimoLoadMs = Date.now();
         let dados = null;
-        for (const url of ENDPOINTS) {
+        for (const baseEndpoint of ENDPOINTS) {
+            const sep = baseEndpoint.includes('?') ? '&' : '?';
+            const cleanBase = baseEndpoint.split('?')[0];
+            const url = cleanBase + '?t=' + Date.now();
             try {
                 const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
                 const tm = ctrl ? setTimeout(() => ctrl.abort(), 3200) : null;
@@ -47,7 +132,36 @@
         }
         if (!dados || !Array.isArray(dados.catalog)) return;
 
+        const assinatura = dados.catalog.map(c => `${c.package_name}:${c.version_code}`).join('|')
+            + '::' + (dados.featured ? `${dados.featured.slug}:${dados.featured.version_code}:${dados.featured.headline}` : '');
+
+        const houveMudanca = ultimoEstadoCatalogo !== '' && assinatura !== ultimoEstadoCatalogo;
+        if (houveMudanca && silencioso) {
+            const antigoMapa = window.STOPP_DYNAMIC_VERSIONS || {};
+            dados.catalog.forEach(item => {
+                const prevCode = antigoMapa[item.package_name];
+                if (prevCode && Number(item.version_code) > Number(prevCode)) {
+                    if (typeof showStoreToast === 'function') {
+                        showStoreToast(`Nova atualização disponível: ${item.name} v${item.version_name}!`, 'info');
+                    }
+                    if (typeof StoppNotifications !== 'undefined' && typeof StoppNotifications.send === 'function') {
+                        StoppNotifications.send(
+                            `Atualização: ${item.name}`,
+                            `Versão v${item.version_name} disponível na Stopp Store.`,
+                            'https://gustavosanz.github.io/Stopp-Store/'
+                        );
+                    }
+                }
+            });
+        }
+
+        const novoMapa = {};
+        dados.catalog.forEach(item => { novoMapa[item.package_name] = item.version_code; });
+        window.STOPP_DYNAMIC_VERSIONS = novoMapa;
+        ultimoEstadoCatalogo = assinatura;
+
         window.STOPP_DYNAMIC_CATALOG = dados.catalog;
+        atualizarDestaqueEditorial(dados.featured || null, dados.catalog);
         atualizarCardsExistentes(dados.catalog);
         renderizarNovosItensCatalogo(dados.catalog);
     }
@@ -211,9 +325,19 @@
         });
     }
 
+    function iniciarMonitorizacaoContinua() {
+        carregarCatalogoDinamico(false);
+        setInterval(() => carregarCatalogoDinamico(true), 25000);
+        document.addEventListener('visibilitychange', () => {
+            if (document.visibilityState === 'visible' && (Date.now() - ultimoLoadMs > 5000)) {
+                carregarCatalogoDinamico(true);
+            }
+        });
+    }
+
     if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', carregarCatalogoDinamico);
+        document.addEventListener('DOMContentLoaded', iniciarMonitorizacaoContinua);
     } else {
-        carregarCatalogoDinamico();
+        iniciarMonitorizacaoContinua();
     }
 })();

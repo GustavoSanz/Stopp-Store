@@ -1,6 +1,26 @@
 {
-    "generated_at": "2026-12-14T12:23:14+01:00",
+    "generated_at": "2026-12-14T13:28:07+01:00",
     "count": 4,
+    "featured": {
+        "slug": "livrify",
+        "package_name": "pt.livrify.virtualbooks.app",
+        "name": "Livrify",
+        "developer": "Stopp Studio",
+        "category": "Livros & Leitura",
+        "rating": "5.0",
+        "size_mb": 8,
+        "version_code": 12,
+        "version_name": "1.3.6 - Beta",
+        "accent_color": "#10b981",
+        "icon_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/StoppStore-Admin/uploads/icons/livrify-1797000900.png",
+        "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261214-122314-Livrify.apk",
+        "badge": "ATUALIZACAO EM DESTAQUE",
+        "headline": "Livraria Virtual com TextBook e IA",
+        "subtitle": "Descubra vozes filtradas por idioma e seletor intuitivo de Tipo de voz",
+        "reason": "Atualização recente e novidades fortes",
+        "picked_by": "ollama:llama3.2:3b",
+        "updated_at": "2026-12-14T13:28:07+01:00"
+    },
     "catalog": [
         {
             "id": "stoppstore",
@@ -21,18 +41,38 @@
             "icon_url": "assets/img/icon.svg",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 10,
-            "version_name": "1.0",
-            "size_mb": 21,
-            "apk_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/StoppStore-v1.0.apk",
-            "download_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/StoppStore-v1.0.apk",
+            "version_code": 11,
+            "version_name": "1.1",
+            "size_mb": 20,
+            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/StoppStore-v1.1.apk",
+            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/StoppStore-v1.1.apk",
             "web_portal_url": "https://gustavosanz.github.io/Stopp-Store/stoppstore.html",
             "changelog": [
-                "Versão 1.0 oficial com nova Splash Screen animada em Jetpack Compose.",
-                "Catálogo dinâmico sincronizado com o Painel StoppStore Developer e suporte a patches.",
-                "Deteção em tempo real via PackageManager e sessão nativa persistente."
+                "Sincronização automática em tempo real a cada 25 segundos e ao reabrir a app.",
+                "Notificações de atualização em segundo plano com abertura direta no separador de atualizações.",
+                "Destaque dinâmico da loja com curadoria inteligente via Ollama.",
+                "Suporte nativo para ícones remotos de todas as aplicações publicadas."
             ],
             "patches": [
+                {
+                    "id_release": 15,
+                    "release_type": "patch",
+                    "review_status": "approved",
+                    "version_code": 11,
+                    "version_name": "1.1",
+                    "file_name": "StoppStore-v1.1.apk",
+                    "file_size_bytes": 21437994,
+                    "sha256": "095b52ec1c872ad4c5c5763fa267c55ca829f04c18d8b33ece0f5af058ab0409",
+                    "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/StoppStore-v1.1.apk",
+                    "changelog": [
+                        "Sincronização automática em tempo real a cada 25 segundos e ao reabrir a app.",
+                        "Notificações de atualização em segundo plano com abertura direta no separador de atualizações.",
+                        "Destaque dinâmico da loja com curadoria inteligente via Ollama.",
+                        "Suporte nativo para ícones remotos de todas as aplicações publicadas."
+                    ],
+                    "published_to_github": true,
+                    "created_at": "2026-12-14 12:27:40.323303"
+                },
                 {
                     "id_release": 4,
                     "release_type": "release",
@@ -69,7 +109,7 @@
                     "created_at": "2026-12-04 21:32:27.014076"
                 }
             ],
-            "updated_at": "2026-12-04 22:12:43.442163"
+            "updated_at": "2026-12-14 12:27:40.317478"
         },
         {
             "id": "verawatt",
