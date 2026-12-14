@@ -13,7 +13,7 @@
         "level": "info",
         "title": "Stopp Store Developer Sync",
         "message": "Catálogo sincronizado com sucesso.",
-        "timestamp": "14/12/2026 11:33",
+        "timestamp": "14/12/2026 11:38",
         "dismissible": true
     },
     "apps": {
@@ -55,17 +55,13 @@
             "category": "Livros & Leitura",
             "version_code": 11,
             "version_name": "1.3.5 - Beta",
-            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261214-113310-Livrify.apk",
-            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261214-113310-Livrify.apk",
+            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261214-113845-Livrify.apk",
+            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261214-113845-Livrify.apk",
             "package_name": "pt.livrify.virtualbooks.app",
             "size_mb": 8,
             "icon_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/StoppStore-Admin/uploads/icons/livrify-1797000900.png",
             "changelog": [
-                "Secção de Créditos & Fontes Abertas adicionada ao Perfil com links para os repositórios GitHub",
-                "Onboarding com avanço automático por timer, sem botão superior e botão Start reading a saltar direto",
-                "Auto-ajuste responsivo do layout para diferentes larguras e alturas de telemóvel",
-                "Correção dos acentos portugueses no Piper TTS com worker persistente mais rápido",
-                "Pré-carregamento silencioso dos próximos versos no TTS para evitar esperas e loadings entre frases"
+                "Correção da versão"
             ]
         }
     },
@@ -261,17 +257,29 @@
             "version_code": 11,
             "version_name": "1.3.5 - Beta",
             "size_mb": 8,
-            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261214-113310-Livrify.apk",
-            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261214-113310-Livrify.apk",
+            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261214-113845-Livrify.apk",
+            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261214-113845-Livrify.apk",
             "web_portal_url": "",
             "changelog": [
-                "Secção de Créditos & Fontes Abertas adicionada ao Perfil com links para os repositórios GitHub",
-                "Onboarding com avanço automático por timer, sem botão superior e botão Start reading a saltar direto",
-                "Auto-ajuste responsivo do layout para diferentes larguras e alturas de telemóvel",
-                "Correção dos acentos portugueses no Piper TTS com worker persistente mais rápido",
-                "Pré-carregamento silencioso dos próximos versos no TTS para evitar esperas e loadings entre frases"
+                "Correção da versão"
             ],
             "patches": [
+                {
+                    "id_release": 13,
+                    "release_type": "patch",
+                    "review_status": "approved",
+                    "version_code": 11,
+                    "version_name": "1.3.5 - Beta",
+                    "file_name": "20261214-113845-Livrify.apk",
+                    "file_size_bytes": 8343339,
+                    "sha256": "4d5c3847ea40251afe6f6bd104fe17bb2360ae077607664dd27b48ceaf964c76",
+                    "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261214-113845-Livrify.apk",
+                    "changelog": [
+                        "Correção da versão"
+                    ],
+                    "published_to_github": true,
+                    "created_at": "2026-12-14 10:38:45.758167"
+                },
                 {
                     "id_release": 12,
                     "release_type": "patch",
@@ -423,8 +431,8 @@
                     "created_at": "2026-12-11 14:55:15.017503"
                 }
             ],
-            "updated_at": "2026-12-14 10:33:11.008137"
+            "updated_at": "2026-12-14 10:38:45.797971"
         }
     ],
-    "generated_at": "2026-12-14T11:33:11+01:00"
+    "generated_at": "2026-12-14T11:38:45+01:00"
 }
