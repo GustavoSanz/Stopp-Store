@@ -10,31 +10,31 @@
         "Suporte nativo para ícones remotos de todas as aplicações publicadas."
     ],
     "featured": {
-        "slug": "livrify",
-        "package_name": "pt.livrify.virtualbooks.app",
-        "name": "Livrify",
-        "developer": "Stopp Studio",
-        "category": "Livros & Leitura",
+        "slug": "verawatt",
+        "package_name": "com.vera_watt",
+        "name": "Vera Watt",
+        "developer": "VeraWatt Energy & Smart IoT",
+        "category": "Energia & IoT",
         "rating": "5.0",
-        "size_mb": 8,
-        "version_code": 12,
-        "version_name": "1.3.6 - Beta",
+        "size_mb": 66,
+        "version_code": 14,
+        "version_name": "0.7.7-Beta",
         "accent_color": "#10b981",
-        "icon_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/StoppStore-Admin/uploads/icons/livrify-1797000900.png",
-        "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261214-122314-Livrify.apk",
+        "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
+        "download_url": "https://bina-server.taila8ef3d.ts.net/verawatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
         "badge": "ATUALIZACAO EM DESTAQUE",
-        "headline": "Livraria Virtual com TextBook e IA",
-        "subtitle": "Descubra vozes filtradas por idioma e seletor intuitivo de Tipo de voz",
-        "reason": "Atualização recente e novidades fortes",
-        "picked_by": "ollama:llama3.2:3b",
-        "updated_at": "2026-12-14T13:28:07+01:00"
+        "headline": "Vera Watt - Energia e IoT atualizado",
+        "subtitle": "Live da app sincronizado em tempo real com api_telemetria.php via smart_token, Controlo Smart Things multi-marca e ciclo semanal de faturação.",
+        "reason": "Atualização recente com novidades fortes no changelog",
+        "picked_by": "ollama:llama3.2:3b:pc-gpu",
+        "updated_at": "2026-12-15T21:02:06+00:00"
     },
     "system_notice": {
         "active": false,
         "level": "info",
         "title": "Stopp Store Developer Sync",
         "message": "Catálogo sincronizado com sucesso.",
-        "timestamp": "14/12/2026 13:28",
+        "timestamp": "15/12/2026 21:02",
         "dismissible": true
     },
     "apps": {
@@ -44,11 +44,11 @@
             "category": "Energia & IoT",
             "version_code": 14,
             "version_name": "0.7.7-Beta",
-            "apk_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/VeraWatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
-            "download_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/VeraWatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/verawatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/verawatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
             "package_name": "com.vera_watt",
             "size_mb": 66,
-            "icon_url": "https://gustavosanz.github.io/Stopp-Store/assets/img/verawatt_ativo2_4x.png",
+            "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "changelog": [
                 "Live da app sincronizado em tempo real com api_telemetria.php via smart_token.",
                 "Controlo Smart Things multi-marca e ciclo semanal de faturação."
@@ -64,7 +64,7 @@
             "download_url": "",
             "package_name": "com.stopp.sonsofechoes",
             "size_mb": 120,
-            "icon_url": "https://gustavosanz.github.io/Stopp-Store/assets/img/orin_character.png",
+            "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/orin_character.png",
             "changelog": [
                 "Build Alpha 0.2 disponível para transferência em PC Windows.",
                 "Sistema de iluminação dinâmica e reflexos na água."
@@ -74,19 +74,17 @@
             "name": "Livrify",
             "platform": "android",
             "category": "Livros & Leitura",
-            "version_code": 12,
-            "version_name": "1.3.6 - Beta",
-            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261214-122314-Livrify.apk",
-            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261214-122314-Livrify.apk",
+            "version_code": 13,
+            "version_name": "1.3.7 - Beta",
+            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261215-210108-Livrify.apk",
+            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261215-210108-Livrify.apk",
             "package_name": "pt.livrify.virtualbooks.app",
             "size_mb": 8,
-            "icon_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/StoppStore-Admin/uploads/icons/livrify-1797000900.png",
+            "icon_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/uploads/icons/livrify-1797000900.png",
             "changelog": [
-                "Vozes do Listening filtradas por idioma (Tugão PT e Faber BR em português, vozes reais do telemóvel em modo offline)",
-                "Novo seletor intuitivo de Tipo de voz (Voz Natural HD vs Voz do Telemóvel)",
-                "Cartão Continuar onde paraste e linhas clicáveis para retomar logo no capítulo certo nas Estatísticas",
-                "Nova aba Espaço no TextBook para ver armazenamento gasto por livro e libertar espaço offline",
-                "Transições mais suaves entre as abas Home, Library e TextBook e nas sub-abas"
+                "Ligação migrada para o novo servidor dedicado bina-server com maior estabilidade na API, TTS Piper e PostgreSQL",
+                "Assistente de IA de frases e recomendações com prioridade à GPU sob demanda e fallback automático 24/7",
+                "Migração automática de contas já guardadas do servidor antigo para o novo endereço"
             ]
         }
     },
@@ -115,7 +113,7 @@
             "size_mb": 20,
             "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/StoppStore-v1.1.apk",
             "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/StoppStore-v1.1.apk",
-            "web_portal_url": "https://gustavosanz.github.io/Stopp-Store/stoppstore.html",
+            "web_portal_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/stoppstore.html",
             "changelog": [
                 "Sincronização automática em tempo real a cada 25 segundos e ao reabrir a app.",
                 "Notificações de atualização em segundo plano com abertura direta no separador de atualizações.",
@@ -151,7 +149,7 @@
                     "file_name": "StoppStore-v1.0.apk",
                     "file_size_bytes": 21421530,
                     "sha256": "5d965109b528aa6abb01eecad8d077d62f9533190dca136c7a7441cabc0b0e66",
-                    "download_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/StoppStore-v1.0.apk",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/apks/StoppStore-v1.0.apk",
                     "changelog": [
                         "Versão 1.0 oficial com nova Splash Screen animada em Jetpack Compose.",
                         "Catálogo dinâmico sincronizado com o Painel StoppStore Developer e suporte a patches.",
@@ -169,7 +167,7 @@
                     "file_name": "StoppStore-v0.9-Beta.apk",
                     "file_size_bytes": 22020096,
                     "sha256": "                                                                ",
-                    "download_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/StoppStore-v0.9-Beta.apk",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/apks/StoppStore-v0.9-Beta.apk",
                     "changelog": [
                         "App 100% Nativa Android em Jetpack Compose (Material 3).",
                         "Sessão guardada nativamente e deteção em tempo real via PackageManager."
@@ -196,15 +194,15 @@
             "short_desc": "Energia Inteligente • Controlo WiZ v2 LAN UDP & Smart Home",
             "full_desc": "Ecossistema renovável inteligente com controlo direto de lâmpadas WiZ v2, Smart TV, telemetria solar sincronizada ao vivo e faturação semanal.",
             "accent_color": "#10b981",
-            "icon_url": "https://gustavosanz.github.io/Stopp-Store/assets/img/verawatt_ativo2_4x.png",
+            "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
             "version_code": 14,
             "version_name": "0.7.7-Beta",
             "size_mb": 66,
-            "apk_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/VeraWatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
-            "download_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/VeraWatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
-            "web_portal_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/VeraWatt/",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/verawatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/verawatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
+            "web_portal_url": "https://bina-server.taila8ef3d.ts.net/verawatt/",
             "changelog": [
                 "Live da app sincronizado em tempo real com api_telemetria.php via smart_token.",
                 "Controlo Smart Things multi-marca e ciclo semanal de faturação."
@@ -219,7 +217,7 @@
                     "file_name": "VeraWatt-v0.7.7-Beta.apk",
                     "file_size_bytes": 69206016,
                     "sha256": "                                                                ",
-                    "download_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/VeraWatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/verawatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
                     "changelog": [
                         "Live da app sincronizado em tempo real com api_telemetria.php via smart_token.",
                         "Controlo Smart Things multi-marca e ciclo semanal de faturação."
@@ -246,7 +244,7 @@
             "short_desc": "Ação & Aventura 2D • Exclusivo PC Windows",
             "full_desc": "Explora ruínas místicas, portais arcanos e combates dinâmicos na pele de Orin. Desenvolvido em GameMaker com iluminação atmosférica.",
             "accent_color": "#f59e0b",
-            "icon_url": "https://gustavosanz.github.io/Stopp-Store/assets/img/orin_character.png",
+            "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/orin_character.png",
             "rating": "4.9",
             "pegi": "PEGI 12",
             "version_code": 1,
@@ -254,7 +252,7 @@
             "size_mb": 120,
             "apk_url": "",
             "download_url": "",
-            "web_portal_url": "https://gustavosanz.github.io/Stopp-Store/sons-of-echoes.html",
+            "web_portal_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/sons-of-echoes.html",
             "changelog": [
                 "Build Alpha 0.2 disponível para transferência em PC Windows.",
                 "Sistema de iluminação dinâmica e reflexos na água."
@@ -296,23 +294,39 @@
             "short_desc": "Livraria virtual e leitor de livros completos com TextBook, IA e audiolivro expressivo.",
             "full_desc": "Livrify é uma livraria virtual mobile com leitura integral de livros de domínio público, caderno TextBook para destaques e notas, recomendações inteligentes com IA, narração em audiolivro com vozes expressivas e Modo Teatro, sincronização em PostgreSQL e atualizações automáticas via Stopp Store.",
             "accent_color": "#10b981",
-            "icon_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/StoppStore-Admin/uploads/icons/livrify-1797000900.png",
+            "icon_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/uploads/icons/livrify-1797000900.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 12,
-            "version_name": "1.3.6 - Beta",
+            "version_code": 13,
+            "version_name": "1.3.7 - Beta",
             "size_mb": 8,
-            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261214-122314-Livrify.apk",
-            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261214-122314-Livrify.apk",
+            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261215-210108-Livrify.apk",
+            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261215-210108-Livrify.apk",
             "web_portal_url": "",
             "changelog": [
-                "Vozes do Listening filtradas por idioma (Tugão PT e Faber BR em português, vozes reais do telemóvel em modo offline)",
-                "Novo seletor intuitivo de Tipo de voz (Voz Natural HD vs Voz do Telemóvel)",
-                "Cartão Continuar onde paraste e linhas clicáveis para retomar logo no capítulo certo nas Estatísticas",
-                "Nova aba Espaço no TextBook para ver armazenamento gasto por livro e libertar espaço offline",
-                "Transições mais suaves entre as abas Home, Library e TextBook e nas sub-abas"
+                "Ligação migrada para o novo servidor dedicado bina-server com maior estabilidade na API, TTS Piper e PostgreSQL",
+                "Assistente de IA de frases e recomendações com prioridade à GPU sob demanda e fallback automático 24/7",
+                "Migração automática de contas já guardadas do servidor antigo para o novo endereço"
             ],
             "patches": [
+                {
+                    "id_release": 16,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 13,
+                    "version_name": "1.3.7 - Beta",
+                    "file_name": "20261215-210108-Livrify.apk",
+                    "file_size_bytes": 8348903,
+                    "sha256": "9c81f17a85e7e4fce7aad3fc77442b081600a1dfd146f0f34a66bb8dc345dbd1",
+                    "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261215-210108-Livrify.apk",
+                    "changelog": [
+                        "Ligação migrada para o novo servidor dedicado bina-server com maior estabilidade na API, TTS Piper e PostgreSQL",
+                        "Assistente de IA de frases e recomendações com prioridade à GPU sob demanda e fallback automático 24/7",
+                        "Migração automática de contas já guardadas do servidor antigo para o novo endereço"
+                    ],
+                    "published_to_github": true,
+                    "created_at": "2026-12-15 21:01:09.208315"
+                },
                 {
                     "id_release": 14,
                     "release_type": "patch",
@@ -436,7 +450,7 @@
                     "file_name": "20261213-194233-Livrify.apk",
                     "file_size_bytes": 8266770,
                     "sha256": "631617916fd7e80e7105ebcca69aceaad82d52cfa9b2467609ffef5d92aebde1",
-                    "download_url": "https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/StoppStore-Admin/download.php?release=8",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=8",
                     "changelog": [
                         "- Aviso e confirmação antes de criar conta nova ao entrar com uma conta Google sem registo",
                         "- Transições iniciais e do onboarding suavizadas com efeito fade (Splash, slides e ecrãs)"
@@ -453,7 +467,7 @@
                     "file_name": "20261211-225459-Livrify.apk",
                     "file_size_bytes": 8265650,
                     "sha256": "27eb540da7c3f9abc8c064cd6bd93e6ca2155b483f2a0c4721241324b6000e52",
-                    "download_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-225459-Livrify.apk",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/apks/20261211-225459-Livrify.apk",
                     "changelog": [
                         "- Implementado início de sessão nativo com conta Google no Android",
                         "- Corrigido o fluxo de autenticação Google com o servidor",
@@ -471,7 +485,7 @@
                     "file_name": "20261211-173109-Livrify.apk",
                     "file_size_bytes": 7427995,
                     "sha256": "dde4a9ef51a0e367b552ed95628de9fd7d9a688ca37b334349d42d7feb466e60",
-                    "download_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-173109-Livrify.apk",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/apks/20261211-173109-Livrify.apk",
                     "changelog": [
                         "Novo design do Figma no Onboarding (3 slides), ecrã de entrada, Login e Registo.",
                         "Início de sessão com conta Google (OAuth 2.0) ligado ao PostgreSQL.",
@@ -490,7 +504,7 @@
                     "file_name": "20261211-155500-Livrify.apk",
                     "file_size_bytes": 6455754,
                     "sha256": "88b9bfa26649d8459c568db1b99a18d32740cfa855fb2a9a3b454d7bf9e9b9ef",
-                    "download_url": "https://gustavosanz.github.io/Stopp-Store/assets/apks/20261211-155500-Livrify.apk",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/apks/20261211-155500-Livrify.apk",
                     "changelog": [
                         "Novo ícone Livrify e Splash Screen animada com livro 3D.",
                         "Audiolivro renovado com vozes expressivas e Modo Teatro (Gemini 3.8 TTS).",
@@ -500,8 +514,8 @@
                     "created_at": "2026-12-11 14:55:15.017503"
                 }
             ],
-            "updated_at": "2026-12-14 11:23:14.851981"
+            "updated_at": "2026-12-15 21:01:09.211892"
         }
     ],
-    "generated_at": "2026-12-14T13:28:07+01:00"
+    "generated_at": "2026-12-15T21:02:06+00:00"
 }
