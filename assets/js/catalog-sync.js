@@ -1,6 +1,7 @@
 (function () {
     const ENDPOINTS = [
-        'https://gustavosanz.taila8ef3d.ts.net/2%C2%BA_Ano/StoppStore-Admin/api_catalog.php?t=' + Date.now(),
+        'https://bina-server.taila8ef3d.ts.net/stoppstore-admin/api_catalog.php?t=' + Date.now(),
+        'https://gustavosanz.github.io/Stopp-Store/catalog.json?t=' + Date.now(),
         'catalog.json?t=' + Date.now(),
         'store-version.json?t=' + Date.now()
     ];

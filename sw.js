@@ -1,4 +1,4 @@
-const CACHE_NAME = 'stopp-store-v21';
+const CACHE_NAME = 'stopp-store-v22';
 const STATIC_ASSETS = [
   './',
   './index.html',
