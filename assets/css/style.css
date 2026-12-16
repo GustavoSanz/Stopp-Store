@@ -4792,3 +4792,126 @@ header.play-store-header {
         grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)) !important;
     }
 }
+
+
+/* 9. Kali A51 Security Guardian Banner & Modal Block */
+.kali-guardian-banner {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 14px 0 18px 0;
+    padding: 13px 16px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.13) 0%, rgba(14, 165, 233, 0.10) 55%, rgba(15, 23, 42, 0.92) 100%);
+    border: 1px solid rgba(52, 211, 153, 0.34);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+    cursor: pointer;
+    transition: transform 0.18s ease, border-color 0.18s ease;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+.kali-guardian-banner:hover {
+    transform: translateY(-1px);
+    border-color: rgba(52, 211, 153, 0.65);
+}
+.kali-guardian-banner.is-lockdown {
+    background: linear-gradient(135deg, rgba(239, 68, 68, 0.22) 0%, rgba(15, 23, 42, 0.94) 100%);
+    border-color: rgba(248, 113, 113, 0.65);
+}
+.kali-emblem-stack {
+    position: relative;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+}
+.kali-emblem-main {
+    width: 48px;
+    height: 48px;
+    border-radius: 13px;
+    object-fit: cover;
+    border: 1px solid rgba(52, 211, 153, 0.55);
+    box-shadow: 0 0 16px rgba(16, 185, 129, 0.25);
+}
+.kali-emblem-sub {
+    position: absolute;
+    right: -4px;
+    bottom: -4px;
+    width: 22px;
+    height: 22px;
+    border-radius: 7px;
+    object-fit: cover;
+    border: 2px solid #0f172a;
+}
+.kali-guardian-content {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+    flex: 1;
+}
+.kali-guardian-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 7px;
+}
+.kali-tag-label {
+    font-size: 0.66rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    color: #34d399;
+}
+.kali-status-pill {
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: rgba(16, 185, 129, 0.18);
+    color: #6ee7b7;
+    border: 1px solid rgba(16, 185, 129, 0.35);
+}
+.kali-status-pill.is-offline {
+    background: rgba(245, 158, 11, 0.16);
+    color: #fcd34d;
+    border-color: rgba(245, 158, 11, 0.4);
+}
+.kali-status-pill.is-lockdown {
+    background: rgba(239, 68, 68, 0.22);
+    color: #fca5a5;
+    border-color: rgba(248, 113, 113, 0.5);
+}
+.kali-guardian-title {
+    font-size: 0.92rem;
+    color: #f8fafc;
+    line-height: 1.25;
+}
+.kali-guardian-meta {
+    font-size: 0.76rem;
+    color: #cbd5e1;
+    line-height: 1.3;
+    word-break: break-word;
+}
+.kali-guardian-cta {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #38bdf8;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+.kali-protect-live {
+    padding: 12px 14px;
+    border-radius: 14px;
+    margin-bottom: 12px;
+    background: rgba(16, 185, 129, 0.10);
+    border: 1px solid rgba(52, 211, 153, 0.32);
+}
+@media (max-width: 560px) {
+    .kali-guardian-banner {
+        flex-wrap: wrap;
+        padding: 12px;
+        gap: 10px;
+    }
+    .kali-guardian-cta {
+        display: none;
+    }
+}

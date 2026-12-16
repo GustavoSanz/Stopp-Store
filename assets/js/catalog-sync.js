@@ -32,6 +32,81 @@
     let ultimoEstadoCatalogo = '';
     let ultimoLoadMs = 0;
 
+    let ultimoEstadoA51 = null;
+
+    function renderizarKaliA51UI(a51) {
+        if (!a51 || typeof a51 !== 'object') return;
+        ultimoEstadoA51 = a51;
+        const locked = Boolean(a51.lockdown && a51.lockdown.locked);
+        const online = Boolean(a51.online);
+        const lat = a51.latency_ms !== null && typeof a51.latency_ms !== 'undefined' ? `${a51.latency_ms} ms` : 'ONLINE';
+        const ports = Number(a51.open_ports_count || 0);
+        const alerts = Number(a51.alerts_count || 0);
+
+        const banner = document.getElementById('kali-guardian-banner');
+        const pill = document.getElementById('kali-banner-pill');
+        const meta = document.getElementById('kali-banner-meta');
+        const spot = document.getElementById('kali-spotlight-status');
+        const diagKali = document.getElementById('diag-kali-status');
+        const modalMeta = document.getElementById('kali-protect-live-meta');
+
+        if (banner) {
+            banner.classList.toggle('is-lockdown', locked);
+        }
+        if (pill) {
+            pill.classList.remove('is-offline', 'is-lockdown');
+            if (locked) {
+                pill.textContent = 'LOCKDOWN ATIVO 🔒';
+                pill.classList.add('is-lockdown');
+            } else if (online) {
+                pill.textContent = `ONLINE · ${lat}`;
+            } else {
+                pill.textContent = 'EM VIGÍLIA · OFFLINE';
+                pill.classList.add('is-offline');
+            }
+        }
+        if (spot) {
+            spot.textContent = locked ? '· Kali A51 🔒' : (online ? `· Kali A51 (${lat})` : '· Kali A51');
+        }
+        const resumo = `${ports} portas auditadas · ${alerts} alertas · Scan: ${a51.scan_time || 'recente'}`
+            + (locked ? ' · LOCKDOWN NO PORTAL' : ' · Backups & BD cifrados');
+        if (meta) {
+            meta.textContent = resumo;
+        }
+        if (diagKali) {
+            diagKali.textContent = locked ? 'Lockdown Ativo' : (online ? `Online (${lat})` : 'Vigilância Passiva');
+            diagKali.className = 'ai-diag-badge ' + (locked || !online ? 'notice' : 'ok');
+        }
+        if (modalMeta) {
+            const portTags = (a51.open_ports || []).map(p => esc(p.port)).join(', ') || 'nenhuma';
+            const audit = a51.audit || {};
+            modalMeta.innerHTML =
+                `Estado: <strong style="color:${locked ? '#f87171' : (online ? '#34d399' : '#fbbf24')}">${locked ? 'LOCKDOWN ATIVO' : (online ? 'Sentinela ONLINE (' + esc(lat) + ')' : 'Sentinela OFFLINE (último scan preservado)')}</strong><br>`
+                + `Portas autorizadas: <code>${portTags}</code> (${alerts} alertas) &middot; Scan: ${esc(a51.scan_time || '--')}<br>`
+                + `Encriptação: BD Livrify ${audit.livrify_db_encrypted ? 'AES-256-GCM ✅' : '⚠️'} · Backups ${audit.backups_encrypted_count || 0} cifrado(s) ✅`;
+        }
+    }
+
+    async function atualizarPainelKaliA51(dadosCatalogo) {
+        if (dadosCatalogo && dadosCatalogo.a51_security) {
+            renderizarKaliA51UI(dadosCatalogo.a51_security);
+        }
+        try {
+            const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+            const tm = ctrl ? setTimeout(() => ctrl.abort(), 3200) : null;
+            const r = await fetch('https://bina-server.taila8ef3d.ts.net/a51-sec/api/a51/public-status?t=' + Date.now(), {
+                cache: 'no-store',
+                signal: ctrl ? ctrl.signal : undefined
+            });
+            if (tm) clearTimeout(tm);
+            if (r.ok) {
+                const a51 = await r.json();
+                renderizarKaliA51UI(a51);
+            }
+        } catch (e) {}
+    }
+
+
     function resolverIconeApp(item) {
         if (item.icon_url) return item.icon_url;
         if (item.package_name === 'com.vera_watt') return 'assets/img/verawatt_ativo2_4x.png';
@@ -162,6 +237,7 @@
         ultimoEstadoCatalogo = assinatura;
 
         window.STOPP_DYNAMIC_CATALOG = dados.catalog;
+        atualizarPainelKaliA51(dados);
         atualizarDestaqueEditorial(dados.featured || null, dados.catalog);
         atualizarCardsExistentes(dados.catalog);
         renderizarNovosItensCatalogo(dados.catalog);
@@ -231,6 +307,13 @@
                 </div>
                 <p style="color:#e2e8f0; font-size:0.92rem; line-height:1.5;">${esc(item.full_desc || item.short_desc)}</p>
                 <div style="margin:14px 0;">
+                    <div style="display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:rgba(16,185,129,0.10);border:1px solid rgba(52,211,153,0.32);margin-bottom:12px;">
+                        <img src="assets/img/logo-kali-a51.jpg" alt="Kali A51" style="width:32px;height:32px;border-radius:8px;object-fit:cover;">
+                        <div style="font-size:0.78rem;line-height:1.35;color:#cbd5e1;min-width:0;word-break:break-all;">
+                            <strong style="color:#34d399;display:block;">Auditoria Kali A51 &middot; Pacote Verificado</strong>
+                            ${(item.patches && item.patches[0] && item.patches[0].sha256) ? ('SHA-256: <code>' + esc(String(item.patches[0].sha256).slice(0, 20)) + '...</code>') : 'Integridade protegida por bina-server'}
+                        </div>
+                    </div>
                     <h4 style="margin:0 0 8px 0; color:#38bdf8;">Atualizações &amp; Patches</h4>
                     ${patchesHtml}
                 </div>

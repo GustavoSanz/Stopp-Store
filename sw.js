@@ -1,4 +1,4 @@
-const CACHE_NAME = 'stopp-store-v22';
+const CACHE_NAME = 'stopp-store-v23';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -8,6 +8,8 @@ const STATIC_ASSETS = [
   './assets/js/app.js',
   './assets/js/download.js',
   './assets/js/catalog-sync.js',
+  './assets/img/logo-kali-a51.jpg',
+  './assets/img/logo-binaos.jpg',
   './assets/img/icon.svg',
   './assets/img/icon-192.png',
   './assets/img/icon-512.png',
@@ -46,7 +48,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
 
   // Nao armazenar em cache downloads pesados de APK nem verificador dinamico de versao/catalogo
-  if (url.pathname.endsWith('.apk') || url.pathname.endsWith('store-version.json') || url.pathname.endsWith('catalog.json') || url.pathname.includes('api_catalog.php')) {
+  if (url.pathname.endsWith('.apk') || url.pathname.endsWith('store-version.json') || url.pathname.endsWith('catalog.json') || url.pathname.includes('api_catalog.php') || url.pathname.includes('/a51-sec/')) {
     return;
   }
 

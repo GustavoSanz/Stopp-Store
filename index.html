@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Stopp App Store | Software & Experimental Projects</title>
-    <link rel="stylesheet" href="assets/css/style.css?v=25">
+    <link rel="stylesheet" href="assets/css/style.css?v=26">
     <link rel="icon" type="image/svg+xml" href="assets/img/icon.svg">
     <link rel="apple-touch-icon" href="assets/img/icon-192.png">
     <link rel="manifest" href="manifest.webmanifest">
@@ -168,8 +168,8 @@
                 <div class="play-featured-tag-row">
                     <span class="play-editorial-badge">ATUALIZACAO EM DESTAQUE</span>
                     <span class="play-protect-verified" onclick="openProtectModal()">
-                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.6"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-                        Verificado pela Stopp Protect
+                        <img src="assets/img/logo-kali-a51.jpg" alt="Kali A51" style="width:15px;height:15px;border-radius:4px;object-fit:cover;">
+                        Stopp Protect <span id="kali-spotlight-status">&middot; Kali A51</span>
                     </span>
                 </div>
                 <h2 class="play-featured-title">Vera Watt &bull; Smart Things Hub &amp; RGB Control</h2>
@@ -199,6 +199,23 @@
             </div>
             <div class="promo-arrow">Obter &rarr;</div>
         </div>
+
+        <!-- Guardião de Segurança Kali A51 & BinaOS -->
+        <section class="kali-guardian-banner" id="kali-guardian-banner" onclick="openProtectModal()" role="button" tabindex="0" aria-label="Auditoria de segurança Kali A51 e BinaOS">
+            <div class="kali-emblem-stack">
+                <img src="assets/img/logo-kali-a51.jpg" alt="Guardião Kali A51" class="kali-emblem-main">
+                <img src="assets/img/logo-binaos.jpg" alt="BinaOS" class="kali-emblem-sub">
+            </div>
+            <div class="kali-guardian-content">
+                <div class="kali-guardian-top">
+                    <span class="kali-tag-label">GUARDIÃO KALI A51 &middot; BINAOS</span>
+                    <span class="kali-status-pill" id="kali-banner-pill">A verificar...</span>
+                </div>
+                <strong class="kali-guardian-title">Auditoria de Pacotes &amp; Cifragem AES-256-GCM</strong>
+                <span class="kali-guardian-meta" id="kali-banner-meta">A ligar à sentinela externa na Tailscale...</span>
+            </div>
+            <span class="kali-guardian-cta">Auditoria &rarr;</span>
+        </section>
 
         <!-- Section Header: Recomendado para ti -->
         <div class="play-section-heading">
@@ -923,6 +940,14 @@
                 <span class="ai-diag-badge ok" id="diag-freeze-status">0 Congelamentos • Fluido</span>
             </div>
 
+            <div class="ai-diag-card">
+                <div class="ai-diag-info">
+                    <h5>Guardião Externo Kali A51 (AES-256-GCM)</h5>
+                    <p>Auditoria de portas, backups cifrados e estado de Lockdown</p>
+                </div>
+                <span class="ai-diag-badge ok" id="diag-kali-status">A verificar...</span>
+            </div>
+
             <div class="ai-report-box">
                 <strong>Relatório do Stopp Sentinel:</strong>
                 <p id="diag-report-text" style="margin: 0;">A analisar os parâmetros do ecossistema...</p>
@@ -951,6 +976,16 @@
                     <h3 style="margin-top: 4px;">Google Play Protect &amp; Segurança</h3>
                 </div>
                 <button class="modal-close-btn" onclick="closePlayProtectModal()" aria-label="Fechar">✕</button>
+            </div>
+
+            <div class="kali-protect-live" id="kali-protect-live-box">
+                <div style="display:flex;align-items:center;gap:12px;">
+                    <img src="assets/img/logo-kali-a51.jpg" alt="Kali A51" style="width:42px;height:42px;border-radius:10px;object-fit:cover;border:1px solid rgba(52,211,153,0.45);">
+                    <div style="min-width:0;flex:1;">
+                        <strong style="display:block;font-size:0.92rem;color:#ecfdf5;">Guardião Kali A51 &amp; BinaOS</strong>
+                        <span id="kali-protect-live-meta" style="font-size:0.78rem;color:#94a3b8;">A obter telemetria encriptada em tempo real...</span>
+                    </div>
+                </div>
             </div>
 
             <div class="protect-summary-box">
@@ -1339,6 +1374,6 @@
 
     <script src="assets/js/app.js?v=25"></script>
     <script src="assets/js/download.js?v=24"></script>
-    <script src="assets/js/catalog-sync.js?v=2"></script>
+    <script src="assets/js/catalog-sync.js?v=3"></script>
 </body>
 </html>
