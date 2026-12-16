@@ -68,6 +68,25 @@
         if (spot) {
             spot.textContent = locked ? '· Kali A51 🔒' : (online ? `· Kali A51 (${lat})` : '· Kali A51');
         }
+
+        // Em Lockdown ativo, desativar botões de download na loja (inclusive no GitHub Pages)
+        document.querySelectorAll('.apps-grid .btn-download').forEach(btn => {
+            if (!btn.dataset.origLabel) {
+                btn.dataset.origLabel = btn.textContent.trim();
+            }
+            if (locked) {
+                btn.disabled = true;
+                btn.style.opacity = '0.52';
+                btn.style.pointerEvents = 'none';
+                btn.textContent = 'Bloqueado Kali A51 🔒';
+            } else {
+                btn.disabled = false;
+                btn.style.opacity = '';
+                btn.style.pointerEvents = '';
+                if (btn.dataset.origLabel) btn.textContent = btn.dataset.origLabel;
+            }
+        });
+        /* BLOQUEADO_KALI_BTN */
         const resumo = `${ports} portas auditadas · ${alerts} alertas · Scan: ${a51.scan_time || 'recente'}`
             + (locked ? ' · LOCKDOWN NO PORTAL' : ' · Backups & BD cifrados');
         if (meta) {
@@ -318,7 +337,7 @@
                     ${patchesHtml}
                 </div>
                 <div style="display:flex; gap:10px; margin-top:16px;">
-                    ${item.download_url ? `<a href="${esc(item.download_url)}" class="btn-download" style="flex:1; text-align:center; text-decoration:none; justify-content:center;" download>Transferir v${esc(item.version_name)} (${esc(item.size_mb)} MB)</a>` : ''}
+                    ${(ultimoEstadoA51 && ultimoEstadoA51.lockdown && ultimoEstadoA51.lockdown.locked) ? `<span class="btn-download" style="flex:1;text-align:center;opacity:0.55;pointer-events:none;background:#7f1d1d;">Downloads suspensos (Lockdown Kali A51 🔒)</span>` : (item.download_url ? `<a href="${esc(item.download_url)}" class="btn-download" style="flex:1; text-align:center; text-decoration:none; justify-content:center;" download>Transferir v${esc(item.version_name)} (${esc(item.size_mb)} MB)</a>` : '')}
                     <button type="button" class="btn-secondary" onclick="document.getElementById('stopp-dynamic-detail-modal').style.display='none'">Fechar</button>
                 </div>
             </div>
