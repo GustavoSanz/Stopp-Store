@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-15T21:02:06+00:00",
+    "generated_at": "2026-12-16T19:49:08+00:00",
     "count": 4,
     "featured": {
         "slug": "verawatt",
@@ -15,11 +15,11 @@
         "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
         "download_url": "https://bina-server.taila8ef3d.ts.net/verawatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
         "badge": "ATUALIZACAO EM DESTAQUE",
-        "headline": "Vera Watt - Energia e IoT atualizado",
-        "subtitle": "Live da app sincronizado em tempo real com api_telemetria.php via smart_token, Controlo Smart Things multi-marca e ciclo semanal de faturação.",
+        "headline": "Vera Watt: Sincronização em Tempo Real",
+        "subtitle": "Live da app sincronizado em tempo real com api_telemetria.php via smart_token; Controlo Smart Things multi-marca e ciclo semanal de faturação.",
         "reason": "Atualização recente com novidades fortes no changelog",
         "picked_by": "ollama:llama3.2:3b:pc-gpu",
-        "updated_at": "2026-12-15T21:02:06+00:00"
+        "updated_at": "2026-12-16T19:49:08+00:00"
     },
     "catalog": [
         {
@@ -230,18 +230,40 @@
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/uploads/icons/livrify-1797000900.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 13,
-            "version_name": "1.3.7 - Beta",
-            "size_mb": 8,
-            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261215-210108-Livrify.apk",
-            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261215-210108-Livrify.apk",
+            "version_code": 14,
+            "version_name": "1.3.8 - Beta",
+            "size_mb": 9,
+            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261216-194836-Livrify.apk",
+            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261216-194836-Livrify.apk",
             "web_portal_url": "",
             "changelog": [
-                "Ligação migrada para o novo servidor dedicado bina-server com maior estabilidade na API, TTS Piper e PostgreSQL",
-                "Assistente de IA de frases e recomendações com prioridade à GPU sob demanda e fallback automático 24/7",
-                "Migração automática de contas já guardadas do servidor antigo para o novo endereço"
+                "- Encriptação AES-256-GCM em repouso na base PostgreSQL (dados de conta e notas privadas do TextBook) e nos backups automáticos do servidor",
+                "- Integração de auditoria e monitorização cifrada com o servidor BinaOS e o módulo de segurança Kali A51",
+                "- Novo painel e alertas inteligentes do Assistente IA (Ollama): indicação automática quando a IA funciona em modo económico no servidor (CPU) ou com GPU dedicada sob demanda",
+                "- Melhorias de deteção do agente Ollama e estabilidade geral na comunicação via Tailscale",
+                "- Novos logótipos e ficha da infraestrutura BinaOS & Kali A51 na secção Créditos & Fontes Abertas"
             ],
             "patches": [
+                {
+                    "id_release": 17,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 14,
+                    "version_name": "1.3.8 - Beta",
+                    "file_name": "20261216-194836-Livrify.apk",
+                    "file_size_bytes": 8434569,
+                    "sha256": "9a7ee2a85855ca107935456f3fe6a05deea0a8d220bb1dca4d5f641ec7c9dbeb",
+                    "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261216-194836-Livrify.apk",
+                    "changelog": [
+                        "- Encriptação AES-256-GCM em repouso na base PostgreSQL (dados de conta e notas privadas do TextBook) e nos backups automáticos do servidor",
+                        "- Integração de auditoria e monitorização cifrada com o servidor BinaOS e o módulo de segurança Kali A51",
+                        "- Novo painel e alertas inteligentes do Assistente IA (Ollama): indicação automática quando a IA funciona em modo económico no servidor (CPU) ou com GPU dedicada sob demanda",
+                        "- Melhorias de deteção do agente Ollama e estabilidade geral na comunicação via Tailscale",
+                        "- Novos logótipos e ficha da infraestrutura BinaOS & Kali A51 na secção Créditos & Fontes Abertas"
+                    ],
+                    "published_to_github": true,
+                    "created_at": "2026-12-16 19:48:37.052237"
+                },
                 {
                     "id_release": 16,
                     "release_type": "release",
@@ -447,7 +469,7 @@
                     "created_at": "2026-12-11 14:55:15.017503"
                 }
             ],
-            "updated_at": "2026-12-15 21:01:09.211892"
+            "updated_at": "2026-12-16 19:48:37.057496"
         }
     ]
 }
