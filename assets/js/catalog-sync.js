@@ -256,10 +256,16 @@
         ultimoEstadoCatalogo = assinatura;
 
         window.STOPP_DYNAMIC_CATALOG = dados.catalog;
+        if (dados.system_notice && typeof StoppSystemNotice !== 'undefined' && typeof StoppSystemNotice.syncNotice === 'function') {
+            StoppSystemNotice.syncNotice(dados.system_notice);
+        }
         atualizarPainelKaliA51(dados);
         atualizarDestaqueEditorial(dados.featured || null, dados.catalog);
         atualizarCardsExistentes(dados.catalog);
         renderizarNovosItensCatalogo(dados.catalog);
+        if (typeof refreshAllAppStatus === 'function') {
+            try { refreshAllAppStatus(); } catch (_) {}
+        }
     }
 
     function atualizarCardsExistentes(catalog) {
@@ -290,6 +296,38 @@
                         window.open(item.download_url, '_blank');
                     }
                 };
+            }
+        });
+
+        // Sincronizar página de detalhe (ex.: verawatt.html)
+        catalog.forEach(item => {
+            const detailCard = document.getElementById('app-detail-' + item.package_name);
+            if (!detailCard) return;
+            detailCard.setAttribute('data-target-version-code', String(item.version_code || 1));
+            detailCard.setAttribute('data-target-version-name', String(item.version_name || '1.0'));
+            if (item.download_url) detailCard.setAttribute('data-apk-url', item.download_url);
+            if (item.size_mb) detailCard.setAttribute('data-apk-size', String(item.size_mb));
+
+            detailCard.querySelectorAll('.meta-stat, .spec-row').forEach(row => {
+                const lbl = (row.querySelector('span')?.textContent || '').trim();
+                const val = row.querySelector('strong');
+                if (!val) return;
+                if (lbl === 'Versão' && item.version_name) val.textContent = 'v' + item.version_name;
+                if (lbl === 'Tamanho' && item.size_mb) val.textContent = '~' + item.size_mb + ' MB';
+            });
+            const dlBtn = detailCard.querySelector('.detail-actions .btn-download');
+            if (dlBtn && item.download_url) {
+                dlBtn.onclick = function (e) {
+                    e.preventDefault();
+                    if (typeof window.triggerAppDownload === 'function') {
+                        window.triggerAppDownload(item.name, item.download_url, Number(item.size_mb || 10));
+                    } else {
+                        window.open(item.download_url, '_blank');
+                    }
+                };
+                if (item.version_name && dlBtn.textContent.includes('Instalar APK')) {
+                    dlBtn.lastChild.textContent = ' Instalar APK (v' + item.version_name + ')';
+                }
             }
         });
     }

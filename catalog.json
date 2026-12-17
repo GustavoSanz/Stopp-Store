@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-17T08:52:05+00:00",
+    "generated_at": "2026-12-17T09:05:27+00:00",
     "count": 4,
     "featured": {
         "slug": "verawatt",
@@ -13,13 +13,21 @@
         "version_name": "0.7.8-Beta",
         "accent_color": "#10b981",
         "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
-        "download_url": "https://bina-server.taila8ef3d.ts.net/verawatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
+        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=18",
         "badge": "ATUALIZACAO EM DESTAQUE",
         "headline": "Vera Watt: Migração para BinaOS",
         "subtitle": "A nova versão 0.7.8-Beta traz melhorias significativas na estabilidade e segurança da aplicação",
         "reason": "A atualização para BinaOS garante uma experiência mais segura e confiável para os usuários.",
         "picked_by": "ollama:llama3.2:3b:pc-gpu",
         "updated_at": "2026-12-17T08:52:05+00:00"
+    },
+    "system_notice": {
+        "active": true,
+        "level": "warning",
+        "title": "Pedido de Desculpa — VeraWatt v0.7.8-Beta Corrigida",
+        "message": "Pedimos desculpa aos utilizadores: na publicação anterior da VeraWatt v0.7.8-Beta (46.79 MB), o link de transferência apontou por erro para o APK anterior (v0.7.7-Beta). Já corrigimos o sistema e o APK verdadeiro da v0.7.8-Beta (Build 15) já está pronto para instalar!",
+        "timestamp": "17/12/2026 09:05",
+        "dismissible": true
     },
     "catalog": [
         {
@@ -133,8 +141,8 @@
             "version_code": 15,
             "version_name": "0.7.8-Beta",
             "size_mb": 47,
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/verawatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/verawatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=18",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=18",
             "web_portal_url": "https://bina-server.taila8ef3d.ts.net/verawatt/",
             "changelog": [
                 "- Migração completa da app para a infraestrutura BinaOS (removida dependência legada do XAMPP no Victus)",
@@ -152,14 +160,14 @@
                     "file_name": "20261217-085116-VeraWatt-v0.7.8-Beta.apk",
                     "file_size_bytes": 49065766,
                     "sha256": "ffc511828b34581875d9357ff31ec11e5edf34d72c610da4655487778e4328b8",
-                    "download_url": "https://bina-server.taila8ef3d.ts.net/verawatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=18",
                     "changelog": [
                         "- Migração completa da app para a infraestrutura BinaOS (removida dependência legada do XAMPP no Victus)",
                         "- Integração com o Guardião Kali A51 (Modo Rigoroso): selo em ecrã inteiro (\"Véu Escarlate da Damselette\") quando o servidor está bloqueado (HTTP 423) ou offline",
                         "- Removido o modo de demonstração/registo local offline para impedir desvios de segurança",
                         "- Novo indicador de estado BinaOS e Sentinela Kali A51 nas Definições da Conta"
                     ],
-                    "published_to_github": true,
+                    "published_to_github": false,
                     "created_at": "2026-12-17 08:51:17.098332"
                 },
                 {

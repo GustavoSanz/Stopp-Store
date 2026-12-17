@@ -343,9 +343,9 @@ const STORE_APPS_REGISTRY = [
         name: 'Vera Watt',
         platform: 'Android & Web',
         isStore: false,
-        targetCode: 14,
-        targetName: '0.7.7-Beta',
-        apkUrl: 'assets/apks/VeraWatt-v0.7.7-Beta.apk',
+        targetCode: 15,
+        targetName: '0.7.8-Beta',
+        apkUrl: 'https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=18',
         size: 47,
         iconType: 'image',
         iconSrc: 'assets/img/verawatt_ativo2_4x.png',
@@ -767,7 +767,7 @@ function refreshAllAppStatus() {
             const targetCode = parseInt(container.getAttribute('data-target-version-code') || '0', 10);
             const targetName = container.getAttribute('data-target-version-name') || '';
             const appName = container.getAttribute('data-app-name') || 'Vera Watt';
-            const apkUrl = container.getAttribute('data-apk-url') || 'assets/apks/VeraWatt-v0.7.7-Beta.apk';
+            const apkUrl = container.getAttribute('data-apk-url') || 'https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=18';
             const apkSize = parseInt(container.getAttribute('data-apk-size') || '67', 10);
             const isDetailPage = container.classList.contains('app-detail-card');
 
@@ -2005,7 +2005,7 @@ function renderSettingsOverview() {
                 } else if (installedCode < 4) {
                     simStatus.textContent = 'Estado atual: Instalada (Versao Antiga v0.3 / Code 3)';
                 } else {
-                    simStatus.textContent = 'Estado atual: Instalada e Atualizada (v0.7.7-Beta / Code 14)';
+                    simStatus.textContent = 'Estado atual: Instalada e Atualizada (v0.7.8-Beta / Code 15)';
                 }
             }
         } else {
@@ -2042,7 +2042,7 @@ function handleTestNotification() {
 }
 
 // Simulador Web para Testes Locais de UI
-function simSetVeraWattInstalled(isInstalled, code = 14, name = '0.7.7-Beta') {
+function simSetVeraWattInstalled(isInstalled, code = 15, name = '0.7.8-Beta') {
     if (isInstalled) {
         localStorage.setItem('sim_installed_com.vera_watt', 'true');
         localStorage.setItem('sim_version_code_com.vera_watt', code.toString());
