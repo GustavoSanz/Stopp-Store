@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-17T16:17:35+00:00",
+    "generated_at": "2026-12-17T16:38:50+00:00",
     "count": 4,
     "featured": {
         "slug": "verawatt",
@@ -9,17 +9,17 @@
         "category": "Energia & IoT",
         "rating": "5.0",
         "size_mb": 47,
-        "version_code": 15,
-        "version_name": "0.7.8-Beta",
+        "version_code": 16,
+        "version_name": "0.7.9-Beta",
         "accent_color": "#10b981",
         "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
-        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=18",
+        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=22",
         "badge": "ATUALIZACAO EM DESTAQUE",
-        "headline": "Vera Watt: Migração para BinaOS",
-        "subtitle": "A última atualização da app de energia e IoT traz melhorias significativas e integração com o Guardião Kali A51",
-        "reason": "Uma migração completa para a infraestrutura BinaOS, melhorando a estabilidade e a segurança da app.",
+        "headline": "Vera Watt: Melhorando a gestão de faturas",
+        "subtitle": "Agora com faturas agrupadas e ordenadas cronologicamente por mês, com alternância entre Mais Recentes e Mais Antigas",
+        "reason": "Uma atualização importante que melhora a experiência do usuário.",
         "picked_by": "ollama:llama3.2:3b:bina-cpu",
-        "updated_at": "2026-12-17T16:17:35+00:00"
+        "updated_at": "2026-12-17T16:38:50+00:00"
     },
     "system_notice": {
         "active": true,
@@ -138,19 +138,36 @@
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 15,
-            "version_name": "0.7.8-Beta",
+            "version_code": 16,
+            "version_name": "0.7.9-Beta",
             "size_mb": 47,
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=18",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=18",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=22",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=22",
             "web_portal_url": "https://bina-server.taila8ef3d.ts.net/verawatt/",
             "changelog": [
-                "- Migração completa da app para a infraestrutura BinaOS (removida dependência legada do XAMPP no Victus)",
-                "- Integração com o Guardião Kali A51 (Modo Rigoroso): selo em ecrã inteiro (\"Véu Escarlate da Damselette\") quando o servidor está bloqueado (HTTP 423) ou offline",
-                "- Removido o modo de demonstração/registo local offline para impedir desvios de segurança",
-                "- Novo indicador de estado BinaOS e Sentinela Kali A51 nas Definições da Conta"
+                "- Corrigida a formatação dos cartões em \"As Minhas Faturas\" para evitar sobreposição e quebra vertical do preço e link de detalhes",
+                "- Faturas agora agrupadas e ordenadas cronologicamente por mês, com alternância entre Mais Recentes e Mais Antigas",
+                "- Adicionada visualização da data de vencimento diretamente no cartão de fatura"
             ],
             "patches": [
+                {
+                    "id_release": 22,
+                    "release_type": "patch",
+                    "review_status": "approved",
+                    "version_code": 16,
+                    "version_name": "0.7.9-Beta",
+                    "file_name": "20261217-163814-VeraWatt-v0.7.9-Beta.apk",
+                    "file_size_bytes": 49082146,
+                    "sha256": "63fdef4530fa8658f77f7f75b243388b3d110687a45af9083bdaf99931574a83",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=22",
+                    "changelog": [
+                        "- Corrigida a formatação dos cartões em \"As Minhas Faturas\" para evitar sobreposição e quebra vertical do preço e link de detalhes",
+                        "- Faturas agora agrupadas e ordenadas cronologicamente por mês, com alternância entre Mais Recentes e Mais Antigas",
+                        "- Adicionada visualização da data de vencimento diretamente no cartão de fatura"
+                    ],
+                    "published_to_github": false,
+                    "created_at": "2026-12-17 16:38:21.181167"
+                },
                 {
                     "id_release": 18,
                     "release_type": "release",
@@ -188,7 +205,7 @@
                     "created_at": "2026-12-04 21:32:27.023653"
                 }
             ],
-            "updated_at": "2026-12-17 08:51:17.101304"
+            "updated_at": "2026-12-17 16:38:21.184903"
         },
         {
             "id": "sons-of-echoes",
