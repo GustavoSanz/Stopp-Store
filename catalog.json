@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-17T09:05:27+00:00",
+    "generated_at": "2026-12-17T13:58:50+00:00",
     "count": 4,
     "featured": {
         "slug": "verawatt",
@@ -16,10 +16,10 @@
         "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=18",
         "badge": "ATUALIZACAO EM DESTAQUE",
         "headline": "Vera Watt: Migração para BinaOS",
-        "subtitle": "A nova versão 0.7.8-Beta traz melhorias significativas na estabilidade e segurança da aplicação",
-        "reason": "A atualização para BinaOS garante uma experiência mais segura e confiável para os usuários.",
+        "subtitle": "A última atualização da app de energia e IoT traz melhorias significativas e integração com o Guardião Kali A51",
+        "reason": "Atualização completa para infraestrutura BinaOS e integração com o Guardião Kali A51",
         "picked_by": "ollama:llama3.2:3b:pc-gpu",
-        "updated_at": "2026-12-17T08:52:05+00:00"
+        "updated_at": "2026-12-17T13:58:50+00:00"
     },
     "system_notice": {
         "active": true,
@@ -259,20 +259,40 @@
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/uploads/icons/livrify-1797000900.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 14,
-            "version_name": "1.3.8 - Beta",
+            "version_code": 15,
+            "version_name": "1.3.9 - Beta",
             "size_mb": 9,
-            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261216-194836-Livrify.apk",
-            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261216-194836-Livrify.apk",
+            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261217-135816-Livrify.apk",
+            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261217-135816-Livrify.apk",
             "web_portal_url": "",
             "changelog": [
-                "- Encriptação AES-256-GCM em repouso na base PostgreSQL (dados de conta e notas privadas do TextBook) e nos backups automáticos do servidor",
-                "- Integração de auditoria e monitorização cifrada com o servidor BinaOS e o módulo de segurança Kali A51",
-                "- Novo painel e alertas inteligentes do Assistente IA (Ollama): indicação automática quando a IA funciona em modo económico no servidor (CPU) ou com GPU dedicada sob demanda",
-                "- Melhorias de deteção do agente Ollama e estabilidade geral na comunicação via Tailscale",
-                "- Novos logótipos e ficha da infraestrutura BinaOS & Kali A51 na secção Créditos & Fontes Abertas"
+                "- Novo carrossel horizontal deslizável na secção \"Recently read\" da aba Home (removido o botão \"See All >\")",
+                "- Corrigida a capa local de \"Harry Potter and the Methods of Rationality\" e fallback automático para capas externas",
+                "- Pesquisa melhorada na Home e na Library: filtragem imediata e sem acentos por título, autor, série e tags",
+                "- Corrigida a relevância e filtragem da pesquisa online (eliminados falsos positivos de PDFs do GitHub em pesquisas curtas como \"ari\")",
+                "- Ocultação automática de \"Sugestões para ti\" durante pesquisas para mostrar logo os resultados no topo"
             ],
             "patches": [
+                {
+                    "id_release": 19,
+                    "release_type": "patch",
+                    "review_status": "approved",
+                    "version_code": 15,
+                    "version_name": "1.3.9 - Beta",
+                    "file_name": "20261217-135816-Livrify.apk",
+                    "file_size_bytes": 8469394,
+                    "sha256": "92213c7152abfb66b27df8454f6a268e9e77fa5455b77ec7fe02b9f867c7b7cd",
+                    "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261217-135816-Livrify.apk",
+                    "changelog": [
+                        "- Novo carrossel horizontal deslizável na secção \"Recently read\" da aba Home (removido o botão \"See All >\")",
+                        "- Corrigida a capa local de \"Harry Potter and the Methods of Rationality\" e fallback automático para capas externas",
+                        "- Pesquisa melhorada na Home e na Library: filtragem imediata e sem acentos por título, autor, série e tags",
+                        "- Corrigida a relevância e filtragem da pesquisa online (eliminados falsos positivos de PDFs do GitHub em pesquisas curtas como \"ari\")",
+                        "- Ocultação automática de \"Sugestões para ti\" durante pesquisas para mostrar logo os resultados no topo"
+                    ],
+                    "published_to_github": true,
+                    "created_at": "2026-12-17 13:58:16.284185"
+                },
                 {
                     "id_release": 17,
                     "release_type": "release",
@@ -478,27 +498,9 @@
                     ],
                     "published_to_github": true,
                     "created_at": "2026-12-11 16:31:10.113678"
-                },
-                {
-                    "id_release": 5,
-                    "release_type": "release",
-                    "review_status": "approved",
-                    "version_code": 2,
-                    "version_name": "1.1-beta",
-                    "file_name": "20261211-155500-Livrify.apk",
-                    "file_size_bytes": 6455754,
-                    "sha256": "88b9bfa26649d8459c568db1b99a18d32740cfa855fb2a9a3b454d7bf9e9b9ef",
-                    "download_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/apks/20261211-155500-Livrify.apk",
-                    "changelog": [
-                        "Novo ícone Livrify e Splash Screen animada com livro 3D.",
-                        "Audiolivro renovado com vozes expressivas e Modo Teatro (Gemini 3.8 TTS).",
-                        "Sincronização com PostgreSQL e Auto-Update integrado com a Stopp Store."
-                    ],
-                    "published_to_github": true,
-                    "created_at": "2026-12-11 14:55:15.017503"
                 }
             ],
-            "updated_at": "2026-12-16 19:48:37.057496"
+            "updated_at": "2026-12-17 13:58:16.29166"
         }
     ]
 }
