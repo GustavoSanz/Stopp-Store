@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-17T14:25:00+00:00",
+    "generated_at": "2026-12-17T16:17:35+00:00",
     "count": 4,
     "featured": {
         "slug": "verawatt",
@@ -15,11 +15,11 @@
         "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
         "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=18",
         "badge": "ATUALIZACAO EM DESTAQUE",
-        "headline": "Vera Watt: Migração para BinaOS e Integração com Guardião Kali",
-        "subtitle": "A nova versão 0.7.8-Beta traz melhorias significativas na estabilidade e segurança, além de novas funcionalidades como selo em ecrã inteiro para bloqueios de servidor.",
-        "reason": "Atualização recente com melhorias significativas",
-        "picked_by": "ollama:llama3.2:3b:pc-gpu",
-        "updated_at": "2026-12-17T14:25:00+00:00"
+        "headline": "Vera Watt: Migração para BinaOS",
+        "subtitle": "A última atualização da app de energia e IoT traz melhorias significativas e integração com o Guardião Kali A51",
+        "reason": "Uma migração completa para a infraestrutura BinaOS, melhorando a estabilidade e a segurança da app.",
+        "picked_by": "ollama:llama3.2:3b:bina-cpu",
+        "updated_at": "2026-12-17T16:17:35+00:00"
     },
     "system_notice": {
         "active": true,
@@ -259,18 +259,40 @@
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/uploads/icons/livrify-1797000900.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 16,
-            "version_name": "1.3.10 - Beta",
+            "version_code": 18,
+            "version_name": "1.4.0",
             "size_mb": 9,
-            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261217-142430-Livrify.apk",
-            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261217-142430-Livrify.apk",
+            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261217-161618-Livrify.apk",
+            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261217-161618-Livrify.apk",
             "web_portal_url": "",
             "changelog": [
-                "- Corrigida a pesquisa em telemóveis Samsung (compatibilidade WebView para timeouts/IDs, suporte ao teclado preditivo e botão direto de pesquisa)",
-                "- Adicionado fallback no servidor para pesquisas da Open Library caso a rede do dispositivo bloqueie ou falhe o pedido direto",
-                "- Arranque instantâneo sem prender a verificação inicial de ligação ao servidor"
+                "- Leitor em prosa contínua com seleção livre de qualquer trecho, destaques a cores inline e mini-janela flutuante para anotar diretamente durante a leitura",
+                "- Novo Estúdio de Leitura (Aa): temas Creme, Sépia e Noite, escolha de fonte, tamanho, espaçamento, cronómetro de sessão e barra de progresso",
+                "- Novo cronómetro real de leitura no TextBook (tempo ativo real por dia e meta diária de 20 minutos)",
+                "- Edição revista de \"Os Maias\" em EPUB (Acordo Ortográfico, sem erros de OCR) e correção automática de hifenização/codificação em livros portugueses",
+                "- Novas imagens em alta definição nos ecrãs de introdução e regresso ao ecrã inicial ao terminar sessão"
             ],
             "patches": [
+                {
+                    "id_release": 21,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 18,
+                    "version_name": "1.4.0",
+                    "file_name": "20261217-161618-Livrify.apk",
+                    "file_size_bytes": 9233306,
+                    "sha256": "63f40fa553058e2a6657098d3d86fd5307758ec07c073386fd00d5d69a8198c5",
+                    "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261217-161618-Livrify.apk",
+                    "changelog": [
+                        "- Leitor em prosa contínua com seleção livre de qualquer trecho, destaques a cores inline e mini-janela flutuante para anotar diretamente durante a leitura",
+                        "- Novo Estúdio de Leitura (Aa): temas Creme, Sépia e Noite, escolha de fonte, tamanho, espaçamento, cronómetro de sessão e barra de progresso",
+                        "- Novo cronómetro real de leitura no TextBook (tempo ativo real por dia e meta diária de 20 minutos)",
+                        "- Edição revista de \"Os Maias\" em EPUB (Acordo Ortográfico, sem erros de OCR) e correção automática de hifenização/codificação em livros portugueses",
+                        "- Novas imagens em alta definição nos ecrãs de introdução e regresso ao ecrã inicial ao terminar sessão"
+                    ],
+                    "published_to_github": true,
+                    "created_at": "2026-12-17 16:16:19.014726"
+                },
                 {
                     "id_release": 20,
                     "release_type": "patch",
@@ -477,27 +499,9 @@
                     ],
                     "published_to_github": false,
                     "created_at": "2026-12-13 18:42:33.557588"
-                },
-                {
-                    "id_release": 7,
-                    "release_type": "patch",
-                    "review_status": "approved",
-                    "version_code": 4,
-                    "version_name": "1.2.1 - Beta",
-                    "file_name": "20261211-225459-Livrify.apk",
-                    "file_size_bytes": 8265650,
-                    "sha256": "27eb540da7c3f9abc8c064cd6bd93e6ca2155b483f2a0c4721241324b6000e52",
-                    "download_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/apks/20261211-225459-Livrify.apk",
-                    "changelog": [
-                        "- Implementado início de sessão nativo com conta Google no Android",
-                        "- Corrigido o fluxo de autenticação Google com o servidor",
-                        "- Melhorias gerais de estabilidade e compatibilidade"
-                    ],
-                    "published_to_github": true,
-                    "created_at": "2026-12-11 21:55:00.202455"
                 }
             ],
-            "updated_at": "2026-12-17 14:24:30.910356"
+            "updated_at": "2026-12-17 16:16:19.020746"
         }
     ]
 }
