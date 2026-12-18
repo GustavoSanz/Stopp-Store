@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-17T16:38:50+00:00",
+    "generated_at": "2026-12-18T17:27:20+00:00",
     "count": 4,
     "featured": {
         "slug": "verawatt",
@@ -9,17 +9,17 @@
         "category": "Energia & IoT",
         "rating": "5.0",
         "size_mb": 47,
-        "version_code": 16,
-        "version_name": "0.7.9-Beta",
+        "version_code": 17,
+        "version_name": "0.8",
         "accent_color": "#10b981",
         "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
-        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=22",
+        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=23",
         "badge": "ATUALIZACAO EM DESTAQUE",
-        "headline": "Vera Watt: Melhorando a gestão de faturas",
-        "subtitle": "Agora com faturas agrupadas e ordenadas cronologicamente por mês, com alternância entre Mais Recentes e Mais Antigas",
-        "reason": "Uma atualização importante que melhora a experiência do usuário.",
+        "headline": "Vera Watt: Gestão Energética e Lógica de Instaladores Solares",
+        "subtitle": "Alinhamento perfeito com a CleanTech da VeraWatt e novos diálogos no Simulador Solar",
+        "reason": "Novidades e atualizações recentes garantem uma experiência de usuário otimizada e atualizada.",
         "picked_by": "ollama:llama3.2:3b:bina-cpu",
-        "updated_at": "2026-12-17T16:38:50+00:00"
+        "updated_at": "2026-12-18T17:27:20+00:00"
     },
     "system_notice": {
         "active": true,
@@ -138,18 +138,36 @@
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 16,
-            "version_name": "0.7.9-Beta",
+            "version_code": 17,
+            "version_name": "0.8",
             "size_mb": 47,
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=22",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=22",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=23",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=23",
             "web_portal_url": "https://bina-server.taila8ef3d.ts.net/verawatt/",
             "changelog": [
-                "- Corrigida a formatação dos cartões em \"As Minhas Faturas\" para evitar sobreposição e quebra vertical do preço e link de detalhes",
-                "- Faturas agora agrupadas e ordenadas cronologicamente por mês, com alternância entre Mais Recentes e Mais Antigas",
-                "- Adicionada visualização da data de vencimento diretamente no cartão de fatura"
+                "- Alinhamento da app com o posicionamento CleanTech da VeraWatt (gestão energética e ligação a instaladores solares certificados parceiros).",
+                "- Novo diálogo no Simulador Solar com encaminhamento de proposta para parceiros certificados.",
+                "- Atualização dos textos de boas-vindas, autenticação e notícias para refletir a rede de instaladores parceiros."
             ],
             "patches": [
+                {
+                    "id_release": 23,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 17,
+                    "version_name": "0.8",
+                    "file_name": "20261218-172650-VeraWatt-v0.8.apk",
+                    "file_size_bytes": 49082142,
+                    "sha256": "3ea5b174ddc57bc5a844649fb69f481f6214338b85959911fc208a85f27fcedf",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=23",
+                    "changelog": [
+                        "- Alinhamento da app com o posicionamento CleanTech da VeraWatt (gestão energética e ligação a instaladores solares certificados parceiros).",
+                        "- Novo diálogo no Simulador Solar com encaminhamento de proposta para parceiros certificados.",
+                        "- Atualização dos textos de boas-vindas, autenticação e notícias para refletir a rede de instaladores parceiros."
+                    ],
+                    "published_to_github": false,
+                    "created_at": "2026-12-18 17:26:51.385181"
+                },
                 {
                     "id_release": 22,
                     "release_type": "patch",
@@ -205,7 +223,7 @@
                     "created_at": "2026-12-04 21:32:27.023653"
                 }
             ],
-            "updated_at": "2026-12-17 16:38:21.184903"
+            "updated_at": "2026-12-18 17:26:51.388687"
         },
         {
             "id": "sons-of-echoes",
