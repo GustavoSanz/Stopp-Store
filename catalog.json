@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-18T17:27:20+00:00",
+    "generated_at": "2026-12-24T17:42:40+00:00",
     "count": 4,
     "featured": {
         "slug": "verawatt",
@@ -15,11 +15,11 @@
         "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
         "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=23",
         "badge": "ATUALIZACAO EM DESTAQUE",
-        "headline": "Vera Watt: Gestão Energética e Lógica de Instaladores Solares",
-        "subtitle": "Alinhamento perfeito com a CleanTech da VeraWatt e novos diálogos no Simulador Solar",
-        "reason": "Novidades e atualizações recentes garantem uma experiência de usuário otimizada e atualizada.",
-        "picked_by": "ollama:llama3.2:3b:bina-cpu",
-        "updated_at": "2026-12-18T17:27:20+00:00"
+        "headline": "Vera Watt: Melhorando a gestão energética",
+        "subtitle": "Nova atualização com alinhamento com o posicionamento CleanTech e diálogo de proposta para parceiros certificados",
+        "reason": "Atualização recente com novidades fortes no changelog",
+        "picked_by": "ollama:llama3.2:3b:pc-gpu",
+        "updated_at": "2026-12-24T17:42:40+00:00"
     },
     "system_notice": {
         "active": true,
@@ -294,20 +294,32 @@
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/uploads/icons/livrify-1797000900.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 18,
-            "version_name": "1.4.0",
-            "size_mb": 9,
-            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261217-161618-Livrify.apk",
-            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261217-161618-Livrify.apk",
+            "version_code": 19,
+            "version_name": "1.4.1",
+            "size_mb": 8,
+            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261224-174211-Livrify-v1.4.1.apk",
+            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261224-174211-Livrify-v1.4.1.apk",
             "web_portal_url": "",
             "changelog": [
-                "- Leitor em prosa contínua com seleção livre de qualquer trecho, destaques a cores inline e mini-janela flutuante para anotar diretamente durante a leitura",
-                "- Novo Estúdio de Leitura (Aa): temas Creme, Sépia e Noite, escolha de fonte, tamanho, espaçamento, cronómetro de sessão e barra de progresso",
-                "- Novo cronómetro real de leitura no TextBook (tempo ativo real por dia e meta diária de 20 minutos)",
-                "- Edição revista de \"Os Maias\" em EPUB (Acordo Ortográfico, sem erros de OCR) e correção automática de hifenização/codificação em livros portugueses",
-                "- Novas imagens em alta definição nos ecrãs de introdução e regresso ao ecrã inicial ao terminar sessão"
+                "Modo desenho livre (Type | Draw) no leitor e TextBook, cifragem AES-256-GCM de esboços e novo README."
             ],
             "patches": [
+                {
+                    "id_release": 24,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 19,
+                    "version_name": "1.4.1",
+                    "file_name": "20261224-174211-Livrify-v1.4.1.apk",
+                    "file_size_bytes": 8166235,
+                    "sha256": "988cbda950e5fb71cd005d686f2b5c78eabf2dc7980f2ef296248879becc3c18",
+                    "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261224-174211-Livrify-v1.4.1.apk",
+                    "changelog": [
+                        "Modo desenho livre (Type | Draw) no leitor e TextBook, cifragem AES-256-GCM de esboços e novo README."
+                    ],
+                    "published_to_github": true,
+                    "created_at": "2026-12-24 17:42:11.644122"
+                },
                 {
                     "id_release": 21,
                     "release_type": "release",
@@ -517,26 +529,9 @@
                     ],
                     "published_to_github": true,
                     "created_at": "2026-12-13 19:41:54.385485"
-                },
-                {
-                    "id_release": 8,
-                    "release_type": "patch",
-                    "review_status": "approved",
-                    "version_code": 5,
-                    "version_name": "1.2.2 - Beta",
-                    "file_name": "20261213-194233-Livrify.apk",
-                    "file_size_bytes": 8266770,
-                    "sha256": "631617916fd7e80e7105ebcca69aceaad82d52cfa9b2467609ffef5d92aebde1",
-                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=8",
-                    "changelog": [
-                        "- Aviso e confirmação antes de criar conta nova ao entrar com uma conta Google sem registo",
-                        "- Transições iniciais e do onboarding suavizadas com efeito fade (Splash, slides e ecrãs)"
-                    ],
-                    "published_to_github": false,
-                    "created_at": "2026-12-13 18:42:33.557588"
                 }
             ],
-            "updated_at": "2026-12-17 16:16:19.020746"
+            "updated_at": "2026-12-24 17:42:11.650861"
         }
     ]
 }
