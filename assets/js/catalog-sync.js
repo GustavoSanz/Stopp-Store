@@ -14,6 +14,11 @@
             .replace(/"/g, '&quot;');
     }
 
+    function safeHttpsUrl(url) {
+        const s = String(url || '').trim();
+        return /^https:\/\//i.test(s) ? s : '';
+    }
+
     function mapCategoriasAttr(item) {
         const cats = [];
         const plat = String(item.platform || 'android').toLowerCase();
@@ -21,11 +26,12 @@
         cats.push(plat === 'pc' ? 'pc' : 'android');
         if (cat.includes('jogo') || cat.includes('game')) cats.push('gaming');
         if (cat.includes('energ')) cats.push('energia');
-        if (cat.includes('ferram') || cat.includes('tool') || cat.includes('produtiv') || cat.includes('finan') || cat.includes('personal')) cats.push('ferramentas');
+        if (cat.includes('ferram') || cat.includes('tool') || cat.includes('produtiv') || cat.includes('finan') || cat.includes('personal') || cat.includes('segur') || cat.includes('rede') || cat.includes('vpn')) cats.push('ferramentas');
         if (cat.includes('multi') || cat.includes('livr') || cat.includes('educa')) cats.push('multimidia');
         if (cat.includes('livr')) cats.push('livros');
         if (cat.includes('educa')) cats.push('educacao');
         if (cat.includes('ia') || cat.includes('intelig')) cats.push('ia');
+        if (item.source_type === 'github_foss') cats.push('opensource');
         return cats.join(' ');
     }
 
@@ -363,6 +369,14 @@
                     <button class="modal-close-btn" onclick="document.getElementById('stopp-dynamic-detail-modal').style.display='none'">&times;</button>
                 </div>
                 <p style="color:#e2e8f0; font-size:0.92rem; line-height:1.5;">${esc(item.full_desc || item.short_desc)}</p>
+                ${item.source_type === 'github_foss' && item.source_repo ? `
+                <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:10px 12px;border-radius:12px;background:rgba(56,189,248,0.10);border:1px solid rgba(56,189,248,0.32);margin:10px 0;">
+                    <div style="font-size:0.8rem;color:#e0f2fe;line-height:1.4;">
+                        <strong style="color:#38bdf8;display:block;">Open Source &middot; GitHub Releases Oficial</strong>
+                        <code>${esc(item.source_repo)}</code>${item.source_license ? ' &middot; Licença ' + esc(item.source_license) : ''} &middot; APK oficial assinado pelo autor
+                    </div>
+                    ${safeHttpsUrl(item.web_portal_url || ('https://github.com/' + item.source_repo)) ? `<a href="${esc(safeHttpsUrl(item.web_portal_url || ('https://github.com/' + item.source_repo)))}" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="padding:6px 12px;font-size:0.78rem;text-decoration:none;">Ver Código Fonte</a>` : ''}
+                </div>` : ''}
                 <div style="margin:14px 0;">
                     <div style="display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:rgba(16,185,129,0.10);border:1px solid rgba(52,211,153,0.32);margin-bottom:12px;">
                         <img src="assets/img/logo-kali-a51.jpg" alt="Kali A51" style="width:32px;height:32px;border-radius:8px;object-fit:cover;">
@@ -375,7 +389,7 @@
                     ${patchesHtml}
                 </div>
                 <div style="display:flex; gap:10px; margin-top:16px;">
-                    ${(ultimoEstadoA51 && ultimoEstadoA51.lockdown && ultimoEstadoA51.lockdown.locked) ? `<span class="btn-download" style="flex:1;text-align:center;opacity:0.55;pointer-events:none;background:#7f1d1d;">Downloads suspensos (Lockdown Kali A51 🔒)</span>` : (item.download_url ? `<a href="${esc(item.download_url)}" class="btn-download" style="flex:1; text-align:center; text-decoration:none; justify-content:center;" download>Transferir v${esc(item.version_name)} (${esc(item.size_mb)} MB)</a>` : '')}
+                    ${(ultimoEstadoA51 && ultimoEstadoA51.lockdown && ultimoEstadoA51.lockdown.locked) ? `<span class="btn-download" style="flex:1;text-align:center;opacity:0.55;pointer-events:none;background:#7f1d1d;">Downloads suspensos (Lockdown Kali A51 🔒)</span>` : (item.download_url ? `<a href="${esc(item.download_url)}" class="btn-download" style="flex:1; text-align:center; text-decoration:none; justify-content:center;" ${item.source_type === 'github_foss' ? 'target="_blank" rel="noopener noreferrer"' : 'download'}>Transferir v${esc(item.version_name)} (${esc(item.size_mb)} MB)</a>` : '')}
                     <button type="button" class="btn-secondary" onclick="document.getElementById('stopp-dynamic-detail-modal').style.display='none'">Fechar</button>
                 </div>
             </div>
@@ -429,6 +443,8 @@
                                 <span class="play-rating-pill">${esc(item.rating || '5.0')} &#9733;</span>
                                 <span class="play-meta-dot">&bull;</span>
                                 <span class="play-pegi-tag">${esc(item.pegi || 'PEGI 3')}</span>
+                                ${item.source_type === 'github_foss' ? `<span class="play-pegi-tag" style="background:rgba(56,189,248,0.18);color:#7dd3fc;border:1px solid rgba(56,189,248,0.35);">Open Source &middot; GitHub</span>` : ''}
+                                ${item.source_type === 'github_foss' && item.source_license ? `<span class="play-pegi-tag">${esc(item.source_license)}</span>` : ''}
                             </div>
                         </div>
                     </div>
@@ -464,6 +480,21 @@
 
             grid.appendChild(card);
         });
+
+        const activeTab = document.querySelector('.tab-btn.active');
+        const activeCat = activeTab ? activeTab.getAttribute('data-category') : 'all';
+        if (activeCat && activeCat !== 'all') {
+            grid.querySelectorAll('.app-card').forEach(c => {
+                const cats = (c.getAttribute('data-category') || '').split(/\s+/);
+                if (!cats.includes(activeCat)) {
+                    c.style.display = 'none';
+                } else {
+                    c.style.display = 'flex';
+                    c.style.opacity = '1';
+                    c.style.transform = 'translateY(0)';
+                }
+            });
+        }
     }
 
     function iniciarMonitorizacaoContinua() {

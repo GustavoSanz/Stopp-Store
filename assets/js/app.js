@@ -2473,7 +2473,6 @@ function bootstrapStore() {
     initSplashScreen();
 
     const filterButtons = document.querySelectorAll('.tab-btn');
-    const appCards = document.querySelectorAll('.app-card');
 
     if (filterButtons.length) {
         filterButtons.forEach(button => {
@@ -2483,6 +2482,7 @@ function bootstrapStore() {
                 button.classList.add('active');
 
                 const category = button.getAttribute('data-category');
+                const appCards = document.querySelectorAll('.app-card');
 
                 appCards.forEach(card => {
                     const cardCategory = card.getAttribute('data-category') || '';
