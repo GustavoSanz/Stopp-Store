@@ -1,13 +1,10 @@
 {
-    "store_version_code": 11,
-    "store_version_name": "1.1",
-    "store_apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/StoppStore-v1.1.apk",
-    "store_update_message": "Atualização Stopp Store v1.1 disponível com catálogo dinâmico e suporte a patches.",
+    "store_version_code": 12,
+    "store_version_name": "1.2",
+    "store_apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261224-191237-StoppStore-v1.2.apk",
+    "store_update_message": "Atualização Stopp Store v1.2 disponível com catálogo dinâmico e suporte a patches.",
     "store_changelog": [
-        "Sincronização automática em tempo real a cada 25 segundos e ao reabrir a app.",
-        "Notificações de atualização em segundo plano com abertura direta no separador de atualizações.",
-        "Destaque dinâmico da loja com curadoria inteligente via Ollama.",
-        "Suporte nativo para ícones remotos de todas as aplicações publicadas."
+        "v1.2: Exclusivo Android, Boas-vindas com Google/GitHub/Manual, Open Source e Builds PC por E-mail"
     ],
     "featured": {
         "slug": "verawatt",
@@ -23,11 +20,11 @@
         "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
         "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=23",
         "badge": "ATUALIZACAO EM DESTAQUE",
-        "headline": "Vera Watt: Melhorando a gestão energética",
-        "subtitle": "Nova atualização com alinhamento com o posicionamento CleanTech e diálogo de proposta para parceiros certificados",
-        "reason": "Atualização recente com novidades fortes no changelog",
+        "headline": "Vera Watt: Energia Inteligente",
+        "subtitle": "Nova atualização com alinhamento com a CleanTech e simulador solar com proposta para parceiros certificados",
+        "reason": "Apoio à inovação e tecnologia limpa",
         "picked_by": "ollama:llama3.2:3b:pc-gpu",
-        "updated_at": "2026-12-24T17:42:40+00:00"
+        "updated_at": "2026-12-24T19:13:31+00:00"
     },
     "system_notice": {
         "active": true,
@@ -37,6 +34,17 @@
         "timestamp": "17/12/2026 09:05",
         "dismissible": true
     },
+    "web_sunset": {
+        "enabled": true,
+        "announced_at": "2026-12-24T18:00:00Z",
+        "sunset_at": "2026-12-27T18:00:00Z",
+        "countdown_days": 3,
+        "android_exclusive": true,
+        "developer_portal_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/",
+        "migration_title": "A Stopp Store Web muda-se para a App Android em 3 dias",
+        "migration_message": "A loja pública passa a ser exclusiva da aplicação nativa Android. As builds e links para PC passam a ser enviados diretamente para o teu e-mail."
+    },
+    "android_exclusive": true,
     "apps": {
         "com.vera_watt": {
             "name": "Vera Watt",
@@ -268,11 +276,11 @@
             "icon_url": "assets/img/icon.svg",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 11,
-            "version_name": "1.1",
-            "size_mb": 20,
-            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/StoppStore-v1.1.apk",
-            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/StoppStore-v1.1.apk",
+            "version_code": 12,
+            "version_name": "1.2",
+            "size_mb": 15,
+            "apk_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261224-191237-StoppStore-v1.2.apk",
+            "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261224-191237-StoppStore-v1.2.apk",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -280,12 +288,25 @@
             "last_synced_at": null,
             "web_portal_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/stoppstore.html",
             "changelog": [
-                "Sincronização automática em tempo real a cada 25 segundos e ao reabrir a app.",
-                "Notificações de atualização em segundo plano com abertura direta no separador de atualizações.",
-                "Destaque dinâmico da loja com curadoria inteligente via Ollama.",
-                "Suporte nativo para ícones remotos de todas as aplicações publicadas."
+                "v1.2: Exclusivo Android, Boas-vindas com Google/GitHub/Manual, Open Source e Builds PC por E-mail"
             ],
             "patches": [
+                {
+                    "id_release": 32,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 12,
+                    "version_name": "1.2",
+                    "file_name": "20261224-191237-StoppStore-v1.2.apk",
+                    "file_size_bytes": 15532204,
+                    "sha256": "0eb60622fbf3c3cf70d9ce90421fdb83a06d4c62c764419803e8ae4a8739e872",
+                    "download_url": "https://raw.githubusercontent.com/GustavoSanz/Stopp-Store/main/assets/apks/20261224-191237-StoppStore-v1.2.apk",
+                    "changelog": [
+                        "v1.2: Exclusivo Android, Boas-vindas com Google/GitHub/Manual, Open Source e Builds PC por E-mail"
+                    ],
+                    "published_to_github": true,
+                    "created_at": "2026-12-24 19:12:38.293282"
+                },
                 {
                     "id_release": 15,
                     "release_type": "patch",
@@ -341,7 +362,7 @@
                     "created_at": "2026-12-04 21:32:27.014076"
                 }
             ],
-            "updated_at": "2026-12-14 12:27:40.317478"
+            "updated_at": "2026-12-24 19:12:38.300877"
         },
         {
             "id": "verawatt",
@@ -800,7 +821,7 @@
             "source_repo": "localsend/localsend",
             "source_license": "Apache-2.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-24 17:51:48.804447",
+            "last_synced_at": "2026-12-24 17:51:55.862263",
             "web_portal_url": "https://github.com/localsend/localsend",
             "changelog": [
                 "Open Source GitHub (localsend/localsend · 106.051★ · Licença Apache-2.0) · APK oficial assinado pelo autor.",
@@ -863,7 +884,7 @@
             "source_repo": "ImranR98/Obtainium",
             "source_license": "GPL-3.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-24 17:51:49.866719",
+            "last_synced_at": "2026-12-24 17:51:56.863913",
             "web_portal_url": "https://github.com/ImranR98/Obtainium",
             "changelog": [
                 "Open Source GitHub (ImranR98/Obtainium · 23.024★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
@@ -926,7 +947,7 @@
             "source_repo": "TeamNewPipe/NewPipe",
             "source_license": "GPL-3.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-24 17:51:50.824991",
+            "last_synced_at": "2026-12-24 17:51:57.807779",
             "web_portal_url": "https://github.com/TeamNewPipe/NewPipe",
             "changelog": [
                 "Open Source GitHub (TeamNewPipe/NewPipe · 41.601★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
@@ -987,7 +1008,7 @@
             "source_repo": "JunkFood02/Seal",
             "source_license": "GPL-3.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-24 17:51:51.729323",
+            "last_synced_at": "2026-12-24 17:51:58.809624",
             "web_portal_url": "https://github.com/JunkFood02/Seal",
             "changelog": [
                 "Open Source GitHub (JunkFood02/Seal · 31.954★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
@@ -1042,7 +1063,7 @@
             "source_repo": "zhanghai/MaterialFiles",
             "source_license": "GPL-3.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-24 17:51:52.703987",
+            "last_synced_at": "2026-12-24 17:51:59.735575",
             "web_portal_url": "https://github.com/zhanghai/MaterialFiles",
             "changelog": [
                 "Open Source GitHub (zhanghai/MaterialFiles · 9.873★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
@@ -1105,7 +1126,7 @@
             "source_repo": "Kunzisoft/KeePassDX",
             "source_license": "GPL-3.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-24 17:51:53.646944",
+            "last_synced_at": "2026-12-24 17:52:00.749178",
             "web_portal_url": "https://github.com/Kunzisoft/KeePassDX",
             "changelog": [
                 "Open Source GitHub (Kunzisoft/KeePassDX · 7.976★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
@@ -1168,7 +1189,7 @@
             "source_repo": "tailscale/tailscale-android",
             "source_license": "BSD-3-Clause",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-24 17:51:54.68218",
+            "last_synced_at": "2026-12-24 17:52:01.69296",
             "web_portal_url": "https://github.com/tailscale/tailscale-android",
             "changelog": [
                 "Open Source GitHub (tailscale/tailscale-android · 3.140★ · Licença BSD-3-Clause) · APK oficial assinado pelo autor.",
@@ -1196,5 +1217,5 @@
             "updated_at": "2026-12-24 17:51:54.68218"
         }
     ],
-    "generated_at": "2026-12-24T17:51:54+00:00"
+    "generated_at": "2026-12-24T19:13:31+00:00"
 }
