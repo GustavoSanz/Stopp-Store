@@ -2846,7 +2846,23 @@ const StoppAuth = {
         try {
             const urlParams = new URLSearchParams(window.location.search);
             const oauthCode = urlParams.get('code');
+            const oauthState = urlParams.get('state') || '';
             const tokenParam = urlParams.get('github_token') || urlParams.get('token');
+
+            if (oauthCode && oauthState.startsWith('android_github_')) {
+                const appUrl = 'stoppstore://oauth?code=' + encodeURIComponent(oauthCode) + '&state=' + encodeURIComponent(oauthState);
+                try {
+                    window.location.replace(appUrl);
+                } catch (_) {}
+                document.body.innerHTML =
+                    '<main style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:#0b0f19;color:#f8fafc;font-family:Inter,sans-serif;text-align:center;">' +
+                    '<div style="max-width:420px;background:#131b2e;border:1px solid #10b981;border-radius:20px;padding:28px;">' +
+                    '<h1 style="margin-top:0;font-size:1.35rem;">GitHub Autorizado!</h1>' +
+                    '<p style="color:#cbd5e1;font-size:0.95rem;">A abrir a aplicação Stopp Store no teu Android…</p>' +
+                    '<a href="' + appUrl.replace(/"/g, '&quot;') + '" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:999px;background:#10b981;color:#03261d;font-weight:800;text-decoration:none;">Voltar à App Stopp Store</a>' +
+                    '</div></main>';
+                return;
+            }
 
             if (oauthCode) {
                 this.handleOAuthCode(oauthCode);

@@ -4915,3 +4915,127 @@ header.play-store-header {
         display: none;
     }
 }
+
+/* === StoppStore v1.2 Android Migration Banner, Migration Portal & PC Email <dialog> === */
+.stopp-sunset-banner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 14px 18px;
+    margin-bottom: 16px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.16), rgba(14, 165, 233, 0.14));
+    border: 1px solid rgba(52, 211, 153, 0.45);
+    box-shadow: 0 10px 30px rgba(2, 6, 23, 0.35);
+}
+.stopp-sunset-banner[hidden], .android-migration-overlay[hidden] { display: none !important; }
+.sunset-left { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 12px; flex: 1 1 360px; }
+.sunset-left strong { display: block; color: #f8fafc; font-size: 0.98rem; margin-bottom: 3px; }
+.sunset-left p { margin: 0; color: #cbd5e1; font-size: 0.84rem; line-height: 1.45; }
+.sunset-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    background: rgba(16, 185, 129, 0.22);
+    border: 1px solid rgba(52, 211, 153, 0.55);
+    color: #6ee7b7;
+}
+.sunset-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.sunset-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 16px;
+    min-height: 44px;
+    border-radius: 999px;
+    border: 0;
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: #03261d;
+    font-weight: 800;
+    font-size: 0.88rem;
+    text-decoration: none;
+    cursor: pointer;
+}
+.sunset-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 16px;
+    min-height: 44px;
+    border-radius: 999px;
+    border: 1px solid rgba(148, 163, 184, 0.4);
+    background: rgba(15, 23, 42, 0.75);
+    color: #e2e8f0;
+    font-weight: 700;
+    font-size: 0.88rem;
+    text-decoration: none;
+    cursor: pointer;
+}
+.sunset-btn-primary.big, .sunset-btn-secondary.big { width: 100%; }
+.android-migration-overlay {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 18px;
+}
+.android-migration-card {
+    max-width: 780px;
+    width: 100%;
+    padding: 32px;
+    border-radius: 24px;
+    background: rgba(15, 23, 42, 0.94);
+    border: 1px solid rgba(52, 211, 153, 0.42);
+    box-shadow: 0 24px 64px rgba(2, 6, 23, 0.65);
+}
+.android-migration-card h1 { margin: 14px 0 10px; font-size: clamp(1.5rem, 3vw, 2.2rem); color: #f8fafc; }
+.android-migration-card p { color: #cbd5e1; line-height: 1.55; margin-bottom: 22px; }
+.migration-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 22px; align-items: center; }
+.migration-qr-box { text-align: center; padding: 18px; border-radius: 18px; background: rgba(2, 6, 23, 0.6); border: 1px solid rgba(148, 163, 184, 0.22); }
+.migration-qr-box .qr-frame { display: inline-block; padding: 12px; background: #fff; border-radius: 14px; margin-bottom: 10px; }
+.migration-qr-box small { display: block; color: #94a3b8; font-size: 0.8rem; }
+.migration-cta-col { display: grid; gap: 12px; }
+.pc-email-dialog {
+    max-width: 460px;
+    width: calc(100% - 28px);
+    padding: 24px;
+    border-radius: 20px;
+    border: 1px solid rgba(52, 211, 153, 0.42);
+    background: #0f172a;
+    color: #f8fafc;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.72);
+}
+.pc-email-dialog::backdrop { background: rgba(2, 6, 23, 0.78); backdrop-filter: blur(6px); }
+.pc-dlg-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.pc-dlg-head h2 { margin: 8px 0 4px; font-size: 1.25rem; }
+.pc-dlg-x { background: transparent; border: 1px solid rgba(148, 163, 184, 0.35); color: #cbd5e1; border-radius: 10px; min-width: 40px; min-height: 40px; cursor: pointer; font-size: 1rem; }
+.pc-dlg-sub { color: #cbd5e1; font-size: 0.88rem; line-height: 1.5; margin: 8px 0 16px; }
+.pc-field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+.pc-field label { font-weight: 700; font-size: 0.9rem; color: #f1f5f9; }
+.pc-hint { font-size: 0.8rem; color: #94a3b8; }
+.pc-field input {
+    font: inherit;
+    font-size: max(1rem, 1em);
+    min-height: 48px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(148, 163, 184, 0.38);
+    background: #020617;
+    color: #f8fafc;
+}
+.pc-field input:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; }
+.pc-field input:user-invalid { border-color: #f87171; background: rgba(127, 29, 29, 0.28); }
+.pc-err-msg { display: none; color: #fca5a5; font-size: 0.82rem; }
+.pc-field input:user-invalid + .pc-err-msg { display: block; }
+.pc-status { padding: 10px 12px; border-radius: 10px; font-size: 0.85rem; margin-bottom: 12px; background: rgba(16, 185, 129, 0.14); border: 1px solid rgba(52, 211, 153, 0.45); color: #a7f3d0; }
+.pc-status.is-err { background: rgba(239, 68, 68, 0.15); border-color: rgba(248, 113, 113, 0.55); color: #fecaca; }
+.pc-dlg-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+@media (prefers-reduced-motion: reduce) {
+    .stopp-splash-screen, .glow-orb, .splash-ripple-ring { animation: none !important; transition: none !important; }
+}

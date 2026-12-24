@@ -231,6 +231,9 @@
                 }
             } catch (e) {}
         }
+        if (dados && dados.web_sunset && typeof window.atualizarBannerMigracaoWeb === 'function') {
+            window.atualizarBannerMigracaoWeb(dados.web_sunset);
+        }
         if (!dados || !Array.isArray(dados.catalog)) return;
 
         const assinatura = dados.catalog.map(c => `${c.package_name}:${c.version_code}`).join('|')
@@ -457,7 +460,7 @@
                 </div>
                 <div class="card-actions play-card-actions">
                     <button type="button" class="btn-download" data-dl-slug="${esc(item.id)}">
-                        ${isPc ? 'Transferir Build' : 'Instalar APK'}
+                        ${isPc ? 'Enviar por E-mail (PC)' : 'Instalar APK'}
                     </button>
                     <button type="button" class="btn-secondary" data-detail-slug="${esc(item.id)}">
                         Patches &amp; Notas
@@ -467,6 +470,10 @@
 
             card.querySelector('[data-detail-slug]')?.addEventListener('click', () => abrirModalPatchDinamico(item.id));
             card.querySelector('[data-dl-slug]')?.addEventListener('click', () => {
+                if (isPc && typeof window.openPcEmailDialog === 'function') {
+                    window.openPcEmailDialog(item.package_name || item.id, item.name);
+                    return;
+                }
                 if (!item.download_url) {
                     abrirModalPatchDinamico(item.id);
                     return;
@@ -512,4 +519,167 @@
     } else {
         iniciarMonitorizacaoContinua();
     }
+
+    // === StoppStore 3-Day Sunset Countdown (Temporal + Intl.DurationFormat) & PC Build Email <dialog> ===
+    let sunsetConfig = {
+        enabled: true,
+        sunset_at: '2026-12-27T18:00:00Z',
+        migration_title: 'A Stopp Store Web muda-se para a App Android em 3 dias',
+        migration_message: 'A loja pública passa a ser exclusiva Android. Builds para PC passam a ser enviadas por e-mail e o Developer Studio continua na Web.'
+    };
+    let sunsetInterval = null;
+
+    function formatarDiferencaTemporal(sunsetIso) {
+        if (typeof globalThis.Temporal !== 'undefined') {
+            try {
+                const nowInst = Temporal.Now.instant();
+                const endInst = Temporal.Instant.from(sunsetIso);
+                const diffMs = endInst.epochMilliseconds - nowInst.epochMilliseconds;
+                if (diffMs <= 0) return { expired: true, text: '0d 00h 00m' };
+                const totalMin = Math.floor(diffMs / 60000);
+                const days = Math.floor(totalMin / 1440);
+                const hours = Math.floor((totalMin % 1440) / 60);
+                const minutes = totalMin % 60;
+                const dur = Temporal.Duration.from({ days, hours, minutes });
+                if (typeof Intl !== 'undefined' && typeof Intl.DurationFormat === 'function') {
+                    return { expired: false, text: dur.toLocaleString('pt-PT', { style: 'short' }) };
+                }
+                return { expired: false, text: `${days}d ${hours}h ${minutes}m` };
+            } catch (_) {}
+        }
+        const diffMs = new Date(sunsetIso).getTime() - Date.now();
+        if (!Number.isFinite(diffMs) || diffMs <= 0) return { expired: true, text: '0d 00h 00m' };
+        const totalMin = Math.floor(diffMs / 60000);
+        const days = Math.floor(totalMin / 1440);
+        const hours = Math.floor((totalMin % 1440) / 60);
+        const minutes = totalMin % 60;
+        return { expired: false, text: `${days}d ${String(hours).padStart(2, '0')}h ${String(minutes).padStart(2, '0')}m` };
+    }
+
+    function aplicarEstadoMigracao() {
+        const banner = document.getElementById('stopp-sunset-banner');
+        const portal = document.getElementById('android-exclusive-portal');
+        const timerEl = document.getElementById('stopp-sunset-timer');
+        const msgEl = document.getElementById('stopp-sunset-msg');
+        const containerEl = document.querySelector('body > .container');
+        if (!sunsetConfig || !sunsetConfig.enabled) {
+            if (banner) banner.hidden = true;
+            if (portal) portal.hidden = true;
+            if (containerEl) containerEl.hidden = false;
+            return;
+        }
+        const qs = new URLSearchParams(window.location.search);
+        const forceMig = qs.get('preview_migration') === '1';
+        const diff = formatarDiferencaTemporal(sunsetConfig.sunset_at || '2026-12-27T18:00:00Z');
+        if (forceMig || diff.expired) {
+            if (banner) banner.hidden = true;
+            if (containerEl) containerEl.hidden = true;
+            if (portal) portal.hidden = false;
+            const pDesc = document.getElementById('migration-portal-desc');
+            if (pDesc && sunsetConfig.migration_message) pDesc.textContent = sunsetConfig.migration_message;
+        } else {
+            if (portal) portal.hidden = true;
+            if (containerEl) containerEl.hidden = false;
+            if (banner) banner.hidden = false;
+            if (timerEl) {
+                timerEl.textContent = diff.text;
+                timerEl.setAttribute('datetime', sunsetConfig.sunset_at || '');
+            }
+            if (msgEl && sunsetConfig.migration_message) msgEl.textContent = sunsetConfig.migration_message;
+        }
+    }
+
+    window.atualizarBannerMigracaoWeb = function (ws) {
+        if (!ws || typeof ws !== 'object') return;
+        sunsetConfig = Object.assign({}, sunsetConfig, ws);
+        aplicarEstadoMigracao();
+    };
+
+    function inicializarPcEmailDialog() {
+        const dlg = document.getElementById('pc-email-dialog');
+        const form = document.getElementById('pc-email-form');
+        const emailInp = document.getElementById('pc-req-email');
+        const pkgInp = document.getElementById('pc-req-pkg');
+        const appNameEl = document.getElementById('pc-dlg-app-name');
+        const statusEl = document.getElementById('pc-req-status');
+        const submitBtn = document.getElementById('pc-req-submit');
+        if (!dlg || !form || !emailInp) return;
+
+        window.openPcEmailDialog = function (pkgOrSlug, appTitle) {
+            if (pkgInp) pkgInp.value = pkgOrSlug || 'com.stopp.sonsofechoes';
+            if (appNameEl) appNameEl.textContent = appTitle || 'Sons of Echoes';
+            if (statusEl) {
+                statusEl.hidden = true;
+                statusEl.className = 'pc-status';
+                statusEl.textContent = '';
+            }
+            const savedEmail = localStorage.getItem('stopp_last_pc_email') || '';
+            if (savedEmail && !emailInp.value) emailInp.value = savedEmail;
+            if (typeof dlg.showModal === 'function') dlg.showModal();
+            else dlg.setAttribute('open', 'open');
+        };
+
+        document.getElementById('pc-dlg-close')?.addEventListener('click', () => dlg.close());
+        document.getElementById('pc-req-cancel')?.addEventListener('click', () => dlg.close());
+        dlg.addEventListener('click', (e) => {
+            if (e.target === dlg) dlg.close();
+        });
+
+        emailInp.setAttribute('aria-invalid', 'false');
+        emailInp.addEventListener('blur', () => {
+            if (!emailInp.value) return;
+            const bad = !emailInp.validity.valid;
+            emailInp.setAttribute('aria-invalid', bad ? 'true' : 'false');
+        });
+        emailInp.addEventListener('input', () => {
+            if (emailInp.validity.valid) emailInp.setAttribute('aria-invalid', 'false');
+        });
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            if (!emailInp.checkValidity()) {
+                emailInp.setAttribute('aria-invalid', 'true');
+                emailInp.focus();
+                return;
+            }
+            emailInp.setAttribute('aria-invalid', 'false');
+            const emailVal = emailInp.value.trim();
+            localStorage.setItem('stopp_last_pc_email', emailVal);
+            if (submitBtn) submitBtn.disabled = true;
+            if (statusEl) {
+                statusEl.hidden = false;
+                statusEl.className = 'pc-status';
+                statusEl.textContent = 'A enviar link / build PC para ' + emailVal + '…';
+            }
+            try {
+                const resp = await fetch('https://bina-server.taila8ef3d.ts.net/stoppstore-admin/api_pc_request.php', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        package_name: pkgInp ? pkgInp.value : 'com.stopp.sonsofechoes',
+                        email: emailVal
+                    })
+                });
+                const res = await resp.json();
+                if (resp.ok && res.sucesso) {
+                    statusEl.textContent = res.mensagem || ('E-mail enviado com sucesso para ' + emailVal + '!');
+                } else {
+                    statusEl.className = 'pc-status is-err';
+                    statusEl.textContent = res.erro || 'Não foi possível enviar o e-mail agora.';
+                }
+            } catch (_) {
+                statusEl.className = 'pc-status is-err';
+                statusEl.textContent = 'Sem ligação à API Stopp Store no servidor.';
+            } finally {
+                if (submitBtn) submitBtn.disabled = false;
+            }
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        inicializarPcEmailDialog();
+        aplicarEstadoMigracao();
+        if (!sunsetInterval) sunsetInterval = setInterval(aplicarEstadoMigracao, 30000);
+    });
+
 })();
