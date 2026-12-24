@@ -1040,46 +1040,28 @@ function refreshAllAppStatus() {
     const sonsBadge = document.getElementById('badge-status-sons-of-echoes');
     const isSonsDetailPage = window.location.pathname.includes('sons-of-echoes');
 
-    if (isAndroid) {
-        if (sonsBadge) {
-            sonsBadge.textContent = 'Exclusivo PC';
-            sonsBadge.className = 'badge-platform-restricted';
-            sonsBadge.style.display = 'inline-flex';
-        }
-        if (sonsActions) {
-            sonsActions.innerHTML = `
-                <button class="btn-platform-restricted" onclick="showPlatformRestrictionModal('Sons of Echoes', 'pc')">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line></svg>
-                    Apenas para PC
-                </button>
-                <a href="sons-of-echoes.html" class="btn-secondary" title="Ver Detalhes e Screenshots">
-                    Detalhes
-                </a>
-            `;
-        }
-        if (isSonsDetailPage) {
-            const detailActions = document.querySelector('.detail-actions');
-            if (detailActions) {
-                detailActions.innerHTML = `
-                    <button class="btn-platform-restricted btn-large" onclick="showPlatformRestrictionModal('Sons of Echoes', 'pc')">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line></svg>
-                        Incompativel com Android (Apenas PC Windows)
-                    </button>
-                `;
-            }
-        }
-    } else {
-        if (sonsBadge) {
-            sonsBadge.style.display = 'none';
-        }
-        if (sonsActions && !sonsActions.innerHTML.includes('Jogar / Demo')) {
-            sonsActions.innerHTML = `
-                <button class="btn-download" onclick="triggerAppDownload('Sons of Echoes (Alpha)', null, 120)">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-                    Jogar / Demo
-                </button>
-                <a href="sons-of-echoes.html" class="btn-secondary" title="Ver Detalhes e Screenshots">
-                    Detalhes
+    if (sonsBadge) {
+        sonsBadge.textContent = isAndroid ? 'PC via E-mail' : 'Envio por E-mail';
+        sonsBadge.className = 'badge-platform-restricted';
+        sonsBadge.style.display = 'inline-flex';
+    }
+    if (sonsActions) {
+        sonsActions.innerHTML = `
+            <button type="button" class="btn-download" onclick="window.openPcEmailDialog && window.openPcEmailDialog('com.stopp.sonsofechoes', 'Sons of Echoes')">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                Enviar por E-mail (PC)
+            </button>
+            <a href="sons-of-echoes.html" class="btn-secondary" title="Ver Detalhes e Screenshots">
+                Detalhes
+            </a>
+        `;
+    }
+    if (isSonsDetailPage) {
+        const detailActions = document.querySelector('.detail-actions');
+        if (detailActions) {
+            detailActions.innerHTML = `
+                <a class="btn-download btn-large" href="index.html?pc_email=com.stopp.sonsofechoes" style="--btn-color-start: #f59e0b; --btn-color-end: #ef4444;">
+                    Enviar Build PC por E-mail
                 </a>
             `;
         }

@@ -4979,11 +4979,21 @@ header.play-store-header {
 }
 .sunset-btn-primary.big, .sunset-btn-secondary.big { width: 100%; }
 .android-migration-overlay {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
     min-height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 28px 18px;
+    position: relative;
+    z-index: 2;
+}
+.migration-qr-box .qr-frame svg {
+    display: block;
+    width: 148px;
+    height: 148px;
 }
 .android-migration-card {
     max-width: 780px;

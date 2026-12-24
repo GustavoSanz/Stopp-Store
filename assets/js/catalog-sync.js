@@ -619,6 +619,10 @@
             else dlg.setAttribute('open', 'open');
         };
 
+        const qPc = new URLSearchParams(window.location.search).get('pc_email');
+        if (qPc) {
+            setTimeout(() => window.openPcEmailDialog(qPc, qPc === 'com.stopp.sonsofechoes' ? 'Sons of Echoes' : qPc), 120);
+        }
         document.getElementById('pc-dlg-close')?.addEventListener('click', () => dlg.close());
         document.getElementById('pc-req-cancel')?.addEventListener('click', () => dlg.close());
         dlg.addEventListener('click', (e) => {
