@@ -7,24 +7,24 @@
         "v1.2: Exclusivo Android, Boas-vindas com Google/GitHub/Manual, Open Source e Builds PC por E-mail"
     ],
     "featured": {
-        "slug": "sons-of-echoes",
-        "package_name": "com.stopp.sonsofechoes",
-        "name": "Sons of Echoes",
-        "developer": "Stopp Gaming Studio",
-        "category": "Jogos",
-        "rating": "4.9",
-        "size_mb": 120,
-        "version_code": 1,
-        "version_name": "0.2-Alpha",
-        "accent_color": "#f59e0b",
-        "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/orin_character.png",
-        "download_url": "",
+        "slug": "verawatt",
+        "package_name": "com.vera_watt",
+        "name": "Vera Watt",
+        "developer": "VeraWatt Energy & Smart IoT",
+        "category": "Energia & IoT",
+        "rating": "5.0",
+        "size_mb": 47,
+        "version_code": 19,
+        "version_name": "0.8.2",
+        "accent_color": "#10b981",
+        "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
+        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=36",
         "badge": "ATUALIZACAO EM DESTAQUE",
-        "headline": "Sons of Echoes - Nova Era de Jogo",
-        "subtitle": "Jogo de RPG com sistema de iluminação dinâmica e reflexos na água, disponível para transferência em PC Windows.",
-        "reason": "Atualização Alpha 0.2 com novidades significativas",
+        "headline": "Vera Watt: Controle Remoto e Telemetria Solar",
+        "subtitle": "Atualização recente com integração MQTT e Home Assistant, além de controle remoto multi-marca",
+        "reason": "Atualização estável e funcional com novas funcionalidades.",
         "picked_by": "ollama:llama3.2:3b:pc-gpu",
-        "updated_at": "2026-12-30T13:25:06+00:00"
+        "updated_at": "2026-12-30T15:33:16+00:00"
     },
     "system_notice": {
         "active": true,
@@ -50,10 +50,10 @@
             "name": "Vera Watt",
             "platform": "android",
             "category": "Energia & IoT",
-            "version_code": 18,
-            "version_name": "0.8.1",
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=35",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=35",
+            "version_code": 19,
+            "version_name": "0.8.2",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=36",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=36",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -61,7 +61,10 @@
             "size_mb": 47,
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "changelog": [
-                "Build oficial v0.8.1 assinado com certificado de producao BinaOS / Stopp Studio."
+                "Telemetria solar real com irradiância Open-Meteo e integração MQTT / Home Assistant / Shelly EM.",
+                "Controlo remoto pela Internet multi-marca: Smart TVs Google Cast, WiZ, Shelly, Tasmota, Kasa, Yeelight, Roku e Webhooks.",
+                "Autenticação via smart_token sincronizada com o backend PostgreSQL e remoção do fallback simulado.",
+                "Assinatura de release StoppStore v0.8.2 (build 19)."
             ]
         },
         "com.stopp.sonsofechoes": {
@@ -381,11 +384,11 @@
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 18,
-            "version_name": "0.8.1",
+            "version_code": 19,
+            "version_name": "0.8.2",
             "size_mb": 47,
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=35",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=35",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=36",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=36",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -393,9 +396,31 @@
             "last_synced_at": null,
             "web_portal_url": "https://bina-server.taila8ef3d.ts.net/verawatt/",
             "changelog": [
-                "Build oficial v0.8.1 assinado com certificado de producao BinaOS / Stopp Studio."
+                "Telemetria solar real com irradiância Open-Meteo e integração MQTT / Home Assistant / Shelly EM.",
+                "Controlo remoto pela Internet multi-marca: Smart TVs Google Cast, WiZ, Shelly, Tasmota, Kasa, Yeelight, Roku e Webhooks.",
+                "Autenticação via smart_token sincronizada com o backend PostgreSQL e remoção do fallback simulado.",
+                "Assinatura de release StoppStore v0.8.2 (build 19)."
             ],
             "patches": [
+                {
+                    "id_release": 36,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 19,
+                    "version_name": "0.8.2",
+                    "file_name": "20261230-153244-VeraWatt-v0.8.2.apk",
+                    "file_size_bytes": 49102622,
+                    "sha256": "743091d5d9e1e7d70c855931d155b22272c317b3778e07422c8aecb25c8f594c",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=36",
+                    "changelog": [
+                        "Telemetria solar real com irradiância Open-Meteo e integração MQTT / Home Assistant / Shelly EM.",
+                        "Controlo remoto pela Internet multi-marca: Smart TVs Google Cast, WiZ, Shelly, Tasmota, Kasa, Yeelight, Roku e Webhooks.",
+                        "Autenticação via smart_token sincronizada com o backend PostgreSQL e remoção do fallback simulado.",
+                        "Assinatura de release StoppStore v0.8.2 (build 19)."
+                    ],
+                    "published_to_github": false,
+                    "created_at": "2026-12-30 15:32:44.755384"
+                },
                 {
                     "id_release": 35,
                     "release_type": "release",
@@ -485,7 +510,7 @@
                     "created_at": "2026-12-04 21:32:27.023653"
                 }
             ],
-            "updated_at": "2026-12-30 13:24:31.697843"
+            "updated_at": "2026-12-30 15:32:44.758999"
         },
         {
             "id": "sons-of-echoes",
@@ -1223,5 +1248,5 @@
             "updated_at": "2026-12-24 17:51:54.68218"
         }
     ],
-    "generated_at": "2026-12-30T13:25:06+00:00"
+    "generated_at": "2026-12-30T15:33:16+00:00"
 }
