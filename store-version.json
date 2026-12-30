@@ -7,24 +7,24 @@
         "v1.2: Exclusivo Android, Boas-vindas com Google/GitHub/Manual, Open Source e Builds PC por E-mail"
     ],
     "featured": {
-        "slug": "verawatt",
-        "package_name": "com.vera_watt",
-        "name": "Vera Watt",
-        "developer": "VeraWatt Energy & Smart IoT",
-        "category": "Energia & IoT",
-        "rating": "5.0",
-        "size_mb": 47,
-        "version_code": 17,
-        "version_name": "0.8",
-        "accent_color": "#10b981",
-        "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
-        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=23",
+        "slug": "sons-of-echoes",
+        "package_name": "com.stopp.sonsofechoes",
+        "name": "Sons of Echoes",
+        "developer": "Stopp Gaming Studio",
+        "category": "Jogos",
+        "rating": "4.9",
+        "size_mb": 120,
+        "version_code": 1,
+        "version_name": "0.2-Alpha",
+        "accent_color": "#f59e0b",
+        "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/orin_character.png",
+        "download_url": "",
         "badge": "ATUALIZACAO EM DESTAQUE",
-        "headline": "Vera Watt: Alinhamento com CleanTech",
-        "subtitle": "Apoie a gestão energética e ligação a instaladores solares certificados parceiros",
-        "reason": "A última versão 0.8 traz melhorias significativas na experiência do usuário.",
+        "headline": "Sons of Echoes - Nova Era de Jogo",
+        "subtitle": "Jogo de RPG com sistema de iluminação dinâmica e reflexos na água, disponível para transferência em PC Windows.",
+        "reason": "Atualização Alpha 0.2 com novidades significativas",
         "picked_by": "ollama:llama3.2:3b:pc-gpu",
-        "updated_at": "2026-12-26T18:13:53+00:00"
+        "updated_at": "2026-12-30T13:25:06+00:00"
     },
     "system_notice": {
         "active": true,
@@ -50,10 +50,10 @@
             "name": "Vera Watt",
             "platform": "android",
             "category": "Energia & IoT",
-            "version_code": 17,
-            "version_name": "0.8",
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=23",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=23",
+            "version_code": 18,
+            "version_name": "0.8.1",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=35",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=35",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -61,9 +61,7 @@
             "size_mb": 47,
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "changelog": [
-                "- Alinhamento da app com o posicionamento CleanTech da VeraWatt (gestão energética e ligação a instaladores solares certificados parceiros).",
-                "- Novo diálogo no Simulador Solar com encaminhamento de proposta para parceiros certificados.",
-                "- Atualização dos textos de boas-vindas, autenticação e notícias para refletir a rede de instaladores parceiros."
+                "Build oficial v0.8.1 assinado com certificado de producao BinaOS / Stopp Studio."
             ]
         },
         "com.stopp.sonsofechoes": {
@@ -383,11 +381,11 @@
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 17,
-            "version_name": "0.8",
+            "version_code": 18,
+            "version_name": "0.8.1",
             "size_mb": 47,
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=23",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=23",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=35",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=35",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -395,11 +393,25 @@
             "last_synced_at": null,
             "web_portal_url": "https://bina-server.taila8ef3d.ts.net/verawatt/",
             "changelog": [
-                "- Alinhamento da app com o posicionamento CleanTech da VeraWatt (gestão energética e ligação a instaladores solares certificados parceiros).",
-                "- Novo diálogo no Simulador Solar com encaminhamento de proposta para parceiros certificados.",
-                "- Atualização dos textos de boas-vindas, autenticação e notícias para refletir a rede de instaladores parceiros."
+                "Build oficial v0.8.1 assinado com certificado de producao BinaOS / Stopp Studio."
             ],
             "patches": [
+                {
+                    "id_release": 35,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 18,
+                    "version_name": "0.8.1",
+                    "file_name": "20261230-132430-VeraWatt-v0.8.1.apk",
+                    "file_size_bytes": 49086238,
+                    "sha256": "e60a945c4a683ee6c16b814bbe43a7a5a066ea763fae4a263057a488d176eefa",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=35",
+                    "changelog": [
+                        "Build oficial v0.8.1 assinado com certificado de producao BinaOS / Stopp Studio."
+                    ],
+                    "published_to_github": false,
+                    "created_at": "2026-12-30 13:24:31.694557"
+                },
                 {
                     "id_release": 23,
                     "release_type": "release",
@@ -473,7 +485,7 @@
                     "created_at": "2026-12-04 21:32:27.023653"
                 }
             ],
-            "updated_at": "2026-12-18 17:26:51.388687"
+            "updated_at": "2026-12-30 13:24:31.697843"
         },
         {
             "id": "sons-of-echoes",
@@ -815,7 +827,7 @@
             "source_repo": "localsend/localsend",
             "source_license": "Apache-2.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-26 18:00:02.072319",
+            "last_synced_at": "2026-12-30 12:00:01.810857",
             "web_portal_url": "https://github.com/localsend/localsend",
             "changelog": [
                 "Open Source GitHub (localsend/localsend · 106.051★ · Licença Apache-2.0) · APK oficial assinado pelo autor.",
@@ -878,7 +890,7 @@
             "source_repo": "ImranR98/Obtainium",
             "source_license": "GPL-3.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-26 18:00:03.163474",
+            "last_synced_at": "2026-12-30 12:00:03.259053",
             "web_portal_url": "https://github.com/ImranR98/Obtainium",
             "changelog": [
                 "Open Source GitHub (ImranR98/Obtainium · 23.024★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
@@ -941,7 +953,7 @@
             "source_repo": "TeamNewPipe/NewPipe",
             "source_license": "GPL-3.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-26 18:00:04.18793",
+            "last_synced_at": "2026-12-30 12:00:04.325025",
             "web_portal_url": "https://github.com/TeamNewPipe/NewPipe",
             "changelog": [
                 "Open Source GitHub (TeamNewPipe/NewPipe · 41.601★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
@@ -1002,7 +1014,7 @@
             "source_repo": "JunkFood02/Seal",
             "source_license": "GPL-3.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-26 18:00:05.159209",
+            "last_synced_at": "2026-12-30 12:00:05.303727",
             "web_portal_url": "https://github.com/JunkFood02/Seal",
             "changelog": [
                 "Open Source GitHub (JunkFood02/Seal · 31.954★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
@@ -1057,7 +1069,7 @@
             "source_repo": "zhanghai/MaterialFiles",
             "source_license": "GPL-3.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-26 18:00:06.203191",
+            "last_synced_at": "2026-12-30 12:00:06.327015",
             "web_portal_url": "https://github.com/zhanghai/MaterialFiles",
             "changelog": [
                 "Open Source GitHub (zhanghai/MaterialFiles · 9.873★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
@@ -1120,7 +1132,7 @@
             "source_repo": "Kunzisoft/KeePassDX",
             "source_license": "GPL-3.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-26 18:00:07.267167",
+            "last_synced_at": "2026-12-30 12:00:07.451923",
             "web_portal_url": "https://github.com/Kunzisoft/KeePassDX",
             "changelog": [
                 "Open Source GitHub (Kunzisoft/KeePassDX · 7.976★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
@@ -1183,7 +1195,7 @@
             "source_repo": "tailscale/tailscale-android",
             "source_license": "BSD-3-Clause",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-26 18:00:08.212509",
+            "last_synced_at": "2026-12-30 12:00:08.923262",
             "web_portal_url": "https://github.com/tailscale/tailscale-android",
             "changelog": [
                 "Open Source GitHub (tailscale/tailscale-android · 3.140★ · Licença BSD-3-Clause) · APK oficial assinado pelo autor.",
@@ -1211,5 +1223,5 @@
             "updated_at": "2026-12-24 17:51:54.68218"
         }
     ],
-    "generated_at": "2026-12-26T18:13:53+00:00"
+    "generated_at": "2026-12-30T13:25:06+00:00"
 }
