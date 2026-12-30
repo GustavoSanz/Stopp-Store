@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-30T16:58:23+00:00",
+    "generated_at": "2026-12-30T17:12:22+00:00",
     "count": 11,
     "featured": {
         "slug": "verawatt",
@@ -9,17 +9,17 @@
         "category": "Energia & IoT",
         "rating": "5.0",
         "size_mb": 48,
-        "version_code": 26,
-        "version_name": "0.8.9",
+        "version_code": 27,
+        "version_name": "0.9.0",
         "accent_color": "#10b981",
         "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
         "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=43",
         "badge": "ATUALIZACAO EM DESTAQUE",
-        "headline": "Vera Watt: Suporte Multi-Dispositivo Completo",
-        "subtitle": "Apoie seus dispositivos inteligentes com atualização recente de suporte a Ar Condicionado, Termoacumulador e mais!",
-        "reason": "Com atualização recente, Vera Watt oferece suporte completo a dispositivos de energia e IoT, tornando-a uma escolha excelente para quem busca otimização de energia e controle remoto.",
+        "headline": "Vera Watt: Energia Inteligente",
+        "subtitle": "Atualização 0.9.0 traz melhorias em Wake-on-LAN e Modo Remoto sem timeouts, além de cache offline e persistência de dados",
+        "reason": "Melhor experiência de controle remoto e segurança com a última versão da aplicação",
         "picked_by": "ollama:llama3.2:3b:pc-gpu",
-        "updated_at": "2026-12-30T16:58:23+00:00"
+        "updated_at": "2026-12-30T17:12:22+00:00"
     },
     "system_notice": {
         "active": true,
@@ -167,8 +167,8 @@
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 26,
-            "version_name": "0.8.9",
+            "version_code": 27,
+            "version_name": "0.9.0",
             "size_mb": 48,
             "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=43",
             "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=43",
@@ -179,12 +179,25 @@
             "last_synced_at": null,
             "web_portal_url": "https://bina-server.taila8ef3d.ts.net/verawatt/",
             "changelog": [
-                "Suporte multi-dispositivo completo: Ar Condicionado (Daikin/AC), Termoacumulador, Eletrodomésticos, Tomadas e Medidores",
-                "Novos protocolos automáticos: WLED, Philips Hue, Shelly, Tasmota, Kasa, ESPHome, Sonoff, Impressoras LAN e Gateways",
-                "Diálogo + Novo na App Android com todas as 6 categorias, MQTT (:1883), Home Assistant, Webhook e Perfil de Teste",
-                "Comandos de temperatura/modos/programas sincronizam ao vivo entre App Android, Web Dashboard e telemetria real"
+                "v0.9.0 (Build 27): Toshiba VIDAA OS via UPnP :38400 + Wake-on-LAN sem precisar de certificado .p12; Modo remoto 4G/5G sem timeouts locais e com cache offline dos dispositivos; Botao Guardar/Guardado persistente na app e na base de dados."
             ],
             "patches": [
+                {
+                    "id_release": 44,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 27,
+                    "version_name": "0.9.0",
+                    "file_name": "",
+                    "file_size_bytes": 0,
+                    "sha256": "                                                                ",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=43",
+                    "changelog": [
+                        "v0.9.0 (Build 27): Toshiba VIDAA OS via UPnP :38400 + Wake-on-LAN sem precisar de certificado .p12; Modo remoto 4G/5G sem timeouts locais e com cache offline dos dispositivos; Botao Guardar/Guardado persistente na app e na base de dados."
+                    ],
+                    "published_to_github": true,
+                    "created_at": "2026-12-30 17:11:50.923018"
+                },
                 {
                     "id_release": 43,
                     "release_type": "release",
@@ -387,28 +400,9 @@
                     ],
                     "published_to_github": false,
                     "created_at": "2026-12-17 16:38:21.181167"
-                },
-                {
-                    "id_release": 18,
-                    "release_type": "release",
-                    "review_status": "approved",
-                    "version_code": 15,
-                    "version_name": "0.7.8-Beta",
-                    "file_name": "20261217-085116-VeraWatt-v0.7.8-Beta.apk",
-                    "file_size_bytes": 49065766,
-                    "sha256": "ffc511828b34581875d9357ff31ec11e5edf34d72c610da4655487778e4328b8",
-                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=18",
-                    "changelog": [
-                        "- Migração completa da app para a infraestrutura BinaOS (removida dependência legada do XAMPP no Victus)",
-                        "- Integração com o Guardião Kali A51 (Modo Rigoroso): selo em ecrã inteiro (\"Véu Escarlate da Damselette\") quando o servidor está bloqueado (HTTP 423) ou offline",
-                        "- Removido o modo de demonstração/registo local offline para impedir desvios de segurança",
-                        "- Novo indicador de estado BinaOS e Sentinela Kali A51 nas Definições da Conta"
-                    ],
-                    "published_to_github": false,
-                    "created_at": "2026-12-17 08:51:17.098332"
                 }
             ],
-            "updated_at": "2026-12-30 16:57:51.737873"
+            "updated_at": "2026-12-30 17:11:50.924353"
         },
         {
             "id": "sons-of-echoes",
