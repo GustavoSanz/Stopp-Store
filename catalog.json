@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-30T17:12:22+00:00",
+    "generated_at": "2026-12-30T17:13:38+00:00",
     "count": 11,
     "featured": {
         "slug": "verawatt",
@@ -13,13 +13,13 @@
         "version_name": "0.9.0",
         "accent_color": "#10b981",
         "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
-        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=43",
+        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=45",
         "badge": "ATUALIZACAO EM DESTAQUE",
         "headline": "Vera Watt: Energia Inteligente",
-        "subtitle": "Atualização 0.9.0 traz melhorias em Wake-on-LAN e Modo Remoto sem timeouts, além de cache offline e persistência de dados",
-        "reason": "Melhor experiência de controle remoto e segurança com a última versão da aplicação",
+        "subtitle": "Atualização 0.9.0 traz melhorias em controle remoto e segurança com Wake-on-LAN e modo 4G/5G sem timeouts",
+        "reason": "A nova versão traz recursos avançados para controle remoto e segurança, tornando a experiência de energia mais eficiente e segura.",
         "picked_by": "ollama:llama3.2:3b:pc-gpu",
-        "updated_at": "2026-12-30T17:12:22+00:00"
+        "updated_at": "2026-12-30T17:13:38+00:00"
     },
     "system_notice": {
         "active": true,
@@ -170,8 +170,8 @@
             "version_code": 27,
             "version_name": "0.9.0",
             "size_mb": 48,
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=43",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=43",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=45",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=45",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -183,20 +183,20 @@
             ],
             "patches": [
                 {
-                    "id_release": 44,
+                    "id_release": 45,
                     "release_type": "release",
                     "review_status": "approved",
                     "version_code": 27,
                     "version_name": "0.9.0",
-                    "file_name": "",
-                    "file_size_bytes": 0,
-                    "sha256": "                                                                ",
-                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=43",
+                    "file_name": "20261230-171150-VeraWatt-v0.9.0.apk",
+                    "file_size_bytes": 49315610,
+                    "sha256": "ca56f2c5ab29921edf331ae53fe4b18e18ec5db87c5a49302ea7e6726f89360b",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=45",
                     "changelog": [
                         "v0.9.0 (Build 27): Toshiba VIDAA OS via UPnP :38400 + Wake-on-LAN sem precisar de certificado .p12; Modo remoto 4G/5G sem timeouts locais e com cache offline dos dispositivos; Botao Guardar/Guardado persistente na app e na base de dados."
                     ],
-                    "published_to_github": true,
-                    "created_at": "2026-12-30 17:11:50.923018"
+                    "published_to_github": false,
+                    "created_at": "2026-12-30 17:13:35.382335"
                 },
                 {
                     "id_release": 43,
@@ -402,7 +402,7 @@
                     "created_at": "2026-12-17 16:38:21.181167"
                 }
             ],
-            "updated_at": "2026-12-30 17:11:50.924353"
+            "updated_at": "2026-12-30 17:13:35.386019"
         },
         {
             "id": "sons-of-echoes",
