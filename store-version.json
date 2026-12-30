@@ -14,17 +14,17 @@
         "category": "Energia & IoT",
         "rating": "5.0",
         "size_mb": 48,
-        "version_code": 30,
-        "version_name": "1.0.1",
+        "version_code": 31,
+        "version_name": "1.0.2",
         "accent_color": "#10b981",
         "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
-        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=48",
+        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=49",
         "badge": "ATUALIZACAO EM DESTAQUE",
-        "headline": "Vera Watt: Comparação ao vivo de serviços",
-        "subtitle": "Atualização 1.0.1 com melhorias significativas no simulador solar",
-        "reason": "A atualização 1.0.1 traz melhorias importantes no simulador solar, tornando a experiência mais realista e atraente.",
+        "headline": "Vera Watt: Melhor gestão de energia e IoT",
+        "subtitle": "Com a nova aba condicional, você pode monitorar sua energia de forma mais eficiente e personalizada",
+        "reason": "Com atualização recente e novidades fortes no changelog, a Vera Watt é a escolha certa para quem busca uma aplicação de energia e IoT confiável e atualizada.",
         "picked_by": "ollama:llama3.2:3b:pc-gpu",
-        "updated_at": "2026-12-30T18:04:27+00:00"
+        "updated_at": "2026-12-30T18:34:54+00:00"
     },
     "system_notice": {
         "active": true,
@@ -50,10 +50,10 @@
             "name": "Vera Watt",
             "platform": "android",
             "category": "Energia & IoT",
-            "version_code": 30,
-            "version_name": "1.0.1",
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=48",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=48",
+            "version_code": 31,
+            "version_name": "1.0.2",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=49",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=49",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -61,7 +61,10 @@
             "size_mb": 48,
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "changelog": [
-                "v1.0.1 (Build 30): Comparacao ao vivo dos servicos dos Patrocinadores e Parceiros Certificados no Simulador Solar (Web + App) com botao 'Escolher' por parceiro e 'Aceitar & Adjudicar Proposta' direta pelo utilizador."
+                "• Nova aba condicional Comercializadoras & Contrato Elétrico (aparece quando o utilizador ainda não tem empresa + NIF associados e oculta-se automaticamente após associação).",
+                "• Comparação real semanal (ERSE Oficial, OMIE PT Spotpuls e Selectra PT) com indicação clara de fidelização e aviso se mudar dentro do prazo.",
+                "• Secção dedicada em Conta & Definições para gerir ou mudar de comercializadora a qualquer momento.",
+                "• Simulador Solar focado exclusivamente no cálculo fotovoltaico e pedidos B2B de painéis solares."
             ]
         },
         "com.stopp.sonsofechoes": {
@@ -381,11 +384,11 @@
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 30,
-            "version_name": "1.0.1",
+            "version_code": 31,
+            "version_name": "1.0.2",
             "size_mb": 48,
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=48",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=48",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=49",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=49",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -393,9 +396,31 @@
             "last_synced_at": null,
             "web_portal_url": "https://bina-server.taila8ef3d.ts.net/verawatt/",
             "changelog": [
-                "v1.0.1 (Build 30): Comparacao ao vivo dos servicos dos Patrocinadores e Parceiros Certificados no Simulador Solar (Web + App) com botao 'Escolher' por parceiro e 'Aceitar & Adjudicar Proposta' direta pelo utilizador."
+                "• Nova aba condicional Comercializadoras & Contrato Elétrico (aparece quando o utilizador ainda não tem empresa + NIF associados e oculta-se automaticamente após associação).",
+                "• Comparação real semanal (ERSE Oficial, OMIE PT Spotpuls e Selectra PT) com indicação clara de fidelização e aviso se mudar dentro do prazo.",
+                "• Secção dedicada em Conta & Definições para gerir ou mudar de comercializadora a qualquer momento.",
+                "• Simulador Solar focado exclusivamente no cálculo fotovoltaico e pedidos B2B de painéis solares."
             ],
             "patches": [
+                {
+                    "id_release": 49,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 31,
+                    "version_name": "1.0.2",
+                    "file_name": "20261230-183420-VeraWatt-v1.0.2.apk",
+                    "file_size_bytes": 49495834,
+                    "sha256": "a72457a4c91c4c51b1d73eaea6e64321761d71b54fe80d7ecb07bb3eb4971f18",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=49",
+                    "changelog": [
+                        "• Nova aba condicional Comercializadoras & Contrato Elétrico (aparece quando o utilizador ainda não tem empresa + NIF associados e oculta-se automaticamente após associação).",
+                        "• Comparação real semanal (ERSE Oficial, OMIE PT Spotpuls e Selectra PT) com indicação clara de fidelização e aviso se mudar dentro do prazo.",
+                        "• Secção dedicada em Conta & Definições para gerir ou mudar de comercializadora a qualquer momento.",
+                        "• Simulador Solar focado exclusivamente no cálculo fotovoltaico e pedidos B2B de painéis solares."
+                    ],
+                    "published_to_github": false,
+                    "created_at": "2026-12-30 18:34:20.780889"
+                },
                 {
                     "id_release": 48,
                     "release_type": "release",
@@ -591,28 +616,9 @@
                     ],
                     "published_to_github": false,
                     "created_at": "2026-12-30 15:51:47.271297"
-                },
-                {
-                    "id_release": 36,
-                    "release_type": "release",
-                    "review_status": "approved",
-                    "version_code": 19,
-                    "version_name": "0.8.2",
-                    "file_name": "20261230-153244-VeraWatt-v0.8.2.apk",
-                    "file_size_bytes": 49102622,
-                    "sha256": "743091d5d9e1e7d70c855931d155b22272c317b3778e07422c8aecb25c8f594c",
-                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=36",
-                    "changelog": [
-                        "Telemetria solar real com irradiância Open-Meteo e integração MQTT / Home Assistant / Shelly EM.",
-                        "Controlo remoto pela Internet multi-marca: Smart TVs Google Cast, WiZ, Shelly, Tasmota, Kasa, Yeelight, Roku e Webhooks.",
-                        "Autenticação via smart_token sincronizada com o backend PostgreSQL e remoção do fallback simulado.",
-                        "Assinatura de release StoppStore v0.8.2 (build 19)."
-                    ],
-                    "published_to_github": false,
-                    "created_at": "2026-12-30 15:32:44.755384"
                 }
             ],
-            "updated_at": "2026-12-30 18:03:55.80603"
+            "updated_at": "2026-12-30 18:34:20.784293"
         },
         {
             "id": "sons-of-echoes",
@@ -1350,5 +1356,5 @@
             "updated_at": "2026-12-24 17:51:54.68218"
         }
     ],
-    "generated_at": "2026-12-30T18:04:27+00:00"
+    "generated_at": "2026-12-30T18:34:54+00:00"
 }
