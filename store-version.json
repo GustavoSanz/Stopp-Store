@@ -14,17 +14,17 @@
         "category": "Energia & IoT",
         "rating": "5.0",
         "size_mb": 47,
-        "version_code": 22,
-        "version_name": "0.8.5",
+        "version_code": 23,
+        "version_name": "0.8.6",
         "accent_color": "#10b981",
         "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
-        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=39",
+        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=40",
         "badge": "ATUALIZACAO EM DESTAQUE",
-        "headline": "Vera Watt - Energia Inteligente",
-        "subtitle": "Nova lista Smart Things reorganizada e detalhes de dispositivos",
-        "reason": "Selecionado pela IA Ollama.",
+        "headline": "Vera Watt: Melhorando a eficiência energética",
+        "subtitle": "Atualização recente com melhorias em persistência de dados e volume real da TV",
+        "reason": "Com atualização em 2026-12-30, a app Vera Watt oferece melhorias significativas em persistência de dados e volume real da TV, tornando-a uma escolha excelente para quem busca otimizar sua energia.",
         "picked_by": "ollama:llama3.2:3b:pc-gpu",
-        "updated_at": "2026-12-30T16:06:52+00:00"
+        "updated_at": "2026-12-30T16:14:28+00:00"
     },
     "system_notice": {
         "active": true,
@@ -50,10 +50,10 @@
             "name": "Vera Watt",
             "platform": "android",
             "category": "Energia & IoT",
-            "version_code": 22,
-            "version_name": "0.8.5",
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=39",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=39",
+            "version_code": 23,
+            "version_name": "0.8.6",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=40",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=40",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -61,9 +61,10 @@
             "size_mb": 47,
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "changelog": [
-                "Lista Smart Things reorganizada: cada equipamento mostra um cartão limpo com estado e consumo rápido.",
-                "Ao tocar num dispositivo, abre um ecrã dedicado só para ele (SmartDeviceDetailScreen) com botão Voltar e suporte ao botão Voltar do telemóvel.",
-                "Smart TV abre diretamente para o ecrã do Comando Físico completo (D-Pad circular, OK, Voltar, Home, Play/Pausa, rockers VOL/CH e grelha de apps)."
+                "Daemon persistente :6466 FIFO no servidor (comandos de seta, OK, Home, Voltar e Volume sem colisões TLS em ~40 ms).",
+                "Fila FIFO sequencial na App Android para toques rápidos no comando e atualização imediata do volume real da TV.",
+                "Corrigido estado ligado/standby quando a Android TV omite isStandBy no CastV2 + ação Power/Sleep/Wake consistente.",
+                "Barra de feedback ao vivo visível dentro do ecrã do Comando TV."
             ]
         },
         "com.stopp.sonsofechoes": {
@@ -383,11 +384,11 @@
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 22,
-            "version_name": "0.8.5",
+            "version_code": 23,
+            "version_name": "0.8.6",
             "size_mb": 47,
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=39",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=39",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=40",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=40",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -395,11 +396,31 @@
             "last_synced_at": null,
             "web_portal_url": "https://bina-server.taila8ef3d.ts.net/verawatt/",
             "changelog": [
-                "Lista Smart Things reorganizada: cada equipamento mostra um cartão limpo com estado e consumo rápido.",
-                "Ao tocar num dispositivo, abre um ecrã dedicado só para ele (SmartDeviceDetailScreen) com botão Voltar e suporte ao botão Voltar do telemóvel.",
-                "Smart TV abre diretamente para o ecrã do Comando Físico completo (D-Pad circular, OK, Voltar, Home, Play/Pausa, rockers VOL/CH e grelha de apps)."
+                "Daemon persistente :6466 FIFO no servidor (comandos de seta, OK, Home, Voltar e Volume sem colisões TLS em ~40 ms).",
+                "Fila FIFO sequencial na App Android para toques rápidos no comando e atualização imediata do volume real da TV.",
+                "Corrigido estado ligado/standby quando a Android TV omite isStandBy no CastV2 + ação Power/Sleep/Wake consistente.",
+                "Barra de feedback ao vivo visível dentro do ecrã do Comando TV."
             ],
             "patches": [
+                {
+                    "id_release": 40,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 23,
+                    "version_name": "0.8.6",
+                    "file_name": "20261230-161355-VeraWatt-v0.8.6.apk",
+                    "file_size_bytes": 49200926,
+                    "sha256": "a0d7bd5866c60f31e1d907a62563048f6de6ff99a44645b57ec3c81406a6399b",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=40",
+                    "changelog": [
+                        "Daemon persistente :6466 FIFO no servidor (comandos de seta, OK, Home, Voltar e Volume sem colisões TLS em ~40 ms).",
+                        "Fila FIFO sequencial na App Android para toques rápidos no comando e atualização imediata do volume real da TV.",
+                        "Corrigido estado ligado/standby quando a Android TV omite isStandBy no CastV2 + ação Power/Sleep/Wake consistente.",
+                        "Barra de feedback ao vivo visível dentro do ecrã do Comando TV."
+                    ],
+                    "published_to_github": false,
+                    "created_at": "2026-12-30 16:13:56.361025"
+                },
                 {
                     "id_release": 39,
                     "release_type": "release",
@@ -564,7 +585,7 @@
                     "created_at": "2026-12-04 21:32:27.023653"
                 }
             ],
-            "updated_at": "2026-12-30 16:06:20.955315"
+            "updated_at": "2026-12-30 16:13:56.364719"
         },
         {
             "id": "sons-of-echoes",
@@ -1302,5 +1323,5 @@
             "updated_at": "2026-12-24 17:51:54.68218"
         }
     ],
-    "generated_at": "2026-12-30T16:06:52+00:00"
+    "generated_at": "2026-12-30T16:14:28+00:00"
 }
