@@ -14,17 +14,17 @@
         "category": "Energia & IoT",
         "rating": "5.0",
         "size_mb": 48,
-        "version_code": 27,
-        "version_name": "0.9.0",
+        "version_code": 28,
+        "version_name": "0.9.1",
         "accent_color": "#10b981",
         "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
-        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=45",
+        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=46",
         "badge": "ATUALIZACAO EM DESTAQUE",
-        "headline": "Vera Watt: Energia Inteligente",
-        "subtitle": "Atualização 0.9.0 traz melhorias em controle remoto e segurança com Wake-on-LAN e modo 4G/5G sem timeouts",
-        "reason": "A nova versão traz recursos avançados para controle remoto e segurança, tornando a experiência de energia mais eficiente e segura.",
+        "headline": "Vera Watt: Melhorando a eficiência energética",
+        "subtitle": "Atualização 0.9.1 traz melhorias significativas em contas e cache, tornando-a uma escolha inteligente para quem busca economizar energia.",
+        "reason": "Novas funcionalidades e melhorias em contas e cache tornam a Vera Watt uma opção atraente para quem busca uma experiência mais eficiente e segura.",
         "picked_by": "ollama:llama3.2:3b:pc-gpu",
-        "updated_at": "2026-12-30T17:13:38+00:00"
+        "updated_at": "2026-12-30T17:19:28+00:00"
     },
     "system_notice": {
         "active": true,
@@ -50,10 +50,10 @@
             "name": "Vera Watt",
             "platform": "android",
             "category": "Energia & IoT",
-            "version_code": 27,
-            "version_name": "0.9.0",
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=45",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=45",
+            "version_code": 28,
+            "version_name": "0.9.1",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=46",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=46",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -61,7 +61,7 @@
             "size_mb": 48,
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "changelog": [
-                "v0.9.0 (Build 27): Toshiba VIDAA OS via UPnP :38400 + Wake-on-LAN sem precisar de certificado .p12; Modo remoto 4G/5G sem timeouts locais e com cache offline dos dispositivos; Botao Guardar/Guardado persistente na app e na base de dados."
+                "v0.9.1 (Build 28): Contas novas iniciam com zero dispositivos sem procura automatica; Procura na rede e Bridge apenas quando o utilizador pede; Cache offline e dispositivos guardados totalmente isolados por conta."
             ]
         },
         "com.stopp.sonsofechoes": {
@@ -381,11 +381,11 @@
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 27,
-            "version_name": "0.9.0",
+            "version_code": 28,
+            "version_name": "0.9.1",
             "size_mb": 48,
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=45",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=45",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=46",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=46",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -393,9 +393,25 @@
             "last_synced_at": null,
             "web_portal_url": "https://bina-server.taila8ef3d.ts.net/verawatt/",
             "changelog": [
-                "v0.9.0 (Build 27): Toshiba VIDAA OS via UPnP :38400 + Wake-on-LAN sem precisar de certificado .p12; Modo remoto 4G/5G sem timeouts locais e com cache offline dos dispositivos; Botao Guardar/Guardado persistente na app e na base de dados."
+                "v0.9.1 (Build 28): Contas novas iniciam com zero dispositivos sem procura automatica; Procura na rede e Bridge apenas quando o utilizador pede; Cache offline e dispositivos guardados totalmente isolados por conta."
             ],
             "patches": [
+                {
+                    "id_release": 46,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 28,
+                    "version_name": "0.9.1",
+                    "file_name": "20261230-171856-VeraWatt-v0.9.1.apk",
+                    "file_size_bytes": 49331998,
+                    "sha256": "a8a96c51fbaf61751f8ac748d138cba1350f6b507cdc8fe2416f6a1ca3018860",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=46",
+                    "changelog": [
+                        "v0.9.1 (Build 28): Contas novas iniciam com zero dispositivos sem procura automatica; Procura na rede e Bridge apenas quando o utilizador pede; Cache offline e dispositivos guardados totalmente isolados por conta."
+                    ],
+                    "published_to_github": false,
+                    "created_at": "2026-12-30 17:18:57.270707"
+                },
                 {
                     "id_release": 45,
                     "release_type": "release",
@@ -596,27 +612,9 @@
                     ],
                     "published_to_github": false,
                     "created_at": "2026-12-18 17:26:51.385181"
-                },
-                {
-                    "id_release": 22,
-                    "release_type": "patch",
-                    "review_status": "approved",
-                    "version_code": 16,
-                    "version_name": "0.7.9-Beta",
-                    "file_name": "20261217-163814-VeraWatt-v0.7.9-Beta.apk",
-                    "file_size_bytes": 49082146,
-                    "sha256": "63fdef4530fa8658f77f7f75b243388b3d110687a45af9083bdaf99931574a83",
-                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=22",
-                    "changelog": [
-                        "- Corrigida a formatação dos cartões em \"As Minhas Faturas\" para evitar sobreposição e quebra vertical do preço e link de detalhes",
-                        "- Faturas agora agrupadas e ordenadas cronologicamente por mês, com alternância entre Mais Recentes e Mais Antigas",
-                        "- Adicionada visualização da data de vencimento diretamente no cartão de fatura"
-                    ],
-                    "published_to_github": false,
-                    "created_at": "2026-12-17 16:38:21.181167"
                 }
             ],
-            "updated_at": "2026-12-30 17:13:35.386019"
+            "updated_at": "2026-12-30 17:18:57.274163"
         },
         {
             "id": "sons-of-echoes",
@@ -1354,5 +1352,5 @@
             "updated_at": "2026-12-24 17:51:54.68218"
         }
     ],
-    "generated_at": "2026-12-30T17:13:38+00:00"
+    "generated_at": "2026-12-30T17:19:28+00:00"
 }
