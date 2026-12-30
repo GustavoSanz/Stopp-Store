@@ -14,17 +14,17 @@
         "category": "Energia & IoT",
         "rating": "5.0",
         "size_mb": 48,
-        "version_code": 28,
-        "version_name": "0.9.1",
+        "version_code": 29,
+        "version_name": "1.0.0",
         "accent_color": "#10b981",
         "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
-        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=46",
+        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=47",
         "badge": "ATUALIZACAO EM DESTAQUE",
-        "headline": "Vera Watt: Melhorando a eficiência energética",
-        "subtitle": "Atualização 0.9.1 traz melhorias significativas em contas e cache, tornando-a uma escolha inteligente para quem busca economizar energia.",
-        "reason": "Novas funcionalidades e melhorias em contas e cache tornam a Vera Watt uma opção atraente para quem busca uma experiência mais eficiente e segura.",
+        "headline": "Vera Watt: Simulador Solar em Tempo Real",
+        "subtitle": "Receba orcamentos e respostas técnicas direto na app com atualização 1.0.0",
+        "reason": "Com atualização recente e novidades fortes, a Vera Watt é a escolha certa para quem busca uma experiência de energia e IoT avançada.",
         "picked_by": "ollama:llama3.2:3b:pc-gpu",
-        "updated_at": "2026-12-30T17:19:28+00:00"
+        "updated_at": "2026-12-30T17:43:30+00:00"
     },
     "system_notice": {
         "active": true,
@@ -50,10 +50,10 @@
             "name": "Vera Watt",
             "platform": "android",
             "category": "Energia & IoT",
-            "version_code": 28,
-            "version_name": "0.9.1",
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=46",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=46",
+            "version_code": 29,
+            "version_name": "1.0.0",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=47",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=47",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -61,7 +61,7 @@
             "size_mb": 48,
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "changelog": [
-                "v0.9.1 (Build 28): Contas novas iniciam com zero dispositivos sem procura automatica; Procura na rede e Bridge apenas quando o utilizador pede; Cache offline e dispositivos guardados totalmente isolados por conta."
+                "v1.0.0 (Build 29): Simulador Solar ligado em tempo real a PostgreSQL e ao Portal B2B Parceiros (parceiros.php / api_propostas.php) para receber orcamentos e respostas tecnicas direto na app; Zero auto-scan em contas novas, Toshiba VIDAA UPnP :38400 sem .p12, modo remoto 4G/5G e dispositivos guardados por conta."
             ]
         },
         "com.stopp.sonsofechoes": {
@@ -381,11 +381,11 @@
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 28,
-            "version_name": "0.9.1",
+            "version_code": 29,
+            "version_name": "1.0.0",
             "size_mb": 48,
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=46",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=46",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=47",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=47",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -393,9 +393,25 @@
             "last_synced_at": null,
             "web_portal_url": "https://bina-server.taila8ef3d.ts.net/verawatt/",
             "changelog": [
-                "v0.9.1 (Build 28): Contas novas iniciam com zero dispositivos sem procura automatica; Procura na rede e Bridge apenas quando o utilizador pede; Cache offline e dispositivos guardados totalmente isolados por conta."
+                "v1.0.0 (Build 29): Simulador Solar ligado em tempo real a PostgreSQL e ao Portal B2B Parceiros (parceiros.php / api_propostas.php) para receber orcamentos e respostas tecnicas direto na app; Zero auto-scan em contas novas, Toshiba VIDAA UPnP :38400 sem .p12, modo remoto 4G/5G e dispositivos guardados por conta."
             ],
             "patches": [
+                {
+                    "id_release": 47,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 29,
+                    "version_name": "1.0.0",
+                    "file_name": "20261230-174257-VeraWatt-v1.0.0.apk",
+                    "file_size_bytes": 49381146,
+                    "sha256": "6347961be291a1f3378fd79e6c7555c37624e17a7829620bb3aebddb2f6813ca",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=47",
+                    "changelog": [
+                        "v1.0.0 (Build 29): Simulador Solar ligado em tempo real a PostgreSQL e ao Portal B2B Parceiros (parceiros.php / api_propostas.php) para receber orcamentos e respostas tecnicas direto na app; Zero auto-scan em contas novas, Toshiba VIDAA UPnP :38400 sem .p12, modo remoto 4G/5G e dispositivos guardados por conta."
+                    ],
+                    "published_to_github": false,
+                    "created_at": "2026-12-30 17:42:57.990964"
+                },
                 {
                     "id_release": 46,
                     "release_type": "release",
@@ -594,27 +610,9 @@
                     ],
                     "published_to_github": false,
                     "created_at": "2026-12-30 13:24:31.694557"
-                },
-                {
-                    "id_release": 23,
-                    "release_type": "release",
-                    "review_status": "approved",
-                    "version_code": 17,
-                    "version_name": "0.8",
-                    "file_name": "20261218-172650-VeraWatt-v0.8.apk",
-                    "file_size_bytes": 49082142,
-                    "sha256": "3ea5b174ddc57bc5a844649fb69f481f6214338b85959911fc208a85f27fcedf",
-                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=23",
-                    "changelog": [
-                        "- Alinhamento da app com o posicionamento CleanTech da VeraWatt (gestão energética e ligação a instaladores solares certificados parceiros).",
-                        "- Novo diálogo no Simulador Solar com encaminhamento de proposta para parceiros certificados.",
-                        "- Atualização dos textos de boas-vindas, autenticação e notícias para refletir a rede de instaladores parceiros."
-                    ],
-                    "published_to_github": false,
-                    "created_at": "2026-12-18 17:26:51.385181"
                 }
             ],
-            "updated_at": "2026-12-30 17:18:57.274163"
+            "updated_at": "2026-12-30 17:42:57.995609"
         },
         {
             "id": "sons-of-echoes",
@@ -1352,5 +1350,5 @@
             "updated_at": "2026-12-24 17:51:54.68218"
         }
     ],
-    "generated_at": "2026-12-30T17:19:28+00:00"
+    "generated_at": "2026-12-30T17:43:30+00:00"
 }
