@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-30T15:56:12+00:00",
+    "generated_at": "2026-12-30T16:06:52+00:00",
     "count": 11,
     "featured": {
         "slug": "verawatt",
@@ -9,17 +9,17 @@
         "category": "Energia & IoT",
         "rating": "5.0",
         "size_mb": 47,
-        "version_code": 21,
-        "version_name": "0.8.4",
+        "version_code": 22,
+        "version_name": "0.8.5",
         "accent_color": "#10b981",
         "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
-        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=38",
+        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=39",
         "badge": "ATUALIZACAO EM DESTAQUE",
-        "headline": "Vera Watt: Novo Design Ergonómico",
-        "subtitle": "Aproveite o novo design com D-Pad e botões ergonómicos, com atualização recente até 0.8.4",
-        "reason": "A atualização recente de 0.8.4 traz melhorias significativas ao aplicativo.",
+        "headline": "Vera Watt - Energia Inteligente",
+        "subtitle": "Nova lista Smart Things reorganizada e detalhes de dispositivos",
+        "reason": "Selecionado pela IA Ollama.",
         "picked_by": "ollama:llama3.2:3b:pc-gpu",
-        "updated_at": "2026-12-30T15:56:12+00:00"
+        "updated_at": "2026-12-30T16:06:52+00:00"
     },
     "system_notice": {
         "active": true,
@@ -167,11 +167,11 @@
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 21,
-            "version_name": "0.8.4",
+            "version_code": 22,
+            "version_name": "0.8.5",
             "size_mb": 47,
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=38",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=38",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=39",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=39",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -179,12 +179,29 @@
             "last_synced_at": null,
             "web_portal_url": "https://bina-server.taila8ef3d.ts.net/verawatt/",
             "changelog": [
-                "Novo design ergonómico estilo Comando Físico de TV no telemóvel com roda direcional circular (D-Pad + OK), Voltar, Home e Play/Pausa.",
-                "Rockers verticais dedicados para Volume (VOL +/-) e Canais (CH +/-), botões Mute, HDMI e Parar Cast + feedback háptico ao tocar.",
-                "Grelha rápida de Apps (YouTube, Netflix, Spotify, Prime Video, RTP Play e Ecrã Casa) e Modo Comando em Ecrã Inteiro.",
-                "Abertura automática do comando para Smart TVs ativas ao entrar em Smart Things."
+                "Lista Smart Things reorganizada: cada equipamento mostra um cartão limpo com estado e consumo rápido.",
+                "Ao tocar num dispositivo, abre um ecrã dedicado só para ele (SmartDeviceDetailScreen) com botão Voltar e suporte ao botão Voltar do telemóvel.",
+                "Smart TV abre diretamente para o ecrã do Comando Físico completo (D-Pad circular, OK, Voltar, Home, Play/Pausa, rockers VOL/CH e grelha de apps)."
             ],
             "patches": [
+                {
+                    "id_release": 39,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 22,
+                    "version_name": "0.8.5",
+                    "file_name": "20261230-160620-VeraWatt-v0.8.5.apk",
+                    "file_size_bytes": 49200926,
+                    "sha256": "759c3745641d7932810690a85eb7dde9589635bbe4f95b2cca0cc265d6eb5555",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=39",
+                    "changelog": [
+                        "Lista Smart Things reorganizada: cada equipamento mostra um cartão limpo com estado e consumo rápido.",
+                        "Ao tocar num dispositivo, abre um ecrã dedicado só para ele (SmartDeviceDetailScreen) com botão Voltar e suporte ao botão Voltar do telemóvel.",
+                        "Smart TV abre diretamente para o ecrã do Comando Físico completo (D-Pad circular, OK, Voltar, Home, Play/Pausa, rockers VOL/CH e grelha de apps)."
+                    ],
+                    "published_to_github": false,
+                    "created_at": "2026-12-30 16:06:20.952354"
+                },
                 {
                     "id_release": 38,
                     "release_type": "release",
@@ -331,7 +348,7 @@
                     "created_at": "2026-12-04 21:32:27.023653"
                 }
             ],
-            "updated_at": "2026-12-30 15:55:57.99277"
+            "updated_at": "2026-12-30 16:06:20.955315"
         },
         {
             "id": "sons-of-echoes",
