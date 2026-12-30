@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-30T16:14:28+00:00",
+    "generated_at": "2026-12-30T16:30:21+00:00",
     "count": 11,
     "featured": {
         "slug": "verawatt",
@@ -9,17 +9,17 @@
         "category": "Energia & IoT",
         "rating": "5.0",
         "size_mb": 47,
-        "version_code": 23,
-        "version_name": "0.8.6",
+        "version_code": 24,
+        "version_name": "0.8.7",
         "accent_color": "#10b981",
         "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
-        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=40",
+        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=41",
         "badge": "ATUALIZACAO EM DESTAQUE",
-        "headline": "Vera Watt: Melhorando a eficiência energética",
-        "subtitle": "Atualização recente com melhorias em persistência de dados e volume real da TV",
-        "reason": "Com atualização em 2026-12-30, a app Vera Watt oferece melhorias significativas em persistência de dados e volume real da TV, tornando-a uma escolha excelente para quem busca otimizar sua energia.",
+        "headline": "Vera Watt - Controlo Android TV melhorado",
+        "subtitle": "Atualização importante com correção de ecrã e ligação a Wake + Power + Backdrop + Wake-on-LAN",
+        "reason": "Uma das atualizações mais significativas e relevantes para a nossa audiência de tecnologia e IoT.",
         "picked_by": "ollama:llama3.2:3b:pc-gpu",
-        "updated_at": "2026-12-30T16:14:28+00:00"
+        "updated_at": "2026-12-30T16:30:21+00:00"
     },
     "system_notice": {
         "active": true,
@@ -167,11 +167,11 @@
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 23,
-            "version_name": "0.8.6",
+            "version_code": 24,
+            "version_name": "0.8.7",
             "size_mb": 47,
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=40",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=40",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=41",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=41",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -179,12 +179,31 @@
             "last_synced_at": null,
             "web_portal_url": "https://bina-server.taila8ef3d.ts.net/verawatt/",
             "changelog": [
-                "Daemon persistente :6466 FIFO no servidor (comandos de seta, OK, Home, Voltar e Volume sem colisões TLS em ~40 ms).",
-                "Fila FIFO sequencial na App Android para toques rápidos no comando e atualização imediata do volume real da TV.",
-                "Corrigido estado ligado/standby quando a Android TV omite isStandBy no CastV2 + ação Power/Sleep/Wake consistente.",
-                "Barra de feedback ao vivo visível dentro do ecrã do Comando TV."
+                "Controlo Android TV: corrigido ecrã que reiniciava/fazia scroll em loop a cada atualização ou ciclo de telemetria",
+                "Smart Things: ligar a TV agora envia Wake + Power + Backdrop + Wake-on-LAN (leitura MAC Linux via ip neigh)",
+                "Comando TV: corrigido bug do volume que voltava a MUDO ao carregar nos cursores (só VOL+/VOL-/Mute alteram o som)",
+                "Comando TV: seletor rápido HDMI 1–4, TV e Definições + fila FIFO para comandos sequenciais"
             ],
             "patches": [
+                {
+                    "id_release": 41,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 24,
+                    "version_name": "0.8.7",
+                    "file_name": "20261230-162948-VeraWatt-v0.8.7.apk",
+                    "file_size_bytes": 49217306,
+                    "sha256": "ed4ac599655609f596159001d66f97a042669ac5418c717a6737c23880373459",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=41",
+                    "changelog": [
+                        "Controlo Android TV: corrigido ecrã que reiniciava/fazia scroll em loop a cada atualização ou ciclo de telemetria",
+                        "Smart Things: ligar a TV agora envia Wake + Power + Backdrop + Wake-on-LAN (leitura MAC Linux via ip neigh)",
+                        "Comando TV: corrigido bug do volume que voltava a MUDO ao carregar nos cursores (só VOL+/VOL-/Mute alteram o som)",
+                        "Comando TV: seletor rápido HDMI 1–4, TV e Definições + fila FIFO para comandos sequenciais"
+                    ],
+                    "published_to_github": false,
+                    "created_at": "2026-12-30 16:29:49.410956"
+                },
                 {
                     "id_release": 40,
                     "release_type": "release",
@@ -368,7 +387,7 @@
                     "created_at": "2026-12-04 21:32:27.023653"
                 }
             ],
-            "updated_at": "2026-12-30 16:13:56.364719"
+            "updated_at": "2026-12-30 16:29:49.415374"
         },
         {
             "id": "sons-of-echoes",
