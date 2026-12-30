@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-30T15:33:16+00:00",
+    "generated_at": "2026-12-30T15:52:18+00:00",
     "count": 11,
     "featured": {
         "slug": "verawatt",
@@ -9,17 +9,17 @@
         "category": "Energia & IoT",
         "rating": "5.0",
         "size_mb": 47,
-        "version_code": 19,
-        "version_name": "0.8.2",
+        "version_code": 20,
+        "version_name": "0.8.3",
         "accent_color": "#10b981",
         "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
-        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=36",
+        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=37",
         "badge": "ATUALIZACAO EM DESTAQUE",
-        "headline": "Vera Watt: Controle Remoto e Telemetria Solar",
-        "subtitle": "Atualização recente com integração MQTT e Home Assistant, além de controle remoto multi-marca",
-        "reason": "Atualização estável e funcional com novas funcionalidades.",
+        "headline": "Vera Watt: Melhoria na CastV2 para TV ligada",
+        "subtitle": "Atualização importante para a experiência de energia e IoT, com correções e melhorias na CastV2 e no slider de volume",
+        "reason": "A última atualização traz melhorias significativas para a experiência de energia e IoT, tornando a aplicação ainda mais confiável e fácil de usar.",
         "picked_by": "ollama:llama3.2:3b:pc-gpu",
-        "updated_at": "2026-12-30T15:33:16+00:00"
+        "updated_at": "2026-12-30T15:52:18+00:00"
     },
     "system_notice": {
         "active": true,
@@ -167,11 +167,11 @@
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 19,
-            "version_name": "0.8.2",
+            "version_code": 20,
+            "version_name": "0.8.3",
             "size_mb": 47,
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=36",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=36",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=37",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=37",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -179,12 +179,31 @@
             "last_synced_at": null,
             "web_portal_url": "https://bina-server.taila8ef3d.ts.net/verawatt/",
             "changelog": [
-                "Telemetria solar real com irradiância Open-Meteo e integração MQTT / Home Assistant / Shelly EM.",
-                "Controlo remoto pela Internet multi-marca: Smart TVs Google Cast, WiZ, Shelly, Tasmota, Kasa, Yeelight, Roku e Webhooks.",
-                "Autenticação via smart_token sincronizada com o backend PostgreSQL e remoção do fallback simulado.",
-                "Assinatura de release StoppStore v0.8.2 (build 19)."
+                "Corrigido estado ligado/standby da Android TV via CastV2 (TV ligada aparece ON e não em standby).",
+                "Corrigido slider de volume na App Android (envia o nível real de volume sem spam de pedidos e com botões Vol-/Vol+/Mute).",
+                "Adicionado suporte DIAL para Netflix (:8008) e Apps nativas + Comando Android TV Remote v2 (:6467 PIN / :6466 Setas, OK, Home, Voltar, Power real, CH+/CH-).",
+                "Aumentado timeout do scanner multi-marca para evitar falhas silenciosas na deteção da rede local."
             ],
             "patches": [
+                {
+                    "id_release": 37,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 20,
+                    "version_name": "0.8.3",
+                    "file_name": "20261230-155146-VeraWatt-v0.8.3.apk",
+                    "file_size_bytes": 49135390,
+                    "sha256": "f42e58e60edb34c50b9d52842146760e37ee30317620f41ffd84261615ded6c6",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=37",
+                    "changelog": [
+                        "Corrigido estado ligado/standby da Android TV via CastV2 (TV ligada aparece ON e não em standby).",
+                        "Corrigido slider de volume na App Android (envia o nível real de volume sem spam de pedidos e com botões Vol-/Vol+/Mute).",
+                        "Adicionado suporte DIAL para Netflix (:8008) e Apps nativas + Comando Android TV Remote v2 (:6467 PIN / :6466 Setas, OK, Home, Voltar, Power real, CH+/CH-).",
+                        "Aumentado timeout do scanner multi-marca para evitar falhas silenciosas na deteção da rede local."
+                    ],
+                    "published_to_github": false,
+                    "created_at": "2026-12-30 15:51:47.271297"
+                },
                 {
                     "id_release": 36,
                     "release_type": "release",
@@ -293,7 +312,7 @@
                     "created_at": "2026-12-04 21:32:27.023653"
                 }
             ],
-            "updated_at": "2026-12-30 15:32:44.758999"
+            "updated_at": "2026-12-30 15:51:47.276369"
         },
         {
             "id": "sons-of-echoes",
