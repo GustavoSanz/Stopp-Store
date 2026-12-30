@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-30T16:52:03+00:00",
+    "generated_at": "2026-12-30T16:58:23+00:00",
     "count": 11,
     "featured": {
         "slug": "verawatt",
@@ -8,18 +8,18 @@
         "developer": "VeraWatt Energy & Smart IoT",
         "category": "Energia & IoT",
         "rating": "5.0",
-        "size_mb": 47,
-        "version_code": 25,
-        "version_name": "0.8.8",
+        "size_mb": 48,
+        "version_code": 26,
+        "version_name": "0.8.9",
         "accent_color": "#10b981",
         "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
-        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=42",
+        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=43",
         "badge": "ATUALIZACAO EM DESTAQUE",
-        "headline": "Vera Watt: Melhorio Wake-on-LAN e iluminação",
-        "subtitle": "Apoie a sua casa inteligente com atualizações recentes para a aplicação de energia e IoT",
-        "reason": "Com atualizações recentes, a Vera Watt oferece melhorias significativas para a detecção automática na rede local, estado real e Wake-on-LAN, tornando-a uma escolha excelente para quem busca otimizar a eficiência energética.",
+        "headline": "Vera Watt: Suporte Multi-Dispositivo Completo",
+        "subtitle": "Apoie seus dispositivos inteligentes com atualização recente de suporte a Ar Condicionado, Termoacumulador e mais!",
+        "reason": "Com atualização recente, Vera Watt oferece suporte completo a dispositivos de energia e IoT, tornando-a uma escolha excelente para quem busca otimização de energia e controle remoto.",
         "picked_by": "ollama:llama3.2:3b:pc-gpu",
-        "updated_at": "2026-12-30T16:52:03+00:00"
+        "updated_at": "2026-12-30T16:58:23+00:00"
     },
     "system_notice": {
         "active": true,
@@ -167,11 +167,11 @@
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 25,
-            "version_name": "0.8.8",
-            "size_mb": 47,
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=42",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=42",
+            "version_code": 26,
+            "version_name": "0.8.9",
+            "size_mb": 48,
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=43",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=43",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -179,12 +179,31 @@
             "last_synced_at": null,
             "web_portal_url": "https://bina-server.taila8ef3d.ts.net/verawatt/",
             "changelog": [
-                "Toshiba / Hisense VIDAA OS (:36669/:9080): deteção automática na rede local, estado real e Wake-on-LAN",
-                "Smart TVs Multi-Marca: driver próprio para VIDAA, Samsung Tizen, LG webOS, Roku, Philips JointSPACE e Android TV",
-                "Radar Wi-Fi & SSDP corrigido (MulticastLock ativo e filtro contra falsos positivos na porta :3000)",
-                "Toshiba VIDAA: importação de certificado .p12/.pem e emparelhamento por PIN de 4 dígitos no comando"
+                "Suporte multi-dispositivo completo: Ar Condicionado (Daikin/AC), Termoacumulador, Eletrodomésticos, Tomadas e Medidores",
+                "Novos protocolos automáticos: WLED, Philips Hue, Shelly, Tasmota, Kasa, ESPHome, Sonoff, Impressoras LAN e Gateways",
+                "Diálogo + Novo na App Android com todas as 6 categorias, MQTT (:1883), Home Assistant, Webhook e Perfil de Teste",
+                "Comandos de temperatura/modos/programas sincronizam ao vivo entre App Android, Web Dashboard e telemetria real"
             ],
             "patches": [
+                {
+                    "id_release": 43,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 26,
+                    "version_name": "0.8.9",
+                    "file_name": "20261230-165751-VeraWatt-v0.8.9.apk",
+                    "file_size_bytes": 49299230,
+                    "sha256": "525e43f8d0e94e290937ccc1990be1eb62738e614a7fa2c2d6ba128e6106f880",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=43",
+                    "changelog": [
+                        "Suporte multi-dispositivo completo: Ar Condicionado (Daikin/AC), Termoacumulador, Eletrodomésticos, Tomadas e Medidores",
+                        "Novos protocolos automáticos: WLED, Philips Hue, Shelly, Tasmota, Kasa, ESPHome, Sonoff, Impressoras LAN e Gateways",
+                        "Diálogo + Novo na App Android com todas as 6 categorias, MQTT (:1883), Home Assistant, Webhook e Perfil de Teste",
+                        "Comandos de temperatura/modos/programas sincronizam ao vivo entre App Android, Web Dashboard e telemetria real"
+                    ],
+                    "published_to_github": false,
+                    "created_at": "2026-12-30 16:57:51.733765"
+                },
                 {
                     "id_release": 42,
                     "release_type": "release",
@@ -387,26 +406,9 @@
                     ],
                     "published_to_github": false,
                     "created_at": "2026-12-17 08:51:17.098332"
-                },
-                {
-                    "id_release": 2,
-                    "release_type": "release",
-                    "review_status": "approved",
-                    "version_code": 14,
-                    "version_name": "0.7.7-Beta",
-                    "file_name": "VeraWatt-v0.7.7-Beta.apk",
-                    "file_size_bytes": 69206016,
-                    "sha256": "                                                                ",
-                    "download_url": "https://bina-server.taila8ef3d.ts.net/verawatt/assets/App/VeraWatt-v0.7.7-Beta.apk",
-                    "changelog": [
-                        "Live da app sincronizado em tempo real com api_telemetria.php via smart_token.",
-                        "Controlo Smart Things multi-marca e ciclo semanal de faturação."
-                    ],
-                    "published_to_github": true,
-                    "created_at": "2026-12-04 21:32:27.023653"
                 }
             ],
-            "updated_at": "2026-12-30 16:51:31.142133"
+            "updated_at": "2026-12-30 16:57:51.737873"
         },
         {
             "id": "sons-of-echoes",
