@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-30T18:34:54+00:00",
+    "generated_at": "2026-12-31T00:00:07+00:00",
     "count": 11,
     "featured": {
         "slug": "verawatt",
@@ -743,7 +743,7 @@
             "source_repo": "localsend/localsend",
             "source_license": "Apache-2.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-30 18:00:01.890933",
+            "last_synced_at": "2026-12-31 00:00:01.768416",
             "web_portal_url": "https://github.com/localsend/localsend",
             "changelog": [
                 "Open Source GitHub (localsend/localsend · 106.051★ · Licença Apache-2.0) · APK oficial assinado pelo autor.",
@@ -806,7 +806,7 @@
             "source_repo": "ImranR98/Obtainium",
             "source_license": "GPL-3.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-30 18:00:02.958055",
+            "last_synced_at": "2026-12-31 00:00:02.906228",
             "web_portal_url": "https://github.com/ImranR98/Obtainium",
             "changelog": [
                 "Open Source GitHub (ImranR98/Obtainium · 23.024★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
@@ -847,7 +847,7 @@
             "id_developer": 0,
             "review_status": "approved",
             "review_notes": "Importado via GitHub FOSS Importer.",
-            "ai_review_report": "Verificação GitHub Open Source aprovada automaticamente.\nRepositório: https://github.com/TeamNewPipe/NewPipe (41.601★)\nLicença: GPL-3.0\nTag: v0.29.3\nFicheiro: NewPipe_v0.29.3.apk (17 MB)\nSHA-256: 0ab2b9b5103bd3173cb4540f9a2fe660d93a44ac17254e7d13b26d1d8f012192\nFonte direta: APK assinado pelo autor original (sem re-assinatura).",
+            "ai_review_report": "Verificação GitHub Open Source aprovada automaticamente.\nRepositório: https://github.com/TeamNewPipe/NewPipe (41.729★)\nLicença: GPL-3.0\nTag: v0.29.4\nFicheiro: NewPipe_v0.29.4.apk (17 MB)\nSHA-256: def06224f5d0fbd8381e99bf5099dc2d8981fd358c91ea320834abc46538e0c6\nFonte direta: APK assinado pelo autor original (sem re-assinatura).",
             "ai_risk_level": "low",
             "package_name": "org.schabi.newpipe",
             "name": "NewPipe",
@@ -855,30 +855,52 @@
             "platform": "android",
             "category": "Multimédia",
             "short_desc": "Cliente leve e open source de streaming sem anúncios, sem rastreamento e com reprodução em segundo plano.",
-            "full_desc": "Cliente leve e open source de streaming sem anúncios, sem rastreamento e com reprodução em segundo plano.\n\nDistribuição oficial Open Source ligada diretamente à release 'v0.29.3' em https://github.com/TeamNewPipe/NewPipe (Licença GPL-3.0 · 41.601★ no GitHub).",
+            "full_desc": "Cliente leve e open source de streaming sem anúncios, sem rastreamento e com reprodução em segundo plano.\n\nDistribuição oficial Open Source ligada diretamente à release 'v0.29.4' em https://github.com/TeamNewPipe/NewPipe (Licença GPL-3.0 · 41.729★ no GitHub).",
             "accent_color": "#ef4444",
             "icon_url": "https://avatars.githubusercontent.com/u/22159318?v=4",
             "rating": "4.9",
             "pegi": "PEGI 12",
-            "version_code": 2903,
-            "version_name": "0.29.3",
+            "version_code": 2904,
+            "version_name": "0.29.4",
             "size_mb": 17,
-            "apk_url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk",
-            "download_url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk",
+            "apk_url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.4/NewPipe_v0.29.4.apk",
+            "download_url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.4/NewPipe_v0.29.4.apk",
             "source_type": "github_foss",
             "source_repo": "TeamNewPipe/NewPipe",
             "source_license": "GPL-3.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-30 18:00:04.649509",
+            "last_synced_at": "2026-12-31 00:00:03.896988",
             "web_portal_url": "https://github.com/TeamNewPipe/NewPipe",
             "changelog": [
-                "Open Source GitHub (TeamNewPipe/NewPipe · 41.601★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
-                "This is a hotfix update which resolves recent problems with Bandcamp and SoundCloud.",
-                "[SoundCloud] Fixed not being able to extract streams by adding support for aac_96k audio streams",
-                "[Bandcamp] Bypass client verification",
-                "[Bandcamp] Fixed search when using a non-English content language"
+                "Open Source GitHub (TeamNewPipe/NewPipe · 41.729★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
+                "> [!IMPORTANT]",
+                ">  This release is NOT going to fix the playback issues with YouTube. We are working on a fix and will deliver it as soon as possible.",
+                "updated translations #14002 #14079 #14100 #14133 #14147 #14157 #14160 #14165",
+                "Open the database before checkpointing on export - #14048⁠",
+                "Do not bring NewPipe to foreground when responding to panic intent - #14070⁠"
             ],
             "patches": [
+                {
+                    "id_release": 50,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 2904,
+                    "version_name": "0.29.4",
+                    "file_name": "NewPipe_v0.29.4.apk",
+                    "file_size_bytes": 17554749,
+                    "sha256": "def06224f5d0fbd8381e99bf5099dc2d8981fd358c91ea320834abc46538e0c6",
+                    "download_url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.4/NewPipe_v0.29.4.apk",
+                    "changelog": [
+                        "Open Source GitHub (TeamNewPipe/NewPipe · 41.729★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
+                        "> [!IMPORTANT]",
+                        ">  This release is NOT going to fix the playback issues with YouTube. We are working on a fix and will deliver it as soon as possible.",
+                        "updated translations #14002 #14079 #14100 #14133 #14147 #14157 #14160 #14165",
+                        "Open the database before checkpointing on export - #14048⁠",
+                        "Do not bring NewPipe to foreground when responding to panic intent - #14070⁠"
+                    ],
+                    "published_to_github": true,
+                    "created_at": "2026-12-31 00:00:03.898922"
+                },
                 {
                     "id_release": 27,
                     "release_type": "release",
@@ -900,7 +922,7 @@
                     "created_at": "2026-12-24 17:51:50.827839"
                 }
             ],
-            "updated_at": "2026-12-24 17:51:50.824991"
+            "updated_at": "2026-12-31 00:00:03.896988"
         },
         {
             "id": "seal",
@@ -930,7 +952,7 @@
             "source_repo": "JunkFood02/Seal",
             "source_license": "GPL-3.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-30 18:00:05.602591",
+            "last_synced_at": "2026-12-31 00:00:04.921048",
             "web_portal_url": "https://github.com/JunkFood02/Seal",
             "changelog": [
                 "Open Source GitHub (JunkFood02/Seal · 31.954★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
@@ -985,7 +1007,7 @@
             "source_repo": "zhanghai/MaterialFiles",
             "source_license": "GPL-3.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-30 18:00:06.79454",
+            "last_synced_at": "2026-12-31 00:00:05.954635",
             "web_portal_url": "https://github.com/zhanghai/MaterialFiles",
             "changelog": [
                 "Open Source GitHub (zhanghai/MaterialFiles · 9.873★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
@@ -1048,7 +1070,7 @@
             "source_repo": "Kunzisoft/KeePassDX",
             "source_license": "GPL-3.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-30 18:00:08.201121",
+            "last_synced_at": "2026-12-31 00:00:06.915298",
             "web_portal_url": "https://github.com/Kunzisoft/KeePassDX",
             "changelog": [
                 "Open Source GitHub (Kunzisoft/KeePassDX · 7.976★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
@@ -1111,7 +1133,7 @@
             "source_repo": "tailscale/tailscale-android",
             "source_license": "BSD-3-Clause",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-30 18:00:09.758353",
+            "last_synced_at": "2026-12-31 00:00:07.939314",
             "web_portal_url": "https://github.com/tailscale/tailscale-android",
             "changelog": [
                 "Open Source GitHub (tailscale/tailscale-android · 3.140★ · Licença BSD-3-Clause) · APK oficial assinado pelo autor.",
