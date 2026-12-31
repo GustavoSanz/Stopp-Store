@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-31T00:00:07+00:00",
+    "generated_at": "2026-12-31T13:58:54+00:00",
     "count": 11,
     "featured": {
         "slug": "verawatt",
@@ -9,17 +9,17 @@
         "category": "Energia & IoT",
         "rating": "5.0",
         "size_mb": 48,
-        "version_code": 31,
-        "version_name": "1.0.2",
+        "version_code": 32,
+        "version_name": "1.1.0",
         "accent_color": "#10b981",
         "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
-        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=49",
+        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=51",
         "badge": "ATUALIZACAO EM DESTAQUE",
-        "headline": "Vera Watt: Melhor gestão de energia e IoT",
-        "subtitle": "Com a nova aba condicional, você pode monitorar sua energia de forma mais eficiente e personalizada",
-        "reason": "Com atualização recente e novidades fortes no changelog, a Vera Watt é a escolha certa para quem busca uma aplicação de energia e IoT confiável e atualizada.",
+        "headline": "Vera Watt - Clube Eco-Pontos Completo",
+        "subtitle": "Obtenha pontos e descontos exclusivos com atualização 1.1.0, com saldos persistidos e loja de resgate",
+        "reason": "Atualização 1.1.0 traz novidades importantes para os usuários do Vera Watt.",
         "picked_by": "ollama:llama3.2:3b:pc-gpu",
-        "updated_at": "2026-12-30T18:34:54+00:00"
+        "updated_at": "2026-12-31T13:58:54+00:00"
     },
     "system_notice": {
         "active": true,
@@ -167,11 +167,11 @@
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 31,
-            "version_name": "1.0.2",
+            "version_code": 32,
+            "version_name": "1.1.0",
             "size_mb": 48,
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=49",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=49",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=51",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=51",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -179,12 +179,31 @@
             "last_synced_at": null,
             "web_portal_url": "https://bina-server.taila8ef3d.ts.net/verawatt/",
             "changelog": [
-                "• Nova aba condicional Comercializadoras & Contrato Elétrico (aparece quando o utilizador ainda não tem empresa + NIF associados e oculta-se automaticamente após associação).",
-                "• Comparação real semanal (ERSE Oficial, OMIE PT Spotpuls e Selectra PT) com indicação clara de fidelização e aviso se mudar dentro do prazo.",
-                "• Secção dedicada em Conta & Definições para gerir ou mudar de comercializadora a qualquer momento.",
-                "• Simulador Solar focado exclusivamente no cálculo fotovoltaico e pedidos B2B de painéis solares."
+                "• Clube Eco-Pontos completo exclusivo da App Android: saldo real persistido na PostgreSQL e loja de resgate (250 pts Vale 2€ Fatura, 350 pts Cupão 15% Smart Things, 500 pts Desconto 5% Fatura, 800 pts Vale 50€ Solar B2B).",
+                "• Assistente IA Ollama (llama3.2:3b) na escolha de comercializadora e contrato com configuração de painéis solares e kVA.",
+                "• Removida a configuração inicial dos painéis dos gráficos (passa para o Contrato de Energia).",
+                "• Corrigido o botão Guardar duplicado nos cartões da Smart Things."
             ],
             "patches": [
+                {
+                    "id_release": 51,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 32,
+                    "version_name": "1.1.0",
+                    "file_name": "20261231-135818-VeraWatt-v1.1.0.apk",
+                    "file_size_bytes": 49577754,
+                    "sha256": "859314938bf4f963a7777c9570a7fa674202e61c54d91d181e3f7f1ad6ccf793",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=51",
+                    "changelog": [
+                        "• Clube Eco-Pontos completo exclusivo da App Android: saldo real persistido na PostgreSQL e loja de resgate (250 pts Vale 2€ Fatura, 350 pts Cupão 15% Smart Things, 500 pts Desconto 5% Fatura, 800 pts Vale 50€ Solar B2B).",
+                        "• Assistente IA Ollama (llama3.2:3b) na escolha de comercializadora e contrato com configuração de painéis solares e kVA.",
+                        "• Removida a configuração inicial dos painéis dos gráficos (passa para o Contrato de Energia).",
+                        "• Corrigido o botão Guardar duplicado nos cartões da Smart Things."
+                    ],
+                    "published_to_github": false,
+                    "created_at": "2026-12-31 13:58:18.982764"
+                },
                 {
                     "id_release": 49,
                     "release_type": "release",
@@ -380,28 +399,9 @@
                     ],
                     "published_to_github": false,
                     "created_at": "2026-12-30 15:55:57.989025"
-                },
-                {
-                    "id_release": 37,
-                    "release_type": "release",
-                    "review_status": "approved",
-                    "version_code": 20,
-                    "version_name": "0.8.3",
-                    "file_name": "20261230-155146-VeraWatt-v0.8.3.apk",
-                    "file_size_bytes": 49135390,
-                    "sha256": "f42e58e60edb34c50b9d52842146760e37ee30317620f41ffd84261615ded6c6",
-                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=37",
-                    "changelog": [
-                        "Corrigido estado ligado/standby da Android TV via CastV2 (TV ligada aparece ON e não em standby).",
-                        "Corrigido slider de volume na App Android (envia o nível real de volume sem spam de pedidos e com botões Vol-/Vol+/Mute).",
-                        "Adicionado suporte DIAL para Netflix (:8008) e Apps nativas + Comando Android TV Remote v2 (:6467 PIN / :6466 Setas, OK, Home, Voltar, Power real, CH+/CH-).",
-                        "Aumentado timeout do scanner multi-marca para evitar falhas silenciosas na deteção da rede local."
-                    ],
-                    "published_to_github": false,
-                    "created_at": "2026-12-30 15:51:47.271297"
                 }
             ],
-            "updated_at": "2026-12-30 18:34:20.784293"
+            "updated_at": "2026-12-31 13:58:18.986579"
         },
         {
             "id": "sons-of-echoes",
@@ -743,7 +743,7 @@
             "source_repo": "localsend/localsend",
             "source_license": "Apache-2.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-31 00:00:01.768416",
+            "last_synced_at": "2026-12-31 12:00:01.913168",
             "web_portal_url": "https://github.com/localsend/localsend",
             "changelog": [
                 "Open Source GitHub (localsend/localsend · 106.051★ · Licença Apache-2.0) · APK oficial assinado pelo autor.",
@@ -806,7 +806,7 @@
             "source_repo": "ImranR98/Obtainium",
             "source_license": "GPL-3.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-31 00:00:02.906228",
+            "last_synced_at": "2026-12-31 12:00:03.466651",
             "web_portal_url": "https://github.com/ImranR98/Obtainium",
             "changelog": [
                 "Open Source GitHub (ImranR98/Obtainium · 23.024★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
@@ -869,7 +869,7 @@
             "source_repo": "TeamNewPipe/NewPipe",
             "source_license": "GPL-3.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-31 00:00:03.896988",
+            "last_synced_at": "2026-12-31 12:00:04.494286",
             "web_portal_url": "https://github.com/TeamNewPipe/NewPipe",
             "changelog": [
                 "Open Source GitHub (TeamNewPipe/NewPipe · 41.729★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
@@ -952,7 +952,7 @@
             "source_repo": "JunkFood02/Seal",
             "source_license": "GPL-3.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-31 00:00:04.921048",
+            "last_synced_at": "2026-12-31 12:00:05.532897",
             "web_portal_url": "https://github.com/JunkFood02/Seal",
             "changelog": [
                 "Open Source GitHub (JunkFood02/Seal · 31.954★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
@@ -1007,7 +1007,7 @@
             "source_repo": "zhanghai/MaterialFiles",
             "source_license": "GPL-3.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-31 00:00:05.954635",
+            "last_synced_at": "2026-12-31 12:00:06.710231",
             "web_portal_url": "https://github.com/zhanghai/MaterialFiles",
             "changelog": [
                 "Open Source GitHub (zhanghai/MaterialFiles · 9.873★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
@@ -1070,7 +1070,7 @@
             "source_repo": "Kunzisoft/KeePassDX",
             "source_license": "GPL-3.0",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-31 00:00:06.915298",
+            "last_synced_at": "2026-12-31 12:00:07.750233",
             "web_portal_url": "https://github.com/Kunzisoft/KeePassDX",
             "changelog": [
                 "Open Source GitHub (Kunzisoft/KeePassDX · 7.976★ · Licença GPL-3.0) · APK oficial assinado pelo autor.",
@@ -1133,7 +1133,7 @@
             "source_repo": "tailscale/tailscale-android",
             "source_license": "BSD-3-Clause",
             "auto_sync_github": true,
-            "last_synced_at": "2026-12-31 00:00:07.939314",
+            "last_synced_at": "2026-12-31 12:00:08.73888",
             "web_portal_url": "https://github.com/tailscale/tailscale-android",
             "changelog": [
                 "Open Source GitHub (tailscale/tailscale-android · 3.140★ · Licença BSD-3-Clause) · APK oficial assinado pelo autor.",
