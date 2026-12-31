@@ -14,17 +14,17 @@
         "category": "Energia & IoT",
         "rating": "5.0",
         "size_mb": 48,
-        "version_code": 32,
-        "version_name": "1.1.0",
+        "version_code": 33,
+        "version_name": "1.1.1",
         "accent_color": "#10b981",
         "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
-        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=51",
+        "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=52",
         "badge": "ATUALIZACAO EM DESTAQUE",
-        "headline": "Vera Watt - Clube Eco-Pontos Completo",
-        "subtitle": "Obtenha pontos e descontos exclusivos com atualização 1.1.0, com saldos persistidos e loja de resgate",
-        "reason": "Atualização 1.1.0 traz novidades importantes para os usuários do Vera Watt.",
+        "headline": "Vera Watt: Melhoria de Segurança e PerfomaÇão",
+        "subtitle": "A atualizaÇão mais recente da app garantir£ melhor proteção e experição de jogo.",
+        "reason": "A versão 1.1.1 traz melhorias significativas na seguran§a e perfomaÇão da app.",
         "picked_by": "ollama:llama3.2:3b:pc-gpu",
-        "updated_at": "2026-12-31T13:58:54+00:00"
+        "updated_at": "2026-12-31T14:02:43+00:00"
     },
     "system_notice": {
         "active": true,
@@ -50,10 +50,10 @@
             "name": "Vera Watt",
             "platform": "android",
             "category": "Energia & IoT",
-            "version_code": 32,
-            "version_name": "1.1.0",
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=51",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=51",
+            "version_code": 33,
+            "version_name": "1.1.1",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=52",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=52",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -61,10 +61,8 @@
             "size_mb": 48,
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "changelog": [
-                "• Clube Eco-Pontos completo exclusivo da App Android: saldo real persistido na PostgreSQL e loja de resgate (250 pts Vale 2€ Fatura, 350 pts Cupão 15% Smart Things, 500 pts Desconto 5% Fatura, 800 pts Vale 50€ Solar B2B).",
-                "• Assistente IA Ollama (llama3.2:3b) na escolha de comercializadora e contrato com configuração de painéis solares e kVA.",
-                "• Removida a configuração inicial dos painéis dos gráficos (passa para o Contrato de Energia).",
-                "• Corrigido o botão Guardar duplicado nos cartões da Smart Things."
+                "• Eliminado falso aviso/bloqueio BinaOS ao sair, bloquear ecrã ou reiniciar/retomar a app.",
+                "• Pausa verificações em segundo plano e valida com retentativa + Sentinela Kali A51 antes de ativar Modo Rigoroso, mantendo bloqueio imediato quando há lockdown real ou servidor offline."
             ]
         },
         "com.stopp.sonsofechoes": {
@@ -385,11 +383,11 @@
             "icon_url": "https://bina-server.taila8ef3d.ts.net/stopp-store/assets/img/verawatt_ativo2_4x.png",
             "rating": "5.0",
             "pegi": "PEGI 3",
-            "version_code": 32,
-            "version_name": "1.1.0",
+            "version_code": 33,
+            "version_name": "1.1.1",
             "size_mb": 48,
-            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=51",
-            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=51",
+            "apk_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=52",
+            "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=52",
             "source_type": "first_party",
             "source_repo": "",
             "source_license": "",
@@ -397,12 +395,27 @@
             "last_synced_at": null,
             "web_portal_url": "https://bina-server.taila8ef3d.ts.net/verawatt/",
             "changelog": [
-                "• Clube Eco-Pontos completo exclusivo da App Android: saldo real persistido na PostgreSQL e loja de resgate (250 pts Vale 2€ Fatura, 350 pts Cupão 15% Smart Things, 500 pts Desconto 5% Fatura, 800 pts Vale 50€ Solar B2B).",
-                "• Assistente IA Ollama (llama3.2:3b) na escolha de comercializadora e contrato com configuração de painéis solares e kVA.",
-                "• Removida a configuração inicial dos painéis dos gráficos (passa para o Contrato de Energia).",
-                "• Corrigido o botão Guardar duplicado nos cartões da Smart Things."
+                "• Eliminado falso aviso/bloqueio BinaOS ao sair, bloquear ecrã ou reiniciar/retomar a app.",
+                "• Pausa verificações em segundo plano e valida com retentativa + Sentinela Kali A51 antes de ativar Modo Rigoroso, mantendo bloqueio imediato quando há lockdown real ou servidor offline."
             ],
             "patches": [
+                {
+                    "id_release": 52,
+                    "release_type": "release",
+                    "review_status": "approved",
+                    "version_code": 33,
+                    "version_name": "1.1.1",
+                    "file_name": "20261231-140227-VeraWatt-v1.1.1.apk",
+                    "file_size_bytes": 49594134,
+                    "sha256": "ae35f66c113ff6d2224babb23f6f0343ef8621c38c90095438126d14853ecc26",
+                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=52",
+                    "changelog": [
+                        "• Eliminado falso aviso/bloqueio BinaOS ao sair, bloquear ecrã ou reiniciar/retomar a app.",
+                        "• Pausa verificações em segundo plano e valida com retentativa + Sentinela Kali A51 antes de ativar Modo Rigoroso, mantendo bloqueio imediato quando há lockdown real ou servidor offline."
+                    ],
+                    "published_to_github": false,
+                    "created_at": "2026-12-31 14:02:27.962862"
+                },
                 {
                     "id_release": 51,
                     "release_type": "release",
@@ -598,28 +611,9 @@
                     ],
                     "published_to_github": false,
                     "created_at": "2026-12-30 16:06:20.952354"
-                },
-                {
-                    "id_release": 38,
-                    "release_type": "release",
-                    "review_status": "approved",
-                    "version_code": 21,
-                    "version_name": "0.8.4",
-                    "file_name": "20261230-155557-VeraWatt-v0.8.4.apk",
-                    "file_size_bytes": 49184542,
-                    "sha256": "a8a1f4006f0ecc964e7ee16b84036520d21311434ee5144a591906475f57e54e",
-                    "download_url": "https://bina-server.taila8ef3d.ts.net/stoppstore-admin/download.php?release=38",
-                    "changelog": [
-                        "Novo design ergonómico estilo Comando Físico de TV no telemóvel com roda direcional circular (D-Pad + OK), Voltar, Home e Play/Pausa.",
-                        "Rockers verticais dedicados para Volume (VOL +/-) e Canais (CH +/-), botões Mute, HDMI e Parar Cast + feedback háptico ao tocar.",
-                        "Grelha rápida de Apps (YouTube, Netflix, Spotify, Prime Video, RTP Play e Ecrã Casa) e Modo Comando em Ecrã Inteiro.",
-                        "Abertura automática do comando para Smart TVs ativas ao entrar em Smart Things."
-                    ],
-                    "published_to_github": false,
-                    "created_at": "2026-12-30 15:55:57.989025"
                 }
             ],
-            "updated_at": "2026-12-31 13:58:18.986579"
+            "updated_at": "2026-12-31 14:02:27.966667"
         },
         {
             "id": "sons-of-echoes",
@@ -1379,5 +1373,5 @@
             "updated_at": "2026-12-24 17:51:54.68218"
         }
     ],
-    "generated_at": "2026-12-31T13:58:54+00:00"
+    "generated_at": "2026-12-31T14:02:43+00:00"
 }
